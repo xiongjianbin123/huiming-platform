@@ -1,0 +1,240 @@
+.mf-scan-modal .ant-modal-content {
+  padding: 26px;
+  border-radius: 14px;
+  background: #fbfdfb;
+}
+
+.mf-scan-modal .ant-modal-title {
+  font-size: 20px;
+  font-weight: 650;
+  color: #14362c;
+  background: transparent;
+}
+
+.mf-scan-stage {
+  height: 224px;
+  background: linear-gradient(145deg, #e7f0ea 0%, #eef5f0 100%);
+  border: 1px solid #d1e0d6;
+  position: relative;
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.mf-scan-placeholder {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #15392f;
+  gap: 10px;
+}
+
+.mf-scan-placeholder > .anticon {
+  font-size: 44px;
+  color: #0b8573;
+}
+
+.mf-scan-placeholder strong {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.mf-scan-placeholder p {
+  margin: 0;
+  font-size: 12.5px;
+  color: #5d7367;
+}
+
+.mf-scan-stage video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #102a22;
+}
+
+.mf-scan-camera-note {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(16, 46, 37, 0.9);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.mf-scan-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.mf-scan-actions > button,
+.mf-scan-actions > label {
+  flex: 1;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid #c5d6cb;
+  background: #ffffff;
+  border-radius: 9px;
+  color: #15392f;
+  font-weight: 500;
+  cursor: pointer;
+  font: inherit;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.mf-scan-actions > button:hover:not(:disabled),
+.mf-scan-actions > label:hover {
+  border-color: #0b8573;
+  background: #f2f8f5;
+  color: #0b7d67;
+}
+
+.mf-scan-actions input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.mf-scan-actions label:focus-within {
+  outline: 2px solid #0b8573;
+  outline-offset: 3px;
+}
+
+.mf-scan-local {
+  font-size: 12px;
+  color: #5d7367;
+  line-height: 1.8;
+  margin: 12px 0 20px;
+}
+
+.mf-scan-modal form > label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #14362c;
+  margin-bottom: 8px;
+}
+
+.mf-scan-modal form > div {
+  display: flex;
+  gap: 10px;
+}
+
+.mf-scan-modal input:not([type='file']) {
+  min-width: 0;
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #c5d6cb;
+  border-radius: 8px;
+  color: #14362c;
+  background: #ffffff;
+  font: inherit;
+}
+
+.mf-scan-modal input:not([type='file']):focus {
+  outline: none;
+  border-color: #0b8573;
+  box-shadow: 0 0 0 3px rgba(11, 133, 115, 0.13);
+}
+
+.mf-scan-modal button:not(.ant-modal-close) {
+  padding: 9px 14px;
+  border: 1px solid #c5d6cb;
+  border-radius: 8px;
+  color: #15392f;
+  background: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+  font: inherit;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.mf-scan-modal button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.mf-scan-modal button:focus-visible,
+.mf-scan-modal input:focus-visible {
+  outline: 2px solid #0b8573;
+  outline-offset: 3px;
+}
+
+.mf-scan-confirm {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  border-top: 1px solid #dce6e0;
+  padding-top: 18px;
+}
+
+.mf-scan-confirm > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.mf-scan-confirm strong {
+  font-size: 19px;
+  overflow-wrap: anywhere;
+  color: #14362c;
+}
+
+.mf-scan-confirm small,
+.mf-scan-confirm span {
+  font-size: 12px;
+  color: #5d7367;
+}
+
+.mf-scan-confirm > button {
+  background: linear-gradient(108deg, #164436 0%, #0b8573 100%) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  flex-shrink: 0;
+  box-shadow: 0 6px 16px -6px rgba(11, 133, 115, 0.42);
+}
+
+.mf-scan-error {
+  color: #a43b31;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 16px 0 0;
+}
+
+@media (max-width: 480px) {
+  .mf-scan-modal .ant-modal-content {
+    padding: 22px 16px;
+  }
+  .mf-scan-stage {
+    height: 190px;
+  }
+  .mf-scan-placeholder strong {
+    font-size: 17px;
+  }
+  .mf-scan-actions {
+    gap: 8px;
+  }
+  .mf-scan-confirm {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .mf-scan-modal form > div {
+    gap: 7px;
+  }
+}

@@ -1,0 +1,2 @@
+.mf-fai-members{list-style:none;padding:0;margin:12px 0}.mf-fai-members>li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid #e3e9df;font-size:12px}.mf-fai-members span{color:#778774;font-size:11px}.mf-fai-members a{overflow-wrap:anywhere;min-width:0}
+@media(max-width:600px){.mf-fai-members>li{flex-direction:column;gap:8px}}

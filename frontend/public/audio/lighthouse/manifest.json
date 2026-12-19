@@ -1,0 +1,112 @@
+{
+  "voiceId": "Chinese_crisp_podcaster_nv1",
+  "model": "speech-02-hd",
+  "clipCount": 21,
+  "clips": {
+    "exec-brief-3min": {
+      "file": "exec-brief-3min.mp3",
+      "bytes": 872052,
+      "durationSeconds": 54.4
+    },
+    "gt-stage-01": {
+      "file": "gt-stage-01.mp3",
+      "bytes": 301812,
+      "durationSeconds": 18.76
+    },
+    "gt-stage-02": {
+      "file": "gt-stage-02.mp3",
+      "bytes": 288564,
+      "durationSeconds": 17.93
+    },
+    "gt-stage-03": {
+      "file": "gt-stage-03.mp3",
+      "bytes": 258036,
+      "durationSeconds": 16.02
+    },
+    "gt-stage-04": {
+      "file": "gt-stage-04.mp3",
+      "bytes": 278196,
+      "durationSeconds": 17.28
+    },
+    "gt-stage-05": {
+      "file": "gt-stage-05.mp3",
+      "bytes": 262068,
+      "durationSeconds": 16.27
+    },
+    "gt-stage-06": {
+      "file": "gt-stage-06.mp3",
+      "bytes": 302388,
+      "durationSeconds": 18.79
+    },
+    "gt-stage-07-sw": {
+      "file": "gt-stage-07-sw.mp3",
+      "bytes": 363444,
+      "durationSeconds": 22.61
+    },
+    "gt-stage-08": {
+      "file": "gt-stage-08.mp3",
+      "bytes": 253428,
+      "durationSeconds": 15.73
+    },
+    "gt-stage-07-sw3": {
+      "file": "gt-stage-07-sw3.mp3",
+      "bytes": 316212,
+      "durationSeconds": 19.66
+    },
+    "gt-stage-07-mod": {
+      "file": "gt-stage-07-mod.mp3",
+      "bytes": 350196,
+      "durationSeconds": 21.78
+    },
+    "drill-feeder": {
+      "file": "drill-feeder.mp3",
+      "bytes": 321972,
+      "durationSeconds": 20.02
+    },
+    "drill-spi": {
+      "file": "drill-spi.mp3",
+      "bytes": 304692,
+      "durationSeconds": 18.94
+    },
+    "drill-fai": {
+      "file": "drill-fai.mp3",
+      "bytes": 283380,
+      "durationSeconds": 17.6
+    },
+    "drill-lot": {
+      "file": "drill-lot.mp3",
+      "bytes": 303540,
+      "durationSeconds": 18.86
+    },
+    "xray-classic1008": {
+      "file": "xray-classic1008.mp3",
+      "bytes": 228084,
+      "durationSeconds": 14.15
+    },
+    "xray-ys12": {
+      "file": "xray-ys12.mp3",
+      "bytes": 233268,
+      "durationSeconds": 14.47
+    },
+    "xray-heller": {
+      "file": "xray-heller.mp3",
+      "bytes": 263796,
+      "durationSeconds": 16.38
+    },
+    "xray-coat": {
+      "file": "xray-coat.mp3",
+      "bytes": 232692,
+      "durationSeconds": 14.44
+    },
+    "xray-emc": {
+      "file": "xray-emc.mp3",
+      "bytes": 243636,
+      "durationSeconds": 15.12
+    },
+    "xray-rf": {
+      "file": "xray-rf.mp3",
+      "bytes": 248244,
+      "durationSeconds": 15.41
+    }
+  }
+}

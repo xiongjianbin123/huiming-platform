@@ -1,0 +1,8 @@
+.hm-official-logo { display: inline-block; position: relative; overflow: hidden; flex-shrink: 0; vertical-align: middle; background: #fff; border-radius: 5px; width: 36px; height: 36px; }
+.hm-official-logo > img { position: absolute; display: block; max-width: none; height: auto; width: 181.971831%; left: -40.56338%; top: -15.492958%; }
+.hm-official-logo.hm-official-logo--mark { background: #fff; }
+.hm-official-logo--mark > img { clip-path: inset(18% 0 38% 0); }
+.hm-official-logo--wordmark { width: 128px; height: 36.148148px; border-radius: 3px; }
+.hm-official-logo--wordmark > img { width: 127.546296%; left: -10.87963%; top: -36.47541%; }
+.hm-official-logo--wordmark.hm-official-logo--large { width: 248px; height: 70.037037px; }
+.hm-official-logo--mark.hm-official-logo--large { width: 52px; height: 52px; }

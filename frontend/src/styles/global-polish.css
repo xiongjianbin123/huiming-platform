@@ -1,0 +1,96 @@
+/* Global Aesthetic Foundation — 汇铭智造平台 */
+html,
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(11, 133, 115, 0.18);
+  color: #0f2a22;
+}
+
+/* Custom scrollbars for light surfaces */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cad7cf;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9eb5a8;
+}
+
+/* Custom scrollbars for dark sidebars */
+.ant-layout-sider::-webkit-scrollbar-thumb,
+.mf-sidebar::-webkit-scrollbar-thumb,
+.mf-sidebar nav::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+}
+
+.ant-layout-sider::-webkit-scrollbar-thumb:hover,
+.mf-sidebar::-webkit-scrollbar-thumb:hover,
+.mf-sidebar nav::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+/* Unified Ant Design overlays */
+.ant-modal-content,
+.ant-drawer-content,
+.ant-dropdown-menu,
+.ant-popover-inner,
+.ant-select-dropdown {
+  border-radius: 13px !important;
+  border: 1px solid #dce6e0;
+  box-shadow:
+    0 16px 40px -12px rgba(15, 42, 34, 0.18),
+    0 4px 12px rgba(15, 42, 34, 0.06) !important;
+}
+
+.ant-modal-header {
+  border-bottom: 1px solid #e7eee9 !important;
+  padding-bottom: 12px !important;
+  margin-bottom: 16px !important;
+}
+
+.ant-modal-title {
+  color: #15392f !important;
+  font-weight: 600 !important;
+}
+
+/* Crisp pill StatusTag */
+.hm-status-tag.ant-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 1px 9px;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 20px;
+  margin-inline-end: 0;
+}
+
+.hm-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.hm-status-tag--empty.ant-tag {
+  color: #7b8d83;
+  background: #f4f7f5;
+  border-color: #dce6e0;
+}

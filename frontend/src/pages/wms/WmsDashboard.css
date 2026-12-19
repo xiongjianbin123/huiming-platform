@@ -1,0 +1,234 @@
+/* WMS Dashboard — Precision Industrial Visuals */
+.hm-wms-dashboard .hm-wms-kpis {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.hm-wms-tile {
+  position: relative;
+  text-align: left;
+  font: inherit;
+  min-width: 0;
+  background: linear-gradient(180deg, #ffffff 0%, #fcfdfc 100%);
+  border: 1px solid #dce6e0;
+  border-radius: 13px;
+  padding: 18px 20px;
+  box-shadow:
+    0 1px 2px rgba(21, 57, 47, 0.025),
+    0 6px 16px -8px rgba(21, 57, 47, 0.06);
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.hm-wms-tile::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 16px;
+  right: 16px;
+  height: 2px;
+  border-radius: 0 0 2px 2px;
+  background: linear-gradient(90deg, transparent 0%, rgba(11, 133, 115, 0.35) 50%, transparent 100%);
+}
+
+.hm-wms-tile--interactive {
+  cursor: pointer;
+}
+
+.hm-wms-tile--interactive:hover {
+  transform: translateY(-2px);
+  border-color: #7bb9a3;
+  box-shadow: 0 12px 26px -10px rgba(21, 57, 47, 0.13);
+}
+
+.hm-wms-tile-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #5e7368;
+  margin-bottom: 10px;
+}
+
+.hm-wms-tile-arrow {
+  font-size: 12px;
+  color: #0b8573;
+  transition: transform 180ms ease;
+}
+
+.hm-wms-tile--interactive:hover .hm-wms-tile-arrow {
+  transform: translate(2px, -2px);
+}
+
+.hm-wms-tile-value {
+  font-size: 26px;
+  font-weight: 650;
+  letter-spacing: -0.5px;
+  color: #14362c;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+
+.hm-wms-tile-sub {
+  font-size: 11.5px;
+  color: #7c8e84;
+  margin-top: 6px;
+  line-height: 1.45;
+}
+
+/* Stock Basis Callout */
+.hm-stock-basis {
+  margin: 0 0 20px;
+  border: 1px solid #d2e2d7;
+  border-left: 4px solid #0b7d67;
+  background: linear-gradient(135deg, #f3f8f4 0%, #f9fbf9 100%);
+  padding: 20px 24px;
+  border-radius: 12px;
+  color: #16362c;
+  box-shadow: 0 4px 14px -8px rgba(21, 57, 47, 0.06);
+}
+
+.hm-stock-basis strong {
+  font-size: 15.5px;
+  font-weight: 650;
+  color: #14362c;
+}
+
+.hm-stock-basis p {
+  font-size: 12px;
+  line-height: 1.85;
+  margin: 8px 0 14px;
+  color: #5a6f63;
+  max-width: 860px;
+}
+
+.hm-stock-basis > div:nth-child(2) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+}
+
+.hm-stock-basis > div:nth-child(2) > span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 6px 13px;
+  border-radius: 9px;
+  background: #ffffff;
+  border: 1px solid #d9e5dd;
+  font-size: 12px;
+  color: #5a6f63;
+  box-shadow: 0 1px 2px rgba(21, 57, 47, 0.03);
+}
+
+.hm-stock-basis b {
+  font-size: 20px;
+  font-weight: 650;
+  color: #14362c;
+  font-variant-numeric: tabular-nums;
+}
+
+.hm-stock-basis > small {
+  display: block;
+  font-size: 11px;
+  color: #6b7e73;
+  line-height: 1.75;
+  margin-top: 14px;
+}
+
+/* Unit selector */
+.hm-stock-unit {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+  font-size: 12px;
+  color: #5c7065;
+}
+
+.hm-stock-unit select {
+  min-height: 32px;
+  padding: 4px 12px;
+  color: #163e32;
+  background: #ffffff;
+  border: 1px solid #cbd9d0;
+  border-radius: 7px;
+  font-weight: 500;
+  transition: border-color 160ms ease;
+}
+
+.hm-stock-unit select:hover {
+  border-color: #7bb9a3;
+}
+
+/* Warehouse Bar Row */
+.hm-wh-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 5px 8px;
+  margin: 0 -8px 4px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 160ms ease;
+}
+
+.hm-wh-bar-row:hover {
+  background: #f1f7f4;
+}
+
+/* Breakdown Table */
+.hm-breakdown-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.hm-breakdown-table th {
+  padding: 8px 10px;
+  color: #53695d;
+  font-weight: 600;
+  background: #f3f7f4;
+  border-bottom: 1px solid #dce6e0;
+  font-variant-numeric: tabular-nums;
+}
+
+.hm-breakdown-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #edf2ee;
+  font-variant-numeric: tabular-nums;
+  transition: background-color 140ms ease;
+}
+
+.hm-breakdown-table tbody tr:hover td {
+  background: #f5faf7;
+}
+
+.hm-wms-dashboard button:focus-visible,
+.hm-stock-unit select:focus-visible {
+  outline: 2px solid #0b8573;
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .hm-wms-dashboard .hm-wms-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hm-stock-basis {
+    padding: 16px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hm-wms-dashboard svg *,
+  .hm-wms-dashboard button div,
+  .hm-wms-tile {
+    transition: none !important;
+  }
+}

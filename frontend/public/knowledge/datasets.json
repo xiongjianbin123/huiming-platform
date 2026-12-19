@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ai4i",
+    "title": "预测维护 · AI4I",
+    "source": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+    "attribution": "AI4I 2020 Predictive Maintenance Dataset (2020), UCI Machine Learning Repository, DOI: 10.24432/C5HS5C.",
+    "boundary": "公开合成数据；用于理解故障标签与设备测量的关系，不能推断本厂故障率。",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-10-11",
+    "archive": "/knowledge/ai4i.zip",
+    "sha256": "f601f14294bcf190f9d720676b7f0aea46a26cde9ab8ebc7b4f8174d9d26b252",
+    "count": 10000,
+    "labels": {
+      "未标记故障": 9661,
+      "故障": 339
+    },
+    "transformation": "原始档案保持完整；本预览仅选列、翻译标签并添加行号与缺失计数，保留原标签。独立训练与评价结果见模型评估页，不覆盖本预览原始标签。"
+  },
+  {
+    "id": "secom",
+    "title": "半导体质量 · SECOM",
+    "source": "https://archive.ics.uci.edu/dataset/179/secom",
+    "attribution": "McCann, M. & Johnston, A. (2008). SECOM. UCI Machine Learning Repository, DOI: 10.24432/C54305.",
+    "boundary": "公开半导体过程数据，含缺失值；各匿名变量不对应本厂设备测点。",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-10-11",
+    "archive": "/knowledge/secom.zip",
+    "sha256": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+    "count": 1567,
+    "labels": {
+      "通过": 1463,
+      "失败": 104
+    },
+    "transformation": "原始档案保持完整；本预览仅选列、翻译标签并添加行号与缺失计数，保留原标签。本数据预览未运行预测模型。"
+  },
+  {
+    "id": "steel",
+    "title": "缺陷分类 · Steel Plates",
+    "source": "https://archive.ics.uci.edu/dataset/198/steel+plates+faults",
+    "attribution": "Buscema, M., Terzi, S., & Tastle, W. (2010). Steel Plates Faults. UCI Machine Learning Repository, DOI: 10.24432/C5J88N.",
+    "boundary": "公开钢板缺陷数据；用于练习分类分析，不是 PCB 缺陷样本。",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-10-11",
+    "archive": "/knowledge/steel.zip",
+    "sha256": "cb8eb9859198b63f053e443513036b401746fa517ef58bd17c846c6741c93919",
+    "count": 1941,
+    "labels": {
+      "Pastry": 158,
+      "Z_Scratch": 190,
+      "K_Scratch": 391,
+      "Stains": 72,
+      "Dirtiness": 55,
+      "Bumps": 402,
+      "Other_Faults": 673
+    },
+    "transformation": "原始档案保持完整；本预览仅选列、翻译标签并添加行号与缺失计数，保留原标签。本数据预览未运行预测模型。"
+  }
+]

@@ -1,0 +1,6803 @@
+{
+  "documents": [
+    {
+      "id": "common",
+      "filename": "电工装备智慧物联平台互联供应商数据采集及接口规范 第1部分-通用部分.docx",
+      "relative_path": "小洲云工厂/MOM-ERP-MES-EIP智能工厂软件平台/国家电网智慧物联平台互联供/电工装备智慧物联平台互联供应商数据采集及接口规范 第1部分-通用部分.docx",
+      "sha256": "1c73fbff06cd308bbe7efb979f71e5836b11dc5d0cd9fdadde8834383a9e2c07",
+      "version": "原件未明确现行版次，适用性待核验"
+    },
+    {
+      "id": "electric",
+      "filename": "电工装备智慧物联平台互联供应商数据采集及接口规范第20部分-用电信息采集设备 .docx",
+      "relative_path": "小洲云工厂/MOM-ERP-MES-EIP智能工厂软件平台/国家电网智慧物联平台互联供/电工装备智慧物联平台互联供应商数据采集及接口规范第20部分-用电信息采集设备 .docx",
+      "sha256": "9bda54ed1720bce127d95f28bf61b3a1acf0ab8a0366cb8e91622c04a4ced6e6",
+      "version": "原件未明确现行版次，适用性待核验"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "common:A.1",
+      "document_id": "common",
+      "table_code": "A.1",
+      "title": "A.1.1  供应商向平台发起的报文头信息",
+      "captions": [
+        {
+          "table_index": 16,
+          "text": "表A.1  供应商向平台发起的报文头信息（http header）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "orisys",
+          "type": "Int",
+          "length": "",
+          "requirement": "必选",
+          "description": "调用方",
+          "table_index": 16,
+          "row_index": 2,
+          "caption": "表A.1  供应商向平台发起的报文头信息（http header）"
+        },
+        {
+          "name": "transno",
+          "type": "String",
+          "length": "",
+          "requirement": "必选",
+          "description": "全局交易流水号",
+          "table_index": 16,
+          "row_index": 3,
+          "caption": "表A.1  供应商向平台发起的报文头信息（http header）"
+        },
+        {
+          "name": "operatetype",
+          "type": "String",
+          "length": "",
+          "requirement": "必选",
+          "description": "操作类型",
+          "table_index": 16,
+          "row_index": 4,
+          "caption": "表A.1  供应商向平台发起的报文头信息（http header）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.2",
+      "document_id": "common",
+      "table_code": "A.2",
+      "title": "A.1.2  供应商向平台发起的报文体信息",
+      "captions": [
+        {
+          "table_index": 17,
+          "text": "表A.2  供应商向平台发起的报文体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "Body",
+          "type": "<T>",
+          "length": "",
+          "requirement": "必选",
+          "description": "请求时所需要携带的所有参数",
+          "table_index": 17,
+          "row_index": 2,
+          "caption": "表A.2  供应商向平台发起的报文体信息（http body）"
+        }
+      ],
+      "problems": [
+        {
+          "field": "Body",
+          "reason": "原类型 <T> 的格式语义待核验，未自动改写"
+        }
+      ],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.3",
+      "document_id": "common",
+      "table_code": "A.3",
+      "title": "A.2.1  返回给供应商的报文头信",
+      "captions": [
+        {
+          "table_index": 18,
+          "text": "表A.3  返回给供应商的报文头信息（http header）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "orisys",
+          "type": "Int",
+          "length": "",
+          "requirement": "必选",
+          "description": "来源系统标识",
+          "table_index": 18,
+          "row_index": 2,
+          "caption": "表A.3  返回给供应商的报文头信息（http header）"
+        },
+        {
+          "name": "transno",
+          "type": "String",
+          "length": "",
+          "requirement": "必选",
+          "description": "全局交易流水号",
+          "table_index": 18,
+          "row_index": 3,
+          "caption": "表A.3  返回给供应商的报文头信息（http header）"
+        },
+        {
+          "name": "operatetype",
+          "type": "String",
+          "length": "",
+          "requirement": "必选",
+          "description": "操作类型",
+          "table_index": 18,
+          "row_index": 4,
+          "caption": "表A.3  返回给供应商的报文头信息（http header）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.4",
+      "document_id": "common",
+      "table_code": "A.4",
+      "title": "A.2.2  返回给供应商的报文体信息",
+      "captions": [
+        {
+          "table_index": 19,
+          "text": "表A.4  返回给供应商的报文体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "status",
+          "type": "Int",
+          "length": "",
+          "requirement": "必选",
+          "description": "状态标识",
+          "table_index": 19,
+          "row_index": 2,
+          "caption": "表A.4  返回给供应商的报文体信息（http body）"
+        },
+        {
+          "name": "message",
+          "type": "String",
+          "length": "",
+          "requirement": "必选",
+          "description": "返回提示消息",
+          "table_index": 19,
+          "row_index": 3,
+          "caption": "表A.4  返回给供应商的报文体信息（http body）"
+        },
+        {
+          "name": "data",
+          "type": "Object",
+          "length": "",
+          "requirement": "必选",
+          "description": "返回数据",
+          "table_index": 19,
+          "row_index": 4,
+          "caption": "表A.4  返回给供应商的报文体信息（http body）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.5",
+      "document_id": "common",
+      "table_code": "A.5",
+      "title": "A.3.1.1.1  请求头信息",
+      "captions": [
+        {
+          "table_index": 20,
+          "text": "表A.5  请求头信息（http header）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "orisys",
+          "type": "Int",
+          "length": "",
+          "requirement": "必选",
+          "description": "调用方",
+          "table_index": 20,
+          "row_index": 2,
+          "caption": "表A.5  请求头信息（http header）"
+        },
+        {
+          "name": "transno",
+          "type": "String",
+          "length": "",
+          "requirement": "必选",
+          "description": "全局交易流水号",
+          "table_index": 20,
+          "row_index": 3,
+          "caption": "表A.5  请求头信息（http header）"
+        },
+        {
+          "name": "operatetype",
+          "type": "String",
+          "length": "",
+          "requirement": "必选",
+          "description": "操作类型",
+          "table_index": 20,
+          "row_index": 4,
+          "caption": "表A.5  请求头信息（http header）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.6",
+      "document_id": "common",
+      "table_code": "A.6",
+      "title": "A.3.1.1.2  请求体信息（http body）",
+      "captions": [
+        {
+          "table_index": 21,
+          "text": "表A.6  请求体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 21,
+          "row_index": 2,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "soNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "销售订单号",
+          "table_index": 21,
+          "row_index": 3,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 21,
+          "row_index": 4,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "buyerCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "采购方公司编码",
+          "table_index": 21,
+          "row_index": 5,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "buyerName",
+          "type": "String",
+          "length": "2000",
+          "requirement": "必选",
+          "description": "采购方公司名称",
+          "table_index": 21,
+          "row_index": 6,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "buyerProvince",
+          "type": "String",
+          "length": "10",
+          "requirement": "可选",
+          "description": "采购方公司省份",
+          "table_index": 21,
+          "row_index": 7,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "categoryCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "品类编码",
+          "table_index": 21,
+          "row_index": 8,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "subclassCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "种类编码",
+          "table_index": 21,
+          "row_index": 9,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "soStatus",
+          "type": "Int",
+          "length": "11",
+          "requirement": "可选",
+          "description": "销售订单状态",
+          "table_index": 21,
+          "row_index": 10,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "soItemNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "销售订单行项目号",
+          "table_index": 21,
+          "row_index": 11,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "poItemId",
+          "type": "Long",
+          "length": "19",
+          "requirement": "必选",
+          "description": "采购订单行项目ID",
+          "table_index": 21,
+          "row_index": 12,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "productCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "物资编码",
+          "table_index": 21,
+          "row_index": 13,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "productName",
+          "type": "String",
+          "length": "1000",
+          "requirement": "必选",
+          "description": "物资名称",
+          "table_index": 21,
+          "row_index": 14,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "productUnit",
+          "type": "String",
+          "length": "5",
+          "requirement": "必选",
+          "description": "物资单位",
+          "table_index": 21,
+          "row_index": 15,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "productAmount",
+          "type": "String",
+          "length": "2000",
+          "requirement": "必选",
+          "description": "物资数量",
+          "table_index": 21,
+          "row_index": 16,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 21,
+          "row_index": 17,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 21,
+          "row_index": 18,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 21,
+          "row_index": 19,
+          "caption": "表A.6  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 21,
+          "row_index": 20,
+          "caption": "表A.6  请求体信息（http body）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.7",
+      "document_id": "common",
+      "table_code": "A.7",
+      "title": "A.3.1.1.3  响应体报文信息",
+      "captions": [
+        {
+          "table_index": 22,
+          "text": "表A.7  响应体报文信息"
+        }
+      ],
+      "fields": [
+        {
+          "name": "poNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "采购订单编码",
+          "table_index": 22,
+          "row_index": 2,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "poItemNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "采购订单行项目号",
+          "table_index": 22,
+          "row_index": 3,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "poItemId",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "采购订单行项目id",
+          "table_index": 22,
+          "row_index": 4,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "subclassCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "种类编码",
+          "table_index": 22,
+          "row_index": 5,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "subclassName",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "种类名称",
+          "table_index": 22,
+          "row_index": 6,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "conCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "合同序号",
+          "table_index": 22,
+          "row_index": 7,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "conName",
+          "type": "String",
+          "length": "200",
+          "requirement": "",
+          "description": "合同名称",
+          "table_index": 22,
+          "row_index": 8,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "buyerName",
+          "type": "String",
+          "length": "200",
+          "requirement": "",
+          "description": "采购方公司名称",
+          "table_index": 22,
+          "row_index": 9,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "buyerCode",
+          "type": "String",
+          "length": "200",
+          "requirement": "",
+          "description": "采购方公司编码",
+          "table_index": 22,
+          "row_index": 10,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "materialCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "采购方物料编码",
+          "table_index": 22,
+          "row_index": 11,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "materialDesc",
+          "type": "String",
+          "length": "255",
+          "requirement": "",
+          "description": "采购方物料描述",
+          "table_index": 22,
+          "row_index": 12,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "amount",
+          "type": "String",
+          "length": "18",
+          "requirement": "",
+          "description": "采购数量",
+          "table_index": 22,
+          "row_index": 13,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "sellerConCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "合同序号",
+          "table_index": 22,
+          "row_index": 14,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "serialNumber",
+          "type": "String",
+          "length": "100",
+          "requirement": "",
+          "description": "技术规范流水号",
+          "table_index": 22,
+          "row_index": 15,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "sellerSignTime",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "合同签订日期",
+          "table_index": 22,
+          "row_index": 16,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "conType",
+          "type": "Int",
+          "length": "5",
+          "requirement": "",
+          "description": "合同类型",
+          "table_index": 22,
+          "row_index": 17,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "prjCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "项目序号",
+          "table_index": 22,
+          "row_index": 18,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "prjName",
+          "type": "String",
+          "length": "200",
+          "requirement": "",
+          "description": "工程项目名称",
+          "table_index": 22,
+          "row_index": 19,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "matCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "",
+          "description": "物资编码",
+          "table_index": 22,
+          "row_index": 20,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "fixedTechId",
+          "type": "String",
+          "length": "20",
+          "requirement": "",
+          "description": "采购技术固化ID",
+          "table_index": 22,
+          "row_index": 21,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "pkgNo",
+          "type": "String",
+          "length": "50",
+          "requirement": "",
+          "description": "合同包号",
+          "table_index": 22,
+          "row_index": 22,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "bidBatCode",
+          "type": "String",
+          "length": "405",
+          "requirement": "",
+          "description": "招标批次号",
+          "table_index": 22,
+          "row_index": 23,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "extDes",
+          "type": "String",
+          "length": "2400",
+          "requirement": "",
+          "description": "固化ID描述",
+          "table_index": 22,
+          "row_index": 24,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "matMaxCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "物资大类编码",
+          "table_index": 22,
+          "row_index": 25,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "matMedCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "物资中类编码",
+          "table_index": 22,
+          "row_index": 26,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "matMinCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "",
+          "description": "物资小类编码",
+          "table_index": 22,
+          "row_index": 27,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "matMaxName",
+          "type": "String",
+          "length": "100",
+          "requirement": "",
+          "description": "物资大类名称",
+          "table_index": 22,
+          "row_index": 28,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "matMedName",
+          "type": "String",
+          "length": "100",
+          "requirement": "",
+          "description": "物资中类名称",
+          "table_index": 22,
+          "row_index": 29,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "matMinName",
+          "type": "String",
+          "length": "100",
+          "requirement": "",
+          "description": "物资小类名称",
+          "table_index": 22,
+          "row_index": 30,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "modifyTime",
+          "type": "String",
+          "length": "100",
+          "requirement": "",
+          "description": "更新时间",
+          "table_index": 22,
+          "row_index": 31,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "pageSize",
+          "type": "Int",
+          "length": "10",
+          "requirement": "",
+          "description": "每页条数",
+          "table_index": 22,
+          "row_index": 32,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "pageNum",
+          "type": "Int",
+          "length": "10",
+          "requirement": "",
+          "description": "当前页码",
+          "table_index": 22,
+          "row_index": 33,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "pageCount",
+          "type": "Int",
+          "length": "10",
+          "requirement": "",
+          "description": "页数",
+          "table_index": 22,
+          "row_index": 34,
+          "caption": "表A.7  响应体报文信息"
+        },
+        {
+          "name": "total",
+          "type": "Int",
+          "length": "10",
+          "requirement": "",
+          "description": "总记录数",
+          "table_index": 22,
+          "row_index": 35,
+          "caption": "表A.7  响应体报文信息"
+        }
+      ],
+      "problems": [
+        {
+          "field": "poNo",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "poItemNo",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "poItemId",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "subclassCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "subclassName",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "conCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "conName",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "buyerName",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "buyerCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "materialCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "materialDesc",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "amount",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "sellerConCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "serialNumber",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "sellerSignTime",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "conType",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "prjCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "prjName",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "matCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "fixedTechId",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "pkgNo",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "bidBatCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "extDes",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "matMaxCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "matMedCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "matMinCode",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "matMaxName",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "matMedName",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "matMinName",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "modifyTime",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "pageSize",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "pageNum",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "pageCount",
+          "reason": "原必填选项未明确，需核对原件"
+        },
+        {
+          "field": "total",
+          "reason": "原必填选项未明确，需核对原件"
+        }
+      ],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.10",
+      "document_id": "common",
+      "table_code": "A.10",
+      "title": "A.3.3.1.1  请求头信息",
+      "captions": [
+        {
+          "table_index": 26,
+          "text": "表A.10  请求头信息(http header)"
+        }
+      ],
+      "fields": [
+        {
+          "name": "orisys",
+          "type": "Int",
+          "length": "",
+          "requirement": "必选",
+          "description": "调用方",
+          "table_index": 26,
+          "row_index": 2,
+          "caption": "表A.10  请求头信息(http header)"
+        },
+        {
+          "name": "transno",
+          "type": "String",
+          "length": "",
+          "requirement": "必选",
+          "description": "全局交易流水号",
+          "table_index": 26,
+          "row_index": 3,
+          "caption": "表A.10  请求头信息(http header)"
+        },
+        {
+          "name": "operatetype",
+          "type": "String",
+          "length": "",
+          "requirement": "必选",
+          "description": "操作类型",
+          "table_index": 26,
+          "row_index": 4,
+          "caption": "表A.10  请求头信息(http header)"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.11",
+      "document_id": "common",
+      "table_code": "A.11",
+      "title": "A.3.3.1.2  请求体信息",
+      "captions": [
+        {
+          "table_index": 27,
+          "text": "表A.11  请求体信息(http header)"
+        },
+        {
+          "table_index": 28,
+          "text": "表A.11  （续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 27,
+          "row_index": 2,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "soNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "销售订单号",
+          "table_index": 27,
+          "row_index": 3,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 27,
+          "row_index": 4,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "buyerCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "采购方公司编码",
+          "table_index": 27,
+          "row_index": 5,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "buyerName",
+          "type": "String",
+          "length": "2000",
+          "requirement": "必选",
+          "description": "采购方公司名称",
+          "table_index": 27,
+          "row_index": 6,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "buyerProvince",
+          "type": "String",
+          "length": "10",
+          "requirement": "可选",
+          "description": "采购方公司省份",
+          "table_index": 27,
+          "row_index": 7,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "categoryCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "品类编码",
+          "table_index": 27,
+          "row_index": 8,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "subclassCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "种类编码",
+          "table_index": 27,
+          "row_index": 9,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "soStatus",
+          "type": "Int",
+          "length": "11",
+          "requirement": "可选",
+          "description": "销售订单状态",
+          "table_index": 27,
+          "row_index": 10,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "soItemNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "销售订单行项目号",
+          "table_index": 27,
+          "row_index": 11,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "poItemId",
+          "type": "Long",
+          "length": "19",
+          "requirement": "必选",
+          "description": "采购订单行项目ID",
+          "table_index": 27,
+          "row_index": 12,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "productCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "物资编码",
+          "table_index": 27,
+          "row_index": 13,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "productName",
+          "type": "String",
+          "length": "1000",
+          "requirement": "必选",
+          "description": "物资名称",
+          "table_index": 27,
+          "row_index": 14,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "productUnit",
+          "type": "String",
+          "length": "5",
+          "requirement": "必选",
+          "description": "物资单位",
+          "table_index": 27,
+          "row_index": 15,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "productAmount",
+          "type": "String",
+          "length": "2000",
+          "requirement": "必选",
+          "description": "物资数量",
+          "table_index": 27,
+          "row_index": 16,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 27,
+          "row_index": 17,
+          "caption": "表A.11  请求体信息(http header)"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 28,
+          "row_index": 2,
+          "caption": "表A.11  （续）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 28,
+          "row_index": 3,
+          "caption": "表A.11  （续）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 28,
+          "row_index": 4,
+          "caption": "表A.11  （续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.12",
+      "document_id": "common",
+      "table_code": "A.12",
+      "title": "A.3.4 生产订单信息维护接口",
+      "captions": [
+        {
+          "table_index": 29,
+          "text": "A.12  请求体信息（http body）"
+        },
+        {
+          "table_index": 30,
+          "text": "A.12  （续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 29,
+          "row_index": 2,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "ipoType",
+          "type": "Int",
+          "length": "11",
+          "requirement": "必选",
+          "description": "订单类型",
+          "table_index": 29,
+          "row_index": 3,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 29,
+          "row_index": 4,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "supplierName",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "供应商名称",
+          "table_index": 29,
+          "row_index": 5,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "ipoNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "生产订单号",
+          "table_index": 29,
+          "row_index": 6,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "categoryCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "品类编码",
+          "table_index": 29,
+          "row_index": 7,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "subclassCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "种类编码",
+          "table_index": 29,
+          "row_index": 8,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "scheduleCode",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "排产计划编码",
+          "table_index": 29,
+          "row_index": 9,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "poItemId",
+          "type": "Long",
+          "length": "19",
+          "requirement": "必选",
+          "description": "采购订单行项目ID（供货单行项目ID）或销售订单号",
+          "table_index": 29,
+          "row_index": 10,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "dataType",
+          "type": "Int",
+          "length": "10",
+          "requirement": "可选",
+          "description": "数据关联类型",
+          "table_index": 29,
+          "row_index": 11,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "soItemNo",
+          "type": "Long",
+          "length": "19",
+          "requirement": "可选",
+          "description": "销售订单行项目号",
+          "table_index": 29,
+          "row_index": 12,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "materialsCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "厂家物料编码",
+          "table_index": 29,
+          "row_index": 13,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "materialsName",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "厂家物料名称",
+          "table_index": 29,
+          "row_index": 14,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "materialsUnit",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "厂家物资单位",
+          "table_index": 29,
+          "row_index": 15,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "materialsDesc",
+          "type": "String",
+          "length": "200",
+          "requirement": "必选",
+          "description": "厂家物料描述",
+          "table_index": 29,
+          "row_index": 16,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "amount",
+          "type": "Decimal",
+          "length": "(15,3)",
+          "requirement": "必选",
+          "description": "生产数量",
+          "table_index": 29,
+          "row_index": 17,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "unit",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "计量单位",
+          "table_index": 29,
+          "row_index": 18,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "productIdGrpNo",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "物资ID分组",
+          "table_index": 29,
+          "row_index": 19,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "productIdType",
+          "type": "String",
+          "length": "10",
+          "requirement": "可选",
+          "description": "物资ID类型",
+          "table_index": 29,
+          "row_index": 20,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "productModel",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "产品型号",
+          "table_index": 29,
+          "row_index": 21,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "planStartDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "计划开始日期",
+          "table_index": 29,
+          "row_index": 22,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "planFinishDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "计划完成日期",
+          "table_index": 29,
+          "row_index": 23,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "actualStartDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "可选",
+          "description": "实际开始日期",
+          "table_index": 29,
+          "row_index": 24,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "actualFinishDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "可选",
+          "description": "实际完成日期",
+          "table_index": 29,
+          "row_index": 25,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "plantName",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "生产工厂名称",
+          "table_index": 29,
+          "row_index": 26,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "workshopName",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "生产车间名称",
+          "table_index": 29,
+          "row_index": 27,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "ipoStatus",
+          "type": "Int",
+          "length": "11",
+          "requirement": "可选",
+          "description": "生产订单状态",
+          "table_index": 29,
+          "row_index": 28,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "center",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "生产中心",
+          "table_index": 29,
+          "row_index": 29,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 29,
+          "row_index": 30,
+          "caption": "A.12  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 30,
+          "row_index": 2,
+          "caption": "A.12  （续）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 30,
+          "row_index": 3,
+          "caption": "A.12  （续）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 30,
+          "row_index": 4,
+          "caption": "A.12  （续）"
+        }
+      ],
+      "problems": [
+        {
+          "field": "poItemId",
+          "reason": "正文生产订单信息维护允许用&拼接多个采购行项目ID，但表A.12声明Long；单条与多条表示规则需接口方确认，暂不推测类型转换"
+        }
+      ],
+      "equipment_ids": [],
+      "unresolved_fields": [
+        "poItemId"
+      ]
+    },
+    {
+      "id": "common:A.13",
+      "document_id": "common",
+      "table_code": "A.13",
+      "title": "A.3.5 生产工单信息维护接口",
+      "captions": [
+        {
+          "table_index": 31,
+          "text": "A.13  请求体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 31,
+          "row_index": 2,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "ipoNo",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "供应商生产订单序号",
+          "table_index": 31,
+          "row_index": 3,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 31,
+          "row_index": 4,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "supplierName",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "供应商名称",
+          "table_index": 31,
+          "row_index": 5,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "woNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "生产工单编码",
+          "table_index": 31,
+          "row_index": 6,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "categoryCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "品类编码",
+          "table_index": 31,
+          "row_index": 7,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "subclassCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "种类编码",
+          "table_index": 31,
+          "row_index": 8,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "materialsCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "厂家物料编码",
+          "table_index": 31,
+          "row_index": 9,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "materialsDescription",
+          "type": "String",
+          "length": "200",
+          "requirement": "可选",
+          "description": "厂家物料描述",
+          "table_index": 31,
+          "row_index": 10,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "materialsBatch",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "物料批次",
+          "table_index": 31,
+          "row_index": 11,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "amount",
+          "type": "String",
+          "length": "2000",
+          "requirement": "必选",
+          "description": "生产数量",
+          "table_index": 31,
+          "row_index": 12,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "unit",
+          "type": "String",
+          "length": "5",
+          "requirement": "必选",
+          "description": "计量单位",
+          "table_index": 31,
+          "row_index": 13,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "planStartDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "计划开始日期",
+          "table_index": 31,
+          "row_index": 14,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "planFinishDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "计划完成日期",
+          "table_index": 31,
+          "row_index": 15,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "actualStartDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "可选",
+          "description": "实际开始日期",
+          "table_index": 31,
+          "row_index": 16,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "actualFinishDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "可选",
+          "description": "实际完成日期",
+          "table_index": 31,
+          "row_index": 17,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "woStatus",
+          "type": "Int",
+          "length": "11",
+          "requirement": "必选",
+          "description": "工单状态",
+          "table_index": 31,
+          "row_index": 18,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "entityCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "实物ID",
+          "table_index": 31,
+          "row_index": 19,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "processRouteNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "工艺路线编码",
+          "table_index": 31,
+          "row_index": 20,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "voltageLevel",
+          "type": "String",
+          "length": "32",
+          "requirement": "可选",
+          "description": "电压等级",
+          "table_index": 31,
+          "row_index": 21,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 31,
+          "row_index": 22,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 31,
+          "row_index": 23,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 31,
+          "row_index": 24,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 31,
+          "row_index": 25,
+          "caption": "A.13  请求体信息（http body）"
+        },
+        {
+          "name": "modelSpec",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "产品型号规格",
+          "table_index": 31,
+          "row_index": 26,
+          "caption": "A.13  请求体信息（http body）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.14",
+      "document_id": "common",
+      "table_code": "A.14",
+      "title": "A.3.6.1  排产计划主体信息维护接口请求体应符合表A.14规定。",
+      "captions": [
+        {
+          "table_index": 32,
+          "text": "A.14  请求体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 32,
+          "row_index": 2,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 32,
+          "row_index": 3,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "supplierName",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "供应商名称",
+          "table_index": 32,
+          "row_index": 4,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "poItemId",
+          "type": "Long",
+          "length": "19",
+          "requirement": "必选",
+          "description": "采购订单行项目 ID",
+          "table_index": 32,
+          "row_index": 5,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "scheduleCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "排产计划编码",
+          "table_index": 32,
+          "row_index": 6,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "provCoCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "省公司单位编码",
+          "table_index": 32,
+          "row_index": 7,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "provCoName",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "省公司单位名称",
+          "table_index": 32,
+          "row_index": 8,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "planPeriod",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "计划工期（天数）",
+          "table_index": 32,
+          "row_index": 9,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "actualPeriod",
+          "type": "String",
+          "length": "60",
+          "requirement": "可选",
+          "description": "实际工期",
+          "table_index": 32,
+          "row_index": 10,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "schedule",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "进度",
+          "table_index": 32,
+          "row_index": 11,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "dueDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "交付日期（最后日期，底线）",
+          "table_index": 32,
+          "row_index": 12,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "planStartDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "计划开始日期",
+          "table_index": 32,
+          "row_index": 13,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "planFinishDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "计划完成日期",
+          "table_index": 32,
+          "row_index": 14,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "actualStartDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "可选",
+          "description": "实际开始日期",
+          "table_index": 32,
+          "row_index": 15,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "actualFinishDate",
+          "type": "Date",
+          "length": "—",
+          "requirement": "可选",
+          "description": "实际完成日期",
+          "table_index": 32,
+          "row_index": 16,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "categoryCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "品类编码",
+          "table_index": 32,
+          "row_index": 17,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "subclassCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "种类编码",
+          "table_index": 32,
+          "row_index": 18,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 32,
+          "row_index": 19,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 32,
+          "row_index": 20,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 32,
+          "row_index": 21,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 32,
+          "row_index": 22,
+          "caption": "A.14  请求体信息（http body）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 32,
+          "row_index": 23,
+          "caption": "A.14  请求体信息（http body）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.15",
+      "document_id": "common",
+      "table_code": "A.15",
+      "title": "A.3.6.2  排产计划关联的工单信息维护接口请求体应符合表A.15的规定。",
+      "captions": [
+        {
+          "table_index": 33,
+          "text": "A.15  请求体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "batchCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "排产批次号",
+          "table_index": 33,
+          "row_index": 2,
+          "caption": "A.15  请求体信息（http body）"
+        },
+        {
+          "name": "scheduleWo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "排产工单号",
+          "table_index": 33,
+          "row_index": 3,
+          "caption": "A.15  请求体信息（http body）"
+        },
+        {
+          "name": "matCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "物料编码",
+          "table_index": 33,
+          "row_index": 4,
+          "caption": "A.15  请求体信息（http body）"
+        },
+        {
+          "name": "matDesc",
+          "type": "String",
+          "length": "500",
+          "requirement": "必选",
+          "description": "物料描述",
+          "table_index": 33,
+          "row_index": 5,
+          "caption": "A.15  请求体信息（http body）"
+        },
+        {
+          "name": "scheduleAmount",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "排产数量",
+          "table_index": 33,
+          "row_index": 6,
+          "caption": "A.15  请求体信息（http body）"
+        },
+        {
+          "name": "scheduleUnit",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "计量单位",
+          "table_index": 33,
+          "row_index": 7,
+          "caption": "A.15  请求体信息（http body）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 33,
+          "row_index": 8,
+          "caption": "A.15  请求体信息（http body）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.16",
+      "document_id": "common",
+      "table_code": "A.16",
+      "title": "A.3.6.3  排产计划关联的工序信息维护接口请求体应符合表A.16的规定。",
+      "captions": [
+        {
+          "table_index": 34,
+          "text": "A.16  请求体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "processCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "工序号",
+          "table_index": 34,
+          "row_index": 2,
+          "caption": "A.16  请求体信息（http body）"
+        },
+        {
+          "name": "processName",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "工序名称",
+          "table_index": 34,
+          "row_index": 3,
+          "caption": "A.16  请求体信息（http body）"
+        },
+        {
+          "name": "planStartDate",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "计划开始日期",
+          "table_index": 34,
+          "row_index": 4,
+          "caption": "A.16  请求体信息（http body）"
+        },
+        {
+          "name": "planFinishDate",
+          "type": "String",
+          "length": "500",
+          "requirement": "必选",
+          "description": "计划完成日期",
+          "table_index": 34,
+          "row_index": 5,
+          "caption": "A.16  请求体信息（http body）"
+        },
+        {
+          "name": "actualStartDate",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "实际开始日期",
+          "table_index": 34,
+          "row_index": 6,
+          "caption": "A.16  请求体信息（http body）"
+        },
+        {
+          "name": "actualFinishDate",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "实际完成日期",
+          "table_index": 34,
+          "row_index": 7,
+          "caption": "A.16  请求体信息（http body）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 34,
+          "row_index": 8,
+          "caption": "A.16  请求体信息（http body）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.17",
+      "document_id": "common",
+      "table_code": "A.17",
+      "title": "A.3.7 报工信息维护接口",
+      "captions": [
+        {
+          "table_index": 35,
+          "text": "表A.17  请求体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 35,
+          "row_index": 2,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 35,
+          "row_index": 3,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "ipoNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "生产订单序号",
+          "table_index": 35,
+          "row_index": 4,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "insideNo",
+          "type": "String",
+          "length": "60",
+          "requirement": "可选",
+          "description": "产品内部ID号",
+          "table_index": 35,
+          "row_index": 5,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "deviceNo",
+          "type": "String",
+          "length": "255",
+          "requirement": "可选",
+          "description": "设备序号",
+          "table_index": 35,
+          "row_index": 6,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "productBatchNo",
+          "type": "String",
+          "length": "200",
+          "requirement": "必选",
+          "description": "生产批次号",
+          "table_index": 35,
+          "row_index": 7,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "processName",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "工序名称",
+          "table_index": 35,
+          "row_index": 8,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "categoryCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "品类编码",
+          "table_index": 35,
+          "row_index": 9,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "subclassCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "种类编码",
+          "table_index": 35,
+          "row_index": 10,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "processCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "工序编码",
+          "table_index": 35,
+          "row_index": 11,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "processNo",
+          "type": "String",
+          "length": "60",
+          "requirement": "可选",
+          "description": "生产工艺路线编码",
+          "table_index": 35,
+          "row_index": 12,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "workshopId",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "生产车间ID",
+          "table_index": 35,
+          "row_index": 13,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "workshopCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "生产车间编码",
+          "table_index": 35,
+          "row_index": 14,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "workshopName",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "生产车间名称",
+          "table_index": 35,
+          "row_index": 15,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "woNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "生产工单序号",
+          "table_index": 35,
+          "row_index": 16,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "productId",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "实物ID，如用户侧实物ID",
+          "table_index": 35,
+          "row_index": 17,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 35,
+          "row_index": 18,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "Datetime",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 35,
+          "row_index": 19,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "planStartTime",
+          "type": "Datetime",
+          "length": "—",
+          "requirement": "可选",
+          "description": "计划开始时间",
+          "table_index": 35,
+          "row_index": 20,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "planEndTime",
+          "type": "Datetime",
+          "length": "—",
+          "requirement": "可选",
+          "description": "计划结束时间",
+          "table_index": 35,
+          "row_index": 21,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "actualStartDate",
+          "type": "Datetime",
+          "length": "—",
+          "requirement": "可选",
+          "description": "实际开始时间",
+          "table_index": 35,
+          "row_index": 22,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "actualFinishDate",
+          "type": "Datetime",
+          "length": "—",
+          "requirement": "可选",
+          "description": "实际结束时间",
+          "table_index": 35,
+          "row_index": 23,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "orderStatus",
+          "type": "Int",
+          "length": "11",
+          "requirement": "可选",
+          "description": "订单状态",
+          "table_index": 35,
+          "row_index": 24,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "buyerProvince",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "客户所属省份",
+          "table_index": 35,
+          "row_index": 25,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 35,
+          "row_index": 26,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 35,
+          "row_index": 27,
+          "caption": "表A.17  请求体信息（http body）"
+        },
+        {
+          "name": "wavyStatus",
+          "type": "byte",
+          "length": "19",
+          "requirement": "可选",
+          "description": "波形信息",
+          "table_index": 35,
+          "row_index": 28,
+          "caption": "表A.17  请求体信息（http body）"
+        }
+      ],
+      "problems": [
+        {
+          "field": "wavyStatus",
+          "reason": "原类型 byte 的格式语义待核验，未自动改写"
+        }
+      ],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.18",
+      "document_id": "common",
+      "table_code": "A.18",
+      "title": "A.3.8  重点原材料库存信息接口",
+      "captions": [
+        {
+          "table_index": 36,
+          "text": "表A.18  请求体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 36,
+          "row_index": 2,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 36,
+          "row_index": 3,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "supplierName",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "供应商名称",
+          "table_index": 36,
+          "row_index": 4,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "matName",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料名称",
+          "table_index": 36,
+          "row_index": 5,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "matCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料编码",
+          "table_index": 36,
+          "row_index": 6,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "matNum",
+          "type": "double",
+          "length": "—",
+          "requirement": "必选",
+          "description": "原材料库存数量",
+          "table_index": 36,
+          "row_index": 7,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "matUnit",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "原材料单位",
+          "table_index": 36,
+          "row_index": 8,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "matDescription",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "原材料描述",
+          "table_index": 36,
+          "row_index": 9,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "matProdAddr",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "原材料产地",
+          "table_index": 36,
+          "row_index": 10,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "productName",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "物资名称",
+          "table_index": 36,
+          "row_index": 11,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "speModels",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "规格型号描述",
+          "table_index": 36,
+          "row_index": 12,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "matSupplierName",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "原材料的供应商名称",
+          "table_index": 36,
+          "row_index": 13,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "matVoltageLevel",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "原材料电压等级",
+          "table_index": 36,
+          "row_index": 14,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "storeCity",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "存放地点所在市",
+          "table_index": 36,
+          "row_index": 15,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 36,
+          "row_index": 16,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "Datetime",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 36,
+          "row_index": 17,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 36,
+          "row_index": 18,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 36,
+          "row_index": 19,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 36,
+          "row_index": 20,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "batchCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "入库批次号",
+          "table_index": 36,
+          "row_index": 21,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "putStorageTime",
+          "type": "Datetime",
+          "length": "—",
+          "requirement": "可选",
+          "description": "入库时间",
+          "table_index": 36,
+          "row_index": 22,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "productAmount",
+          "type": "double",
+          "length": "0",
+          "requirement": "必选",
+          "description": "当前入库批次库存剩余数量",
+          "table_index": 36,
+          "row_index": 23,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreatetime",
+          "type": "Datetime",
+          "length": "是",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 36,
+          "row_index": 24,
+          "caption": "表A.18  请求体信息（http body）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 36,
+          "row_index": 25,
+          "caption": "表A.18  请求体信息（http body）"
+        }
+      ],
+      "problems": [
+        {
+          "field": "matNum",
+          "reason": "原类型 double 的格式语义待核验，未自动改写"
+        },
+        {
+          "field": "productAmount",
+          "reason": "原类型 double 的格式语义待核验，未自动改写"
+        },
+        {
+          "field": "remark",
+          "reason": "续表出现同名字段，需核对原件，不合并覆盖"
+        }
+      ],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.19",
+      "document_id": "common",
+      "table_code": "A.19",
+      "title": "A.3.9  实物ID信息接口",
+      "captions": [
+        {
+          "table_index": 37,
+          "text": "表A.19  请求体信息（http body）"
+        },
+        {
+          "table_index": 38,
+          "text": "表A.19  （续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 37,
+          "row_index": 2,
+          "caption": "表A.19  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 37,
+          "row_index": 3,
+          "caption": "表A.19  请求体信息（http body）"
+        },
+        {
+          "name": "supplierName",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "供应商名称",
+          "table_index": 37,
+          "row_index": 4,
+          "caption": "表A.19  请求体信息（http body）"
+        },
+        {
+          "name": "entityCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "实物ID",
+          "table_index": 37,
+          "row_index": 5,
+          "caption": "表A.19  请求体信息（http body）"
+        },
+        {
+          "name": "poItemId",
+          "type": "Long",
+          "length": "19",
+          "requirement": "必选",
+          "description": "采购订单行项目ID",
+          "table_index": 38,
+          "row_index": 2,
+          "caption": "表A.19  （续）"
+        },
+        {
+          "name": "entityStatus",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "实物生产状态",
+          "table_index": 38,
+          "row_index": 3,
+          "caption": "表A.19  （续）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 38,
+          "row_index": 4,
+          "caption": "表A.19  （续）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "Datetime",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 38,
+          "row_index": 5,
+          "caption": "表A.19  （续）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 38,
+          "row_index": 6,
+          "caption": "表A.19  （续）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 38,
+          "row_index": 7,
+          "caption": "表A.19  （续）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 38,
+          "row_index": 8,
+          "caption": "表A.19  （续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.20",
+      "document_id": "common",
+      "table_code": "A.20",
+      "title": "A.3.10.1  供货单信息维护接口请求头应符合表A.20的规定。",
+      "captions": [
+        {
+          "table_index": 39,
+          "text": "表A.20  请求头信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "orisys",
+          "type": "Int",
+          "length": "8",
+          "requirement": "必选",
+          "description": "调用方",
+          "table_index": 39,
+          "row_index": 2,
+          "caption": "表A.20  请求头信息（http body）"
+        },
+        {
+          "name": "transno",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "全局交易流水号",
+          "table_index": 39,
+          "row_index": 3,
+          "caption": "表A.20  请求头信息（http body）"
+        },
+        {
+          "name": "operatetype",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "操作类型",
+          "table_index": 39,
+          "row_index": 4,
+          "caption": "表A.20  请求头信息（http body）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.21",
+      "document_id": "common",
+      "table_code": "A.21",
+      "title": "A.3.10.2  供货单信息维护接口请求体应符合表A.21的规定。",
+      "captions": [
+        {
+          "table_index": 40,
+          "text": "表A.21  请求体信息（http body）"
+        },
+        {
+          "table_index": 41,
+          "text": "表A.21  （续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "12",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 40,
+          "row_index": 2,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 40,
+          "row_index": 3,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "conType",
+          "type": "Int",
+          "length": "11",
+          "requirement": "必选",
+          "description": "合同类型",
+          "table_index": 40,
+          "row_index": 4,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "supplyNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "采购供货单序号",
+          "table_index": 40,
+          "row_index": 5,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "conCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "合同序号",
+          "table_index": 40,
+          "row_index": 6,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "sellerSignTime",
+          "type": "String",
+          "length": "30",
+          "requirement": "可选",
+          "description": "合同签订日期",
+          "table_index": 40,
+          "row_index": 7,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "prjName",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "工程项目名称",
+          "table_index": 40,
+          "row_index": 8,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "conName",
+          "type": "String",
+          "length": "200",
+          "requirement": "可选",
+          "description": "合同名称",
+          "table_index": 40,
+          "row_index": 9,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "sellerConCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "合同序号",
+          "table_index": 40,
+          "row_index": 10,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "matMaxCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "物资大类序号",
+          "table_index": 40,
+          "row_index": 11,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "matMedCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "物资中类序号",
+          "table_index": 40,
+          "row_index": 12,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "matMinCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "物资小类序号",
+          "table_index": 40,
+          "row_index": 13,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "matMaxName",
+          "type": "String",
+          "length": "128",
+          "requirement": "可选",
+          "description": "物资大类名称",
+          "table_index": 40,
+          "row_index": 14,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "matMedName",
+          "type": "String",
+          "length": "128",
+          "requirement": "可选",
+          "description": "物资中类名称",
+          "table_index": 40,
+          "row_index": 15,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "matMinName",
+          "type": "String",
+          "length": "128",
+          "requirement": "可选",
+          "description": "物资小类名称",
+          "table_index": 40,
+          "row_index": 16,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "cargoName",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "货物名称",
+          "table_index": 40,
+          "row_index": 17,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "categoryCode",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "品类编码",
+          "table_index": 40,
+          "row_index": 18,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "subclassCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "种类编码",
+          "table_index": 40,
+          "row_index": 19,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "purchaseName",
+          "type": "String",
+          "length": "1000",
+          "requirement": "必选",
+          "description": "采购方公司名称",
+          "table_index": 40,
+          "row_index": 20,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "purchaseCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "采购方公司编码",
+          "table_index": 40,
+          "row_index": 21,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "poItemNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供货单项目号",
+          "table_index": 40,
+          "row_index": 22,
+          "caption": "表A.21  请求体信息（http body）"
+        },
+        {
+          "name": "receivedName",
+          "type": "String",
+          "length": "255",
+          "requirement": "必选",
+          "description": "供货单行项目收货方公司名称",
+          "table_index": 41,
+          "row_index": 2,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "materialCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供货单行项目供应商侧物料编码",
+          "table_index": 41,
+          "row_index": 3,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "materialDesc",
+          "type": "String",
+          "length": "1000",
+          "requirement": "必选",
+          "description": "供货单行项目物料描述",
+          "table_index": 41,
+          "row_index": 4,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "MaterialCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "供货单行项目平台侧物料编码",
+          "table_index": 41,
+          "row_index": 5,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "MaterialDesc",
+          "type": "String",
+          "length": "255",
+          "requirement": "可选",
+          "description": "供货单行项目国平台侧物料描述",
+          "table_index": 41,
+          "row_index": 6,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "amount",
+          "type": "String",
+          "length": "1000",
+          "requirement": "必选",
+          "description": "供货单行项目采购数量",
+          "table_index": 41,
+          "row_index": 7,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "measUnit",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供货单行项目计量单位",
+          "table_index": 41,
+          "row_index": 8,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 41,
+          "row_index": 9,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "String",
+          "length": "30",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 41,
+          "row_index": 10,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 41,
+          "row_index": 11,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 41,
+          "row_index": 12,
+          "caption": "表A.21  （续）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 41,
+          "row_index": 13,
+          "caption": "表A.21  （续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.22",
+      "document_id": "common",
+      "table_code": "A.22",
+      "title": "A.3.11 备品备件库存信息维护接口",
+      "captions": [
+        {
+          "table_index": 42,
+          "text": "表A.22  请求体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 42,
+          "row_index": 2,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 42,
+          "row_index": 3,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "supplierName",
+          "type": "Sting",
+          "length": "50",
+          "requirement": "必选",
+          "description": "供应商名称",
+          "table_index": 42,
+          "row_index": 4,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "spareProductCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "备品备件序号",
+          "table_index": 42,
+          "row_index": 5,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "productDec",
+          "type": "String",
+          "length": "1000",
+          "requirement": "必选",
+          "description": "备品备件描述",
+          "table_index": 42,
+          "row_index": 6,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "productAmount",
+          "type": "Int",
+          "length": "10",
+          "requirement": "必选",
+          "description": "备品备件库存剩余数量",
+          "table_index": 42,
+          "row_index": 7,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "productUnit",
+          "type": "String",
+          "length": "15",
+          "requirement": "必选",
+          "description": "计量单位",
+          "table_index": 42,
+          "row_index": 8,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 42,
+          "row_index": 9,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 42,
+          "row_index": 10,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 42,
+          "row_index": 11,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 42,
+          "row_index": 12,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 42,
+          "row_index": 13,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "productLot",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "批次号",
+          "table_index": 42,
+          "row_index": 14,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "productAmount",
+          "type": "Int",
+          "length": "10",
+          "requirement": "必选",
+          "description": "备品备件库存剩余数量",
+          "table_index": 42,
+          "row_index": 15,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreatetime",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 42,
+          "row_index": 16,
+          "caption": "表A.22  请求体信息（http body）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "必选",
+          "description": "备注",
+          "table_index": 42,
+          "row_index": 17,
+          "caption": "表A.22  请求体信息（http body）"
+        }
+      ],
+      "problems": [
+        {
+          "field": "supplierName",
+          "reason": "原类型 Sting 的格式语义待核验，未自动改写"
+        },
+        {
+          "field": "productAmount",
+          "reason": "续表出现同名字段，需核对原件，不合并覆盖"
+        },
+        {
+          "field": "remark",
+          "reason": "续表出现同名字段，需核对原件，不合并覆盖"
+        }
+      ],
+      "equipment_ids": []
+    },
+    {
+      "id": "common:A.23",
+      "document_id": "common",
+      "table_code": "A.23",
+      "title": "A.3.12  产成品库存信息维护接口",
+      "captions": [
+        {
+          "table_index": 43,
+          "text": "表A.23  请求体信息（http body）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "purchaserHqCode",
+          "type": "String",
+          "length": "20",
+          "requirement": "必选",
+          "description": "采购方总部编码",
+          "table_index": 43,
+          "row_index": 2,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商编码",
+          "table_index": 43,
+          "row_index": 3,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "supplierName",
+          "type": "String",
+          "length": "48",
+          "requirement": "必选",
+          "description": "供应商名称",
+          "table_index": 43,
+          "row_index": 4,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "productCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "产成品编码",
+          "table_index": 43,
+          "row_index": 5,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "productName",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "产成品名称",
+          "table_index": 43,
+          "row_index": 6,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "productAmount",
+          "type": "double",
+          "length": "(16,9)",
+          "requirement": "可选",
+          "description": "产成品库存剩余数量",
+          "table_index": 43,
+          "row_index": 7,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "productUnit",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "计量单位",
+          "table_index": 43,
+          "row_index": 8,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "materialsCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "物料编码",
+          "table_index": 43,
+          "row_index": 9,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "materialsName",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "物资名称",
+          "table_index": 43,
+          "row_index": 10,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "speModels",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "规格型号",
+          "table_index": 43,
+          "row_index": 11,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "voltageLevel",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "电压等级",
+          "table_index": 43,
+          "row_index": 12,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "storeCity",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "存放地点所在市",
+          "table_index": 43,
+          "row_index": 13,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 43,
+          "row_index": 14,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreateTime",
+          "type": "StrDatetimeing",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 43,
+          "row_index": 15,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 43,
+          "row_index": 16,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "ownerId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据拥有方",
+          "table_index": 43,
+          "row_index": 17,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "openId",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "数据可见方",
+          "table_index": 43,
+          "row_index": 18,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "poItemId",
+          "type": "Long",
+          "length": "19",
+          "requirement": "可选",
+          "description": "用户侧采购订单行项目ID",
+          "table_index": 43,
+          "row_index": 19,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "poNo",
+          "type": "String",
+          "length": "48",
+          "requirement": "可选",
+          "description": "用户侧采购订单号",
+          "table_index": 43,
+          "row_index": 20,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "batchCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "入库批次号",
+          "table_index": 43,
+          "row_index": 21,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "inventoryCode",
+          "type": "String",
+          "length": "100",
+          "requirement": "可选",
+          "description": "库存批次号",
+          "table_index": 43,
+          "row_index": 22,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "ioType",
+          "type": "Int",
+          "length": "19",
+          "requirement": "可选",
+          "description": "出入库类型",
+          "table_index": 43,
+          "row_index": 23,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "putStorageTime",
+          "type": "Date",
+          "length": "—",
+          "requirement": "可选",
+          "description": "入库时间",
+          "table_index": 43,
+          "row_index": 24,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "productAmount",
+          "type": "double",
+          "length": "(16,9)",
+          "requirement": "必选",
+          "description": "当前入库批次库存剩余数量",
+          "table_index": 43,
+          "row_index": 25,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "purchaseName",
+          "type": "String",
+          "length": "200",
+          "requirement": "可选",
+          "description": "采购方公司名称",
+          "table_index": 43,
+          "row_index": 26,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "beLongProject",
+          "type": "String",
+          "length": "255",
+          "requirement": "可选",
+          "description": "所属项目",
+          "table_index": 43,
+          "row_index": 27,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "dataSource",
+          "type": "String",
+          "length": "60",
+          "requirement": "必选",
+          "description": "数据来源",
+          "table_index": 43,
+          "row_index": 28,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "dataSourceCreatetime",
+          "type": "Date",
+          "length": "—",
+          "requirement": "必选",
+          "description": "来源数据创建时间",
+          "table_index": 43,
+          "row_index": 29,
+          "caption": "表A.23  请求体信息（http body）"
+        },
+        {
+          "name": "remark",
+          "type": "String",
+          "length": "1000",
+          "requirement": "可选",
+          "description": "备注",
+          "table_index": 43,
+          "row_index": 30,
+          "caption": "表A.23  请求体信息（http body）"
+        }
+      ],
+      "problems": [
+        {
+          "field": "productAmount",
+          "reason": "原类型 double 的格式语义待核验，未自动改写"
+        },
+        {
+          "field": "dataSourceCreateTime",
+          "reason": "原类型 StrDatetimeing 的格式语义待核验，未自动改写"
+        },
+        {
+          "field": "productAmount",
+          "reason": "续表出现同名字段，需核对原件，不合并覆盖"
+        },
+        {
+          "field": "productAmount",
+          "reason": "原类型 double 的格式语义待核验，未自动改写"
+        },
+        {
+          "field": "dataSource",
+          "reason": "续表出现同名字段，需核对原件，不合并覆盖"
+        },
+        {
+          "field": "remark",
+          "reason": "续表出现同名字段，需核对原件，不合并覆盖"
+        }
+      ],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:表18",
+      "document_id": "electric",
+      "table_code": "表18",
+      "title": "表18  请求报文",
+      "captions": [
+        {
+          "table_index": 24,
+          "text": "表18  请求报文"
+        }
+      ],
+      "fields": [
+        {
+          "name": "amount",
+          "type": "Int",
+          "length": "16",
+          "requirement": "必选",
+          "description": "数量，本次请求，返回的数据集中包含数据条数的最大值，供应商在返回数据时条数不应超过本数字",
+          "table_index": 24,
+          "row_index": 2,
+          "caption": "表18  请求报文"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:表19",
+      "document_id": "electric",
+      "table_code": "表19",
+      "title": "表19  返回通用报文",
+      "captions": [
+        {
+          "table_index": 25,
+          "text": "表19  返回通用报文"
+        }
+      ],
+      "fields": [
+        {
+          "name": "status",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "成功标识0-成功  1-失败",
+          "table_index": 25,
+          "row_index": 2,
+          "caption": "表19  返回通用报文"
+        },
+        {
+          "name": "message",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "提示消息，成功标识为“1”，提供提示消息",
+          "table_index": 25,
+          "row_index": 3,
+          "caption": "表19  返回通用报文"
+        },
+        {
+          "name": "supplierCode",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "平台侧供应商编码",
+          "table_index": 25,
+          "row_index": 4,
+          "caption": "表19  返回通用报文"
+        },
+        {
+          "name": "data",
+          "type": "<T>",
+          "length": "50",
+          "requirement": "必选",
+          "description": "返回数据集合，应包含多条数据对象",
+          "table_index": 25,
+          "row_index": 5,
+          "caption": "表19  返回通用报文"
+        }
+      ],
+      "problems": [
+        {
+          "field": "data",
+          "reason": "原类型 <T> 的格式语义待核验，未自动改写"
+        }
+      ],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:A.1",
+      "document_id": "electric",
+      "table_code": "A.1",
+      "title": "A.1.1  压敏电阻数据采集接口专用报文应符合表A.1规定。",
+      "captions": [
+        {
+          "table_index": 27,
+          "text": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "table_index": 28,
+          "text": "表A.1 （续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 27,
+          "row_index": 2,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 27,
+          "row_index": 3,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产工单编号",
+          "table_index": 27,
+          "row_index": 4,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2011",
+          "table_index": 27,
+          "row_index": 5,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_CHECK_BATCH",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "原材料检验批次号",
+          "table_index": 27,
+          "row_index": 6,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_BATCH",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "原材料制造商批次号",
+          "table_index": 27,
+          "row_index": 7,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_BRAND",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料品牌",
+          "table_index": 27,
+          "row_index": 8,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_SUPPLIER",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料制造商全称",
+          "table_index": 27,
+          "row_index": 9,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_LEAVE_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "原材料制造商出厂日期格式：YYYY-MM-DD",
+          "table_index": 27,
+          "row_index": 10,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "INCOMING_CHECK_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "来料检验日期格式：YYYY-MM-DD",
+          "table_index": 27,
+          "row_index": 11,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "INCOMING_INSPCTION_REPORT_ID",
+          "type": "json",
+          "length": "—",
+          "requirement": "可选",
+          "description": "来料检验报告：供应商侧抽测报告；文件传输格式：文件url地址为网关侧可访问到的文件地址type值默认为1{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/aa.pdf\",\"fileName\":\"aa.pdf\"}",
+          "table_index": 27,
+          "row_index": 12,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_SUPPLIER_REPORT_ID",
+          "type": "json",
+          "length": "—",
+          "requirement": "可选",
+          "description": "生产商检验报告：生产制造商的检验报告，无检验报告，上传型式检验报告。文件传输格式：文件url地址为网关侧可访问到的文件地址type值默认为1{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/aa.pdf\",\"fileName\":\"aa.pdf\"}",
+          "table_index": 27,
+          "row_index": 13,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 27,
+          "row_index": 14,
+          "caption": "表A.1  压敏电阻数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "200",
+          "requirement": "必选",
+          "description": "供应商侧原材料规格型号",
+          "table_index": 28,
+          "row_index": 2,
+          "caption": "表A.1 （续）"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 28,
+          "row_index": 3,
+          "caption": "表A.1 （续）"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间，格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 28,
+          "row_index": 4,
+          "caption": "表A.1 （续）"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间，格式：YYYY-MM-DD hh:mm:ss，入库数采中心时间，网关可抓取时间",
+          "table_index": 28,
+          "row_index": 5,
+          "caption": "表A.1 （续）"
+        },
+        {
+          "name": "VARISTOR_VOLTAGE",
+          "type": "decimal",
+          "length": "10，1",
+          "requirement": "必选",
+          "description": "压敏电压实测值，单位V，只写数值，不写单位",
+          "table_index": 28,
+          "row_index": 6,
+          "caption": "表A.1 （续）"
+        },
+        {
+          "name": "ERROR_VALUE",
+          "type": "decimal",
+          "length": "10，3",
+          "requirement": "必选",
+          "description": "压敏电压误差值，单位%，只写数值，不写单位,如±5.00",
+          "table_index": 28,
+          "row_index": 7,
+          "caption": "表A.1 （续）"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论，0-合格，1-不合格",
+          "table_index": 28,
+          "row_index": 8,
+          "caption": "表A.1 （续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:A.2",
+      "document_id": "electric",
+      "table_code": "A.2",
+      "title": "A.1.2  光电耦合器数据采集接口返回专用报文应符合表A.2规定。",
+      "captions": [
+        {
+          "table_index": 29,
+          "text": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "table_index": 30,
+          "text": "表A.2（续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 29,
+          "row_index": 2,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 29,
+          "row_index": 3,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产工单编号",
+          "table_index": 29,
+          "row_index": 4,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2012",
+          "table_index": 29,
+          "row_index": 5,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_CHECK_BATCH",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "原材料检验批次号",
+          "table_index": 29,
+          "row_index": 6,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_BATCH",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "原材料制造商批次号",
+          "table_index": 29,
+          "row_index": 7,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_BRAND",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料品牌",
+          "table_index": 29,
+          "row_index": 8,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_SUPPLIER",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料制造商全称",
+          "table_index": 29,
+          "row_index": 9,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_LEAVE_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "原材料制造商出厂日期格式：YYYY-MM-DD",
+          "table_index": 29,
+          "row_index": 10,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "INCOMING_CHECK_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "来料检验日期格式：YYYY-MM-DD",
+          "table_index": 29,
+          "row_index": 11,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "INCOMING_INSPCTION_REPORT_ID",
+          "type": "json",
+          "length": "—",
+          "requirement": "可选",
+          "description": "来料检验报告：供应商侧抽测报告；文件传输格式：文件url地址为网关侧可访问到的文件地址。type值默认为1{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/aa.pdf\",\"fileName\":\"aa.pdf\"}",
+          "table_index": 29,
+          "row_index": 12,
+          "caption": "表A.2  光电耦合器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_SUPPLIER_REPORT_ID",
+          "type": "json",
+          "length": "—",
+          "requirement": "可选",
+          "description": "生产商检验报告：生产制造商的检验报告，无检验报告，上传型式检验报告。文件传输格式：文件url地址为网关侧可访问到的文件地址。type值默认为1{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/aa.pdf\",\"fileName\":\"aa.pdf\"}",
+          "table_index": 30,
+          "row_index": 2,
+          "caption": "表A.2（续）"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 30,
+          "row_index": 3,
+          "caption": "表A.2（续）"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "200",
+          "requirement": "必选",
+          "description": "供应商侧原材料规格型号",
+          "table_index": 30,
+          "row_index": 4,
+          "caption": "表A.2（续）"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间，格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 30,
+          "row_index": 5,
+          "caption": "表A.2（续）"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间，格式：YYYY-MM-DD hh:mm:ss 创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 30,
+          "row_index": 6,
+          "caption": "表A.2（续）"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间，格式：YYYY-MM-DD hh:mm:ss入库数采中心时间，网关可抓取时间",
+          "table_index": 30,
+          "row_index": 7,
+          "caption": "表A.2（续）"
+        },
+        {
+          "name": "RATIO_VALUE",
+          "type": "decimal",
+          "length": "10，1",
+          "requirement": "必选",
+          "description": "传输比实测值，单位%，只写数值，不写单位",
+          "table_index": 30,
+          "row_index": 8,
+          "caption": "表A.2（续）"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 30,
+          "row_index": 9,
+          "caption": "表A.2（续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:A.3",
+      "document_id": "electric",
+      "table_code": "A.3",
+      "title": "A.1.3  晶体谐振器数据采集接口返回专用报文应符合表A.3规定。",
+      "captions": [
+        {
+          "table_index": 31,
+          "text": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "table_index": 32,
+          "text": "表A.3（续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 31,
+          "row_index": 2,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 31,
+          "row_index": 3,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产工单编号",
+          "table_index": 31,
+          "row_index": 4,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2013",
+          "table_index": 31,
+          "row_index": 5,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_CHECK_BATCH",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "原材料检验批次号",
+          "table_index": 31,
+          "row_index": 6,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_BATCH",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "原材料制造商批次号",
+          "table_index": 31,
+          "row_index": 7,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_BRAND",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料品牌",
+          "table_index": 31,
+          "row_index": 8,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_SUPPLIER",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料制造商全称",
+          "table_index": 31,
+          "row_index": 9,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_LEAVE_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "原材料制造商出厂日期格式：YYYY-MM-DD",
+          "table_index": 31,
+          "row_index": 10,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "INCOMING_CHECK_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "来料检验日期格式：YYYY-MM-DD",
+          "table_index": 31,
+          "row_index": 11,
+          "caption": "表A.3  晶体谐振器数据采集接口专用报文"
+        },
+        {
+          "name": "INCOMING_INSPCTION_REPORT_ID",
+          "type": "json",
+          "length": "—",
+          "requirement": "可选",
+          "description": "来料检验报告：供应商侧抽测报告；文件传输格式：文件url地址为网关侧可访问到的文件地址。type值默认为1{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/aa.pdf\",\"fileName\":\"aa.pdf\"}",
+          "table_index": 32,
+          "row_index": 2,
+          "caption": "表A.3（续）"
+        },
+        {
+          "name": "MATERIAL_SUPPLIER_REPORT_ID",
+          "type": "json",
+          "length": "—",
+          "requirement": "可选",
+          "description": "生产商检验报告：生产制造商的检验报告，无检验报告，上传型式检验报告。文件传输格式：文件url地址为网关侧可访问到的文件地址。type值默认为1{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/aa.pdf\",\"fileName\":\"aa.pdf\"}",
+          "table_index": 32,
+          "row_index": 3,
+          "caption": "表A.3（续）"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 32,
+          "row_index": 4,
+          "caption": "表A.3（续）"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "200",
+          "requirement": "必选",
+          "description": "供应商侧原材料规格型号",
+          "table_index": 32,
+          "row_index": 5,
+          "caption": "表A.3（续）"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间，格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 32,
+          "row_index": 6,
+          "caption": "表A.3（续）"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间，格式：YYYY-MM-DD hh:mm:ss 创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 32,
+          "row_index": 7,
+          "caption": "表A.3（续）"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间，格式：YYYY-MM-DD hh:mm:ss入库数采中心时间，网关可抓取时间",
+          "table_index": 32,
+          "row_index": 8,
+          "caption": "表A.3（续）"
+        },
+        {
+          "name": "FREQUENCY_VALUE",
+          "type": "decimal",
+          "length": "10，1",
+          "requirement": "必选",
+          "description": "标称频差，单位ppm，只写数值，不写单位",
+          "table_index": 32,
+          "row_index": 9,
+          "caption": "表A.3（续）"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 32,
+          "row_index": 10,
+          "caption": "表A.3（续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:A.4",
+      "document_id": "electric",
+      "table_code": "A.4",
+      "title": "A.1.4  瞬变二极管数据采集接口返回专用报文应符合表A.4规定。",
+      "captions": [
+        {
+          "table_index": 33,
+          "text": "表A.4  瞬变二极管数据采集接口专用报文"
+        },
+        {
+          "table_index": 34,
+          "text": "表A.4（续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 33,
+          "row_index": 2,
+          "caption": "表A.4  瞬变二极管数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 33,
+          "row_index": 3,
+          "caption": "表A.4  瞬变二极管数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产工单编号",
+          "table_index": 33,
+          "row_index": 4,
+          "caption": "表A.4  瞬变二极管数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2014",
+          "table_index": 33,
+          "row_index": 5,
+          "caption": "表A.4  瞬变二极管数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_CHECK_BATCH",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "原材料检验批次号",
+          "table_index": 33,
+          "row_index": 6,
+          "caption": "表A.4  瞬变二极管数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_BATCH",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "原材料制造商批次号",
+          "table_index": 33,
+          "row_index": 7,
+          "caption": "表A.4  瞬变二极管数据采集接口专用报文"
+        },
+        {
+          "name": "MATERIAL_BRAND",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料品牌",
+          "table_index": 34,
+          "row_index": 2,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "MATERIAL_SUPPLIER",
+          "type": "String",
+          "length": "100",
+          "requirement": "必选",
+          "description": "原材料制造商全称",
+          "table_index": 34,
+          "row_index": 3,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "MATERIAL_LEAVE_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "原材料制造商出厂日期格式：YYYY-MM-DD",
+          "table_index": 34,
+          "row_index": 4,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "INCOMING_CHECK_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "来料检验日期格式：YYYY-MM-DD",
+          "table_index": 34,
+          "row_index": 5,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "INCOMING_INSPCTION_REPORT_ID",
+          "type": "json",
+          "length": "—",
+          "requirement": "可选",
+          "description": "来料检验报告：供应商侧抽测报告；文件传输格式：文件url地址为网关侧可访问到的文件地址。type值默认为1{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/aa.pdf\",\"fileName\":\"aa.pdf\"}",
+          "table_index": 34,
+          "row_index": 6,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "MATERIAL_SUPPLIER_REPORT_ID",
+          "type": "json",
+          "length": "—",
+          "requirement": "可选",
+          "description": "生产商检验报告：生产制造商的检验报告，无检验报告，上传型式检验报告。文件传输格式：文件url地址为网关侧可访问到的文件地址。type值默认为1{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/aa.pdf\",\"fileName\":\"aa.pdf\"}",
+          "table_index": 34,
+          "row_index": 7,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 34,
+          "row_index": 8,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "200",
+          "requirement": "必选",
+          "description": "供应商侧原材料规格型号",
+          "table_index": 34,
+          "row_index": 9,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间，格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 34,
+          "row_index": 10,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间，格式：YYYY-MM-DD hh:mm:ss 创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 34,
+          "row_index": 11,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间，格式：YYYY-MM-DD hh:mm:ss入库数采中心时间，网关可抓取时间",
+          "table_index": 34,
+          "row_index": 12,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "LEAKAGE_CURRENT",
+          "type": "decimal",
+          "length": "10，3",
+          "requirement": "必选",
+          "description": "漏电流实测值，单位μA，只写数值，不写单位",
+          "table_index": 34,
+          "row_index": 13,
+          "caption": "表A.4（续）"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 34,
+          "row_index": 14,
+          "caption": "表A.4（续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:A.5",
+      "document_id": "electric",
+      "table_code": "A.5",
+      "title": "A.2.1  印制电路板贴装检验数据采集接口返回专用报文应符合表A.5规定。",
+      "captions": [
+        {
+          "table_index": 35,
+          "text": "表A.5  印制电路板贴装检验数据采集接口专用报文"
+        },
+        {
+          "table_index": 36,
+          "text": "表A.5 （续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 35,
+          "row_index": 2,
+          "caption": "表A.5  印制电路板贴装检验数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 36,
+          "row_index": 2,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 36,
+          "row_index": 3,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2001",
+          "table_index": 36,
+          "row_index": 4,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备唯一编号",
+          "table_index": 36,
+          "row_index": 5,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 36,
+          "row_index": 6,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号，供应商侧产品规格型号",
+          "table_index": 36,
+          "row_index": 7,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 36,
+          "row_index": 8,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间，格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 36,
+          "row_index": 9,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间，格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 36,
+          "row_index": 10,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间，格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 36,
+          "row_index": 11,
+          "caption": "表A.5 （续）"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "AOI检验结论0-合格，1-不合格",
+          "table_index": 36,
+          "row_index": 12,
+          "caption": "表A.5 （续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": [
+        "SZ-PROD-009",
+        "SZ-PROD-022"
+      ]
+    },
+    {
+      "id": "electric:A.6",
+      "document_id": "electric",
+      "table_code": "A.6",
+      "title": "A.2.2  单板测试数据采集接口返回专用报文应符合表A.6规定。",
+      "captions": [
+        {
+          "table_index": 37,
+          "text": "表A.6  单板测试数据采集接口专用报文"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 37,
+          "row_index": 2,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 37,
+          "row_index": 3,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 37,
+          "row_index": 4,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2002",
+          "table_index": 37,
+          "row_index": 5,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备编码，设备唯一编号",
+          "table_index": 37,
+          "row_index": 6,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 37,
+          "row_index": 7,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 37,
+          "row_index": 8,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 37,
+          "row_index": 9,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 37,
+          "row_index": 10,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 37,
+          "row_index": 11,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 37,
+          "row_index": 12,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "FCT检验结论0-合格，1-不合格",
+          "table_index": 37,
+          "row_index": 13,
+          "caption": "表A.6  单板测试数据采集接口专用报文"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": [
+        "SZ-PROD-036",
+        "SZ-PROD-037"
+      ]
+    },
+    {
+      "id": "electric:A.7",
+      "document_id": "electric",
+      "table_code": "A.7",
+      "title": "A.2.3  电池电流检测数据采集接口返回专用报文应符合表A.7规定。",
+      "captions": [
+        {
+          "table_index": 38,
+          "text": "表A.7  电池电流检测数据采集接口专用报文"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 38,
+          "row_index": 2,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 38,
+          "row_index": 3,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 38,
+          "row_index": 4,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2007",
+          "table_index": 38,
+          "row_index": 5,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备编码，设备唯一编号",
+          "table_index": 38,
+          "row_index": 6,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 38,
+          "row_index": 7,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 38,
+          "row_index": 8,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 38,
+          "row_index": 9,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 38,
+          "row_index": 10,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 38,
+          "row_index": 11,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 38,
+          "row_index": 12,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "CURRENT_VALUE",
+          "type": "decimal",
+          "length": "10，3",
+          "requirement": "必选",
+          "description": "电流实测值，上传时钟电池电流值，单位μA，只写数值，不写单位",
+          "table_index": 38,
+          "row_index": 13,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 38,
+          "row_index": 14,
+          "caption": "表A.7  电池电流检测数据采集接口专用报文"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:A.8",
+      "document_id": "electric",
+      "table_code": "A.8",
+      "title": "A.2.4  回流焊数据采集接口返回专用报文应符合表A.8规定。",
+      "captions": [
+        {
+          "table_index": 39,
+          "text": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "table_index": 40,
+          "text": "表A.8（续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 39,
+          "row_index": 2,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 39,
+          "row_index": 3,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 39,
+          "row_index": 4,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2008",
+          "table_index": 39,
+          "row_index": 5,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备编码，设备唯一编号",
+          "table_index": 39,
+          "row_index": 6,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 39,
+          "row_index": 7,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 39,
+          "row_index": 8,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 39,
+          "row_index": 9,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 39,
+          "row_index": 10,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 39,
+          "row_index": 11,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 39,
+          "row_index": 12,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "WARMING_ZONE",
+          "type": "decimal",
+          "length": "10,1",
+          "requirement": "必选",
+          "description": "升温区，该温区最高实时温度℃，只传数值不传单位",
+          "table_index": 39,
+          "row_index": 13,
+          "caption": "表A.8  回流焊数据采集接口专用报文"
+        },
+        {
+          "name": "CONSTANT_TEMPERATURE_ZONE",
+          "type": "decimal",
+          "length": "10,1",
+          "requirement": "必选",
+          "description": "恒温区，该温区最高实时温度℃，只传数值不传单位",
+          "table_index": 40,
+          "row_index": 2,
+          "caption": "表A.8（续）"
+        },
+        {
+          "name": "WELDING_ZONE",
+          "type": "decimal",
+          "length": "10,1",
+          "requirement": "必选",
+          "description": "焊接区，该温区最高实时温度℃，只传数值不传单位",
+          "table_index": 40,
+          "row_index": 3,
+          "caption": "表A.8（续）"
+        },
+        {
+          "name": "COOLING_ZONE",
+          "type": "decimal",
+          "length": "10,1",
+          "requirement": "必选",
+          "description": "冷却区，有冷却区，冷却区最低温度，没有冷却区，传室温℃，只传数值，不传单位",
+          "table_index": 40,
+          "row_index": 4,
+          "caption": "表A.8（续）"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 40,
+          "row_index": 5,
+          "caption": "表A.8（续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": [
+        "SZ-PROD-007"
+      ]
+    },
+    {
+      "id": "electric:A.9",
+      "document_id": "electric",
+      "table_code": "A.9",
+      "title": "A.2.5  峰焊数据采集接口返回专用报文应符合表A.9规定。",
+      "captions": [
+        {
+          "table_index": 41,
+          "text": "表A.9  波峰焊数据采集接口专用报文"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 41,
+          "row_index": 2,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 41,
+          "row_index": 3,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 41,
+          "row_index": 4,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2009",
+          "table_index": 41,
+          "row_index": 5,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备编码，设备唯一编号",
+          "table_index": 41,
+          "row_index": 6,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 41,
+          "row_index": 7,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 41,
+          "row_index": 8,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 41,
+          "row_index": 9,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 41,
+          "row_index": 10,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 41,
+          "row_index": 11,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 41,
+          "row_index": 12,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "PREHEATING_AREA",
+          "type": "decimal",
+          "length": "10,1",
+          "requirement": "必选",
+          "description": "预热区，每个预热温区最高实时温度℃，只传数值，不传单位",
+          "table_index": 41,
+          "row_index": 13,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "WELDING_ZONE",
+          "type": "decimal",
+          "length": "10,1",
+          "requirement": "必选",
+          "description": "焊接区℃，只传数值，不传单位",
+          "table_index": 41,
+          "row_index": 14,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 41,
+          "row_index": 15,
+          "caption": "表A.9  波峰焊数据采集接口专用报文"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": [
+        "SZ-PROD-012"
+      ]
+    },
+    {
+      "id": "electric:A.10",
+      "document_id": "electric",
+      "table_code": "A.10",
+      "title": "A.2.6  老化室数据采集接口返回专用报文应符合表A.10规定。",
+      "captions": [
+        {
+          "table_index": 42,
+          "text": "表A.10  老化室数据采集接口专用报文"
+        },
+        {
+          "table_index": 43,
+          "text": "表A.10（续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 42,
+          "row_index": 2,
+          "caption": "表A.10  老化室数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 42,
+          "row_index": 3,
+          "caption": "表A.10  老化室数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 42,
+          "row_index": 4,
+          "caption": "表A.10  老化室数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2010",
+          "table_index": 43,
+          "row_index": 2,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备编码，设备唯一编号",
+          "table_index": 43,
+          "row_index": 3,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 43,
+          "row_index": 4,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 43,
+          "row_index": 5,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 43,
+          "row_index": 6,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 43,
+          "row_index": 7,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 43,
+          "row_index": 8,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 43,
+          "row_index": 9,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "AGINGROOM_TEMPERATURE",
+          "type": "decimal",
+          "length": "10,1",
+          "requirement": "必选",
+          "description": "实际温度",
+          "table_index": 43,
+          "row_index": 10,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "STANDARD_TEMPERATURE",
+          "type": "decimal",
+          "length": "10,1",
+          "requirement": "必选",
+          "description": "标准温度，设定温度",
+          "table_index": 43,
+          "row_index": 11,
+          "caption": "表A.10（续）"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 43,
+          "row_index": 12,
+          "caption": "表A.10（续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": [
+        "SZ-INSP-051"
+      ]
+    },
+    {
+      "id": "electric:A.11",
+      "document_id": "electric",
+      "table_code": "A.11",
+      "title": "A.3.1  耐压测试数据采集接口返回专用报文应符合表A.11规定。",
+      "captions": [
+        {
+          "table_index": 44,
+          "text": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "table_index": 45,
+          "text": "表A.11（续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 44,
+          "row_index": 2,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 44,
+          "row_index": 3,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 44,
+          "row_index": 4,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2003",
+          "table_index": 44,
+          "row_index": 5,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备编码，设备唯一编号",
+          "table_index": 44,
+          "row_index": 6,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_NAME",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "试验项目名称",
+          "table_index": 44,
+          "row_index": 7,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 44,
+          "row_index": 8,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 44,
+          "row_index": 9,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 44,
+          "row_index": 10,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 44,
+          "row_index": 11,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 44,
+          "row_index": 12,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 44,
+          "row_index": 13,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_DURATION",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "检测时长，单位是秒，只填数值，不写单位",
+          "table_index": 44,
+          "row_index": 14,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "TESTING_VOLTAGE",
+          "type": "Sting",
+          "length": "10",
+          "requirement": "必选",
+          "description": "试验电压值，单位是V，只写数值，不写单位",
+          "table_index": 44,
+          "row_index": 15,
+          "caption": "表A.11  耐压测试数据采集接口专用报文"
+        },
+        {
+          "name": "LEAKAGE_CURRENT",
+          "type": "decimal",
+          "length": "10,3",
+          "requirement": "必选",
+          "description": "漏电流值，单位是mA，只写数值，不写单位，小数点后三位",
+          "table_index": 45,
+          "row_index": 2,
+          "caption": "表A.11（续）"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论，0-合格，1-不合格",
+          "table_index": 45,
+          "row_index": 3,
+          "caption": "表A.11（续）"
+        }
+      ],
+      "problems": [
+        {
+          "field": "TESTING_VOLTAGE",
+          "reason": "原类型 Sting 的格式语义待核验，未自动改写"
+        }
+      ],
+      "equipment_ids": [
+        "SZ-INSP-046"
+      ]
+    },
+    {
+      "id": "electric:A.12",
+      "document_id": "electric",
+      "table_code": "A.12",
+      "title": "A.3.2  通信接口检测数据采集接口返回专用报文应符合表A.12规定。",
+      "captions": [
+        {
+          "table_index": 46,
+          "text": "表A.12  通信接口检测数据采集接口专用报文"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 46,
+          "row_index": 2,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 46,
+          "row_index": 3,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 46,
+          "row_index": 4,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2005",
+          "table_index": 46,
+          "row_index": 5,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备编码，设备唯一编号",
+          "table_index": 46,
+          "row_index": 6,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_NAME",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "试验项目名称",
+          "table_index": 46,
+          "row_index": 7,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 46,
+          "row_index": 8,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 46,
+          "row_index": 9,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 46,
+          "row_index": 10,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 46,
+          "row_index": 11,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 46,
+          "row_index": 12,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 46,
+          "row_index": 13,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论，0-合格，1-不合格",
+          "table_index": 46,
+          "row_index": 14,
+          "caption": "表A.12  通信接口检测数据采集接口专用报文"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": [
+        "SZ-INSP-052",
+        "SZ-INSP-061",
+        "SZ-INSP-067"
+      ]
+    },
+    {
+      "id": "electric:A.13",
+      "document_id": "electric",
+      "table_code": "A.13",
+      "title": "A.3.3  交流模拟量采集数据采集接口返回专用报文应符合表A.13规定。",
+      "captions": [
+        {
+          "table_index": 47,
+          "text": "表A.13  交流模拟量采集数据采集接口专用报文"
+        },
+        {
+          "table_index": 48,
+          "text": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 47,
+          "row_index": 2,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 47,
+          "row_index": 3,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 47,
+          "row_index": 4,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2006",
+          "table_index": 47,
+          "row_index": 5,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备编码，设备唯一编号",
+          "table_index": 47,
+          "row_index": 6,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_NAME",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "试验项目名称",
+          "table_index": 47,
+          "row_index": 7,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 48,
+          "row_index": 2,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 48,
+          "row_index": 3,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 48,
+          "row_index": 4,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 48,
+          "row_index": 5,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 48,
+          "row_index": 6,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 48,
+          "row_index": 7,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "AVERAGE_ERROR_TYPE",
+          "type": "String",
+          "length": "5",
+          "requirement": "必选",
+          "description": "类型传输不同试验数据编码，如“交流模拟量采集C相”传输“ⅢC”",
+          "table_index": 48,
+          "row_index": 8,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "STANDARD_VALUE",
+          "type": "Decimal",
+          "length": "10，1",
+          "requirement": "必选",
+          "description": "标准值，单位V，精确小数点后一位",
+          "table_index": 48,
+          "row_index": 9,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "MEASURED_VALUE",
+          "type": "Decimal",
+          "length": "10，1",
+          "requirement": "必选",
+          "description": "实测值，单位V，精确小数点后一位",
+          "table_index": 48,
+          "row_index": 10,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "ERROR_VALUE",
+          "type": "Decimal",
+          "length": "10，3",
+          "requirement": "必选",
+          "description": "误差值，单位%，精确小数点后一位",
+          "table_index": 48,
+          "row_index": 11,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 48,
+          "row_index": 12,
+          "caption": "表A.13  交流模拟量采集数据采集接口专用报文（续）"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:A.14",
+      "document_id": "electric",
+      "table_code": "A.14",
+      "title": "A.3.4  参数设置与查询数据采集接口返回专用报文应符合表A.14规定。",
+      "captions": [
+        {
+          "table_index": 49,
+          "text": "表A.14  参数设置与查询数据采集接口专用报文"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 49,
+          "row_index": 2,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 49,
+          "row_index": 3,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 49,
+          "row_index": 4,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2004",
+          "table_index": 49,
+          "row_index": 5,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "DEVICE_NO",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "设备编码，设备唯一编号",
+          "table_index": 49,
+          "row_index": 6,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_NAME",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "试验项目名称",
+          "table_index": 49,
+          "row_index": 7,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "检验数据编号/流水号",
+          "table_index": 49,
+          "row_index": 8,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 49,
+          "row_index": 9,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "PCB_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "电路板编号，供应商侧PCB主板编码",
+          "table_index": 49,
+          "row_index": 10,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 49,
+          "row_index": 11,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 49,
+          "row_index": 12,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 49,
+          "row_index": 13,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_DURATION",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "检测时长，单位是秒，只填数值，不写单位",
+          "table_index": 49,
+          "row_index": 14,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "LOGIC_ADDRESS",
+          "type": "Sting",
+          "length": "20",
+          "requirement": "必选",
+          "description": "逻辑地址，供应商侧根据实物ID截取的逻辑地址",
+          "table_index": 49,
+          "row_index": 15,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "NAMEPLATE_CODE",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "实物ID，客户侧提供的产品唯一编号",
+          "table_index": 49,
+          "row_index": 16,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 49,
+          "row_index": 17,
+          "caption": "表A.14  参数设置与查询数据采集接口专用报文"
+        }
+      ],
+      "problems": [
+        {
+          "field": "LOGIC_ADDRESS",
+          "reason": "原类型 Sting 的格式语义待核验，未自动改写"
+        }
+      ],
+      "equipment_ids": [
+        "SZ-PROD-017",
+        "SZ-PROD-039"
+      ]
+    },
+    {
+      "id": "electric:A.15",
+      "document_id": "electric",
+      "table_code": "A.15",
+      "title": "A.4.1  包装入库数据采集接口返回专用报文应符合表A.15规定。",
+      "captions": [
+        {
+          "table_index": 50,
+          "text": "表A.15  包装入库数据采集接口专用报文"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 50,
+          "row_index": 2,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 50,
+          "row_index": 3,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 50,
+          "row_index": 4,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2090",
+          "table_index": 50,
+          "row_index": 5,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "流水号",
+          "table_index": 50,
+          "row_index": 6,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 50,
+          "row_index": 7,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "NAMEPLATE_CODE",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "实物ID，客户侧提供的产品唯一编号",
+          "table_index": 50,
+          "row_index": 8,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 50,
+          "row_index": 9,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 50,
+          "row_index": 10,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 50,
+          "row_index": 11,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "Number",
+          "type": "Int",
+          "length": "10",
+          "requirement": "必选",
+          "description": "数量",
+          "table_index": 50,
+          "row_index": 12,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "UNIT",
+          "type": "Sting",
+          "length": "10",
+          "requirement": "必选",
+          "description": "计量单位，采集设备单位为“台”",
+          "table_index": 50,
+          "row_index": 13,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "STORAGE_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "入库时间，格式YYYY-MM-DD",
+          "table_index": 50,
+          "row_index": 14,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        },
+        {
+          "name": "CONCLUSION",
+          "type": "Int",
+          "length": "1",
+          "requirement": "必选",
+          "description": "检验结论0-合格，1-不合格",
+          "table_index": 50,
+          "row_index": 15,
+          "caption": "表A.15  包装入库数据采集接口专用报文"
+        }
+      ],
+      "problems": [
+        {
+          "field": "UNIT",
+          "reason": "原类型 Sting 的格式语义待核验，未自动改写"
+        }
+      ],
+      "equipment_ids": [
+        "SZ-PROD-018",
+        "SZ-PROD-040",
+        "SZ-PROD-042"
+      ]
+    },
+    {
+      "id": "electric:A.16",
+      "document_id": "electric",
+      "table_code": "A.16",
+      "title": "A.4.2  成品发货数据采集接口返回专用报文应符合表A.16规定。",
+      "captions": [
+        {
+          "table_index": 51,
+          "text": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "table_index": 52,
+          "text": "表A.16（续）"
+        }
+      ],
+      "fields": [
+        {
+          "name": "standardVersion",
+          "type": "Int",
+          "length": "5",
+          "requirement": "必选",
+          "description": "采集规范版本号，数值，默认2",
+          "table_index": 51,
+          "row_index": 2,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "PRODUCTION_ORDER_ID",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "生产订单编号",
+          "table_index": 51,
+          "row_index": 3,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "WORK_ORDER_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "工单编号",
+          "table_index": 51,
+          "row_index": 4,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "INFO_TYPE_CODE",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "工序编码，字符串，默认2091",
+          "table_index": 51,
+          "row_index": 5,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "流水号",
+          "table_index": 51,
+          "row_index": 6,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "MODEL_CODE",
+          "type": "String",
+          "length": "150",
+          "requirement": "必选",
+          "description": "规格型号",
+          "table_index": 51,
+          "row_index": 7,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "NAMEPLATE_CODE_START",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "实物ID（始号），客户侧提供的产品唯一编号",
+          "table_index": 51,
+          "row_index": 8,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "NAMEPLATE_CODE_FINAL",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "实物ID（终号），客户侧提供的产品唯一编号",
+          "table_index": 51,
+          "row_index": 9,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "CHECK_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "检验时间格式：YYYY-MM-DD hh:mm:ss",
+          "table_index": 51,
+          "row_index": 10,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "CREATE_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "创建时间/抓取时间格式：YYYY-MM-DD hh:mm:ss创建时间为入供应商侧mes或erp系统时间",
+          "table_index": 51,
+          "row_index": 11,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "UPLOAD_TIME",
+          "type": "String",
+          "length": "19",
+          "requirement": "必选",
+          "description": "上传时间格式：YYYY-MM-DD hh:mm:ss入库数采中心时间,网关可抓取时间",
+          "table_index": 51,
+          "row_index": 12,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "Number",
+          "type": "Int",
+          "length": "10",
+          "requirement": "必选",
+          "description": "数量",
+          "table_index": 51,
+          "row_index": 13,
+          "caption": "表A.16  成品发货数据采集接口专用报文"
+        },
+        {
+          "name": "UNIT",
+          "type": "Sting",
+          "length": "10",
+          "requirement": "必选",
+          "description": "计量单位，采集设备单位为“台”",
+          "table_index": 52,
+          "row_index": 2,
+          "caption": "表A.16（续）"
+        },
+        {
+          "name": "DELIVER_TIME",
+          "type": "String",
+          "length": "10",
+          "requirement": "必选",
+          "description": "发货时间，格式：YYYY-MM-DD",
+          "table_index": 52,
+          "row_index": 3,
+          "caption": "表A.16（续）"
+        },
+        {
+          "name": "DELIVER_STATUS",
+          "type": "String",
+          "length": "1",
+          "requirement": "必选",
+          "description": "发货状态，0-未发货、1-已发货",
+          "table_index": 52,
+          "row_index": 4,
+          "caption": "表A.16（续）"
+        }
+      ],
+      "problems": [
+        {
+          "field": "UNIT",
+          "reason": "原类型 Sting 的格式语义待核验，未自动改写"
+        }
+      ],
+      "equipment_ids": []
+    },
+    {
+      "id": "electric:A.17",
+      "document_id": "electric",
+      "table_code": "A.17",
+      "title": "A.5.1 原材料报告采集接口返回专用报文应按照表A.17的规定。",
+      "captions": [
+        {
+          "table_index": 53,
+          "text": "表A.17 原材料报告采集接口返回专用报文"
+        }
+      ],
+      "fields": [
+        {
+          "name": "productionOrderNo",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "生产订单号",
+          "table_index": 53,
+          "row_index": 2,
+          "caption": "表A.17 原材料报告采集接口返回专用报文"
+        },
+        {
+          "name": "productionWorkNo",
+          "type": "String",
+          "length": "50",
+          "requirement": "可选",
+          "description": "生产工单号",
+          "table_index": 53,
+          "row_index": 3,
+          "caption": "表A.17 原材料报告采集接口返回专用报文"
+        },
+        {
+          "name": "procedureCode",
+          "type": "String",
+          "length": "50",
+          "requirement": "必选",
+          "description": "工序编码",
+          "table_index": 53,
+          "row_index": 4,
+          "caption": "表A.17 原材料报告采集接口返回专用报文"
+        },
+        {
+          "name": "fileArray",
+          "type": "JsonArray",
+          "length": "",
+          "requirement": "必选",
+          "description": "文件数组，json数组说明:type 固定为字符串1fileUrl 文件地址fileName 文件名,testFileType 原材料检验报告代号：1-来料检验报告2-生产厂商报告。\"MATERIAL_CHECK_BATCH\"：原材料检验批次号。\"MATERIAL_BATCH\"：原材料批次号格式:[{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/aa.pdf\",\"fileName\":\"aa.pdf\",\"testFileType\":1,\"MATERIAL_CHECK_BATCH\":\"1234\",\"MATERIAL_BATCH\":\"1234\"},{\"type\":\"1\",\"fileUrl\":\"http://192.168.1.13/bb.pdf\",\"fileName\":\"bb.pdf\",\"testFileType\":2,\"MATERIAL_CHECK_BATCH\":\"1234\",\"MATERIAL_BATCH\":\"1234\"}]",
+          "table_index": 53,
+          "row_index": 5,
+          "caption": "表A.17 原材料报告采集接口返回专用报文"
+        },
+        {
+          "name": "TEST_CODE",
+          "type": "String",
+          "length": "32",
+          "requirement": "必选",
+          "description": "文件流水号",
+          "table_index": 53,
+          "row_index": 6,
+          "caption": "表A.17 原材料报告采集接口返回专用报文"
+        }
+      ],
+      "problems": [],
+      "equipment_ids": []
+    }
+  ],
+  "basis": "用户本地参考原件的表格提取。不是现行规范认证、已批准映射或对外接口契约。原类型、续表、选项及定位保留；不生成外部编码、测试值、账号或联网状态。"
+}

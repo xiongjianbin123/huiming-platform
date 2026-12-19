@@ -1,0 +1,442 @@
+.mf-atlas {
+  margin: 24px 0;
+  background: #ffffff;
+  border: 1px solid #dce6e0;
+  border-radius: 14px;
+  overflow: hidden;
+  color: #16362c;
+  box-shadow:
+    0 1px 2px rgba(21, 57, 47, 0.025),
+    0 8px 24px -10px rgba(21, 57, 47, 0.07);
+}
+
+.mf-atlas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 26px 30px;
+  background: linear-gradient(180deg, #fafcfa 0%, #ffffff 100%);
+  border-bottom: 1px solid #e2ebe5;
+}
+
+.mf-atlas-header h2 {
+  font-size: 22px;
+  font-weight: 650;
+  color: #14362c;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+
+.mf-atlas-header p {
+  font-size: 13px;
+  color: #5d7367;
+  margin: 8px 0 0;
+}
+
+.mf-atlas-header dl {
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.mf-atlas-header dt {
+  font-size: 12px;
+  color: #62776b;
+}
+
+.mf-atlas-header dd {
+  font-size: 28px;
+  font-weight: 650;
+  color: #14362c;
+  font-variant-numeric: tabular-nums;
+  margin: 4px 0 0;
+}
+
+.mf-atlas-header dd small {
+  font-size: 12px;
+  margin-left: 5px;
+  font-weight: 400;
+  color: #6c8075;
+}
+
+.mf-atlas-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+}
+
+.mf-atlas-directory {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding: 24px;
+  background: #f5f9f6;
+  align-content: start;
+}
+
+.mf-atlas-directory > button {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  min-width: 0;
+  min-height: 116px;
+  text-align: left;
+  border: 1px solid #d5e2da;
+  border-radius: 10px;
+  padding: 14px 13px;
+  background: #ffffff;
+  color: #16362c;
+  cursor: pointer;
+  font: inherit;
+  transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.mf-atlas-directory > button > span {
+  font-size: 11px;
+  color: #657c70;
+}
+
+.mf-atlas-directory strong {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.mf-atlas-directory footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: #607569;
+}
+
+.mf-atlas-directory i {
+  width: 6px;
+  height: 6px;
+  border: 1px solid currentColor;
+  transform: rotate(-45deg);
+  border-top: 0;
+  border-left: 0;
+}
+
+.mf-atlas-directory > button[aria-pressed='true'] {
+  background: linear-gradient(135deg, #15392f 0%, #1d5444 100%);
+  color: #ffffff;
+  border-color: #15392f;
+  box-shadow: 0 8px 20px -8px rgba(21, 57, 47, 0.36);
+}
+
+.mf-atlas-directory > button[aria-pressed='true'] > span,
+.mf-atlas-directory > button[aria-pressed='true'] footer {
+  color: #d6ebe0;
+}
+
+.mf-atlas-directory > button:hover:not([aria-pressed='true']) {
+  transform: translateY(-1px);
+  border-color: #7bb9a3;
+  background: #ffffff;
+  box-shadow: 0 6px 14px -6px rgba(21, 57, 47, 0.1);
+}
+
+.mf-atlas-directory > .mf-atlas-unassigned {
+  border-style: dashed;
+}
+
+.mf-atlas-detail {
+  padding: 26px 28px;
+  min-width: 0;
+  border-left: 1px solid #e2ebe5;
+}
+
+.mf-atlas-detail > header > span {
+  font-size: 11.5px;
+  color: #0b7d67;
+  font-weight: 600;
+}
+
+.mf-atlas-detail h3 {
+  font-size: 22px;
+  font-weight: 650;
+  color: #14362c;
+  line-height: 1.4;
+  margin: 8px 0;
+}
+
+.mf-atlas-detail header > p {
+  font-size: 12px;
+  color: #5d7367;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.mf-atlas-mix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  margin: 18px 0;
+}
+
+.mf-atlas-mix span {
+  color: #607569;
+}
+
+.mf-atlas-mix b {
+  color: #14362c;
+  margin-left: 4px;
+}
+
+.mf-atlas-shortcuts {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.mf-atlas a {
+  color: #0b7d67;
+  text-decoration: none;
+}
+
+.mf-atlas-shortcuts a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 500;
+}
+
+.mf-atlas-search {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0 14px;
+}
+
+.mf-atlas-search input {
+  min-width: 0;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cedbd3;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 12.5px;
+  background: #fafcfa;
+  color: #14362c;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.mf-atlas-search input:hover {
+  border-color: #82baa5;
+  background: #ffffff;
+}
+
+.mf-atlas-search button,
+.mf-atlas-pagination button,
+.mf-atlas-empty button {
+  border: 1px solid #cedbd3;
+  border-radius: 8px;
+  padding: 8px 13px;
+  background: #ffffff;
+  color: #15392f;
+  white-space: nowrap;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.mf-atlas-search button:hover:not(:disabled),
+.mf-atlas-pagination button:hover:not(:disabled),
+.mf-atlas-empty button:hover {
+  border-color: #7bb9a3;
+  background: #f3f9f6;
+  color: #0b7d67;
+}
+
+.mf-atlas-equipment {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.mf-atlas-equipment > a {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 13px 12px;
+  border: 1px solid #dce6e0;
+  border-radius: 9px;
+  background: #ffffff;
+  transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+.mf-atlas-equipment > a:hover {
+  border-color: #7bb9a3;
+  background: #f5faf7;
+  transform: translateY(-1px);
+}
+
+.mf-atlas-equipment > a > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.mf-atlas-equipment strong {
+  font-size: 13px;
+  color: #14362c;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.mf-atlas-equipment small {
+  font-size: 10.5px;
+  color: #62776b;
+}
+
+.mf-atlas-equipment div > span {
+  font-size: 11px;
+  color: #607569;
+  line-height: 1.5;
+}
+
+.mf-atlas-category {
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #eaf3ee;
+  color: #1d5c46;
+  flex-shrink: 0;
+}
+
+.mf-atlas-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 18px;
+  font-size: 11.5px;
+  color: #607569;
+}
+
+.mf-atlas button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.mf-atlas-empty {
+  padding: 24px 0;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.mf-atlas-empty p {
+  color: #607569;
+}
+
+.mf-atlas-basis {
+  padding: 15px 26px;
+  background: #f7faf8;
+  border-top: 1px solid #e2ebe5;
+  font-size: 11px;
+  color: #62776b;
+  line-height: 1.8;
+}
+
+.mf-atlas button:focus-visible,
+.mf-atlas a:focus-visible,
+.mf-atlas input:focus-visible {
+  outline: 2px solid #0b8573;
+  outline-offset: 3px;
+}
+
+.mf-atlas-back {
+  display: none;
+}
+
+.mf-atlas-detail,
+.mf-atlas-directory {
+  scroll-margin-top: 80px;
+}
+
+@media (max-width: 1100px) {
+  .mf-atlas-layout {
+    grid-template-columns: 1fr;
+  }
+  .mf-atlas-directory {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .mf-atlas-detail {
+    border-left: 0;
+    border-top: 1px solid #e2ebe5;
+  }
+  .mf-atlas-equipment {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .mf-atlas-back {
+    display: block;
+    background: transparent;
+    color: #0b7d67;
+    border: 0;
+    padding: 0 0 18px;
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 600px) {
+  .mf-atlas-header {
+    padding: 22px 18px;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .mf-atlas-header h2 {
+    font-size: 20px;
+  }
+  .mf-atlas-header dl {
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .mf-atlas-header dd {
+    font-size: 25px;
+  }
+  .mf-atlas-directory {
+    padding: 14px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .mf-atlas-directory > button {
+    min-height: 104px;
+    padding: 12px;
+  }
+  .mf-atlas-detail {
+    padding: 20px 18px;
+  }
+  .mf-atlas-equipment {
+    grid-template-columns: 1fr;
+  }
+  .mf-atlas-equipment > a {
+    padding: 13px;
+  }
+  .mf-atlas-equipment strong {
+    font-size: 14px;
+  }
+  .mf-atlas-basis {
+    padding: 14px 18px;
+  }
+  .mf-atlas-pagination {
+    flex-wrap: wrap;
+  }
+  .mf-atlas-detail h3 {
+    font-size: 20px;
+  }
+}

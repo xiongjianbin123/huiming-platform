@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>WMS 仓库管理系统 · 操作流程图</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card: #ffffff;
+    --text: #1f2430;
+    --sub: #6b7280;
+    --border: #e5e7eb;
+    --line: #b8bfcc;
+    --in: #2f6fed;
+    --in-bg: #eaf1ff;
+    --out: #d97706;
+    --out-bg: #fff4e5;
+    --query: #16a34a;
+    --query-bg: #e9f9ef;
+    --stock: #7c3aed;
+    --stock-bg: #f2ecff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 32px 24px 64px;
+  }
+  h1 {
+    text-align: center;
+    font-size: 22px;
+    margin: 0 0 4px;
+  }
+  .subtitle {
+    text-align: center;
+    color: var(--sub);
+    font-size: 13px;
+    margin-bottom: 32px;
+  }
+  .board {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  .lane {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 24px 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .lane-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .row {
+    display: flex;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  .step {
+    min-width: 150px;
+    flex: 1 1 150px;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 13px;
+    line-height: 1.5;
+    border: 1.5px solid transparent;
+  }
+  .step .t { font-weight: 600; margin-bottom: 4px; display: block; }
+  .step .d { color: var(--sub); font-size: 12px; }
+  .arrow {
+    flex: 0 0 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--line);
+    font-size: 18px;
+  }
+  .in .step { background: var(--in-bg); border-color: #cfe0ff; }
+  .in .dot { background: var(--in); }
+  .out .step { background: var(--out-bg); border-color: #fbdca8; }
+  .out .dot { background: var(--out); }
+  .query .step { background: var(--query-bg); border-color: #bfe8cf; }
+  .query .dot { background: var(--query); }
+  .stock .step { background: var(--stock-bg); border-color: #ddd0fb; }
+  .stock .dot { background: var(--stock); }
+
+  .branch {
+    display: flex;
+    gap: 12px;
+    flex: 1 1 150px;
+    min-width: 150px;
+  }
+  .branch .step { flex: 1; }
+
+  .note {
+    margin-top: 14px;
+    font-size: 12px;
+    color: var(--sub);
+    background: #f4f5f7;
+    border-radius: 8px;
+    padding: 10px 14px;
+  }
+  .note b { color: var(--text); }
+
+  .legend {
+    max-width: 1180px;
+    margin: 0 auto 8px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--sub);
+    justify-content: center;
+  }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend .dot { width: 8px; height: 8px; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .lane { box-shadow: none; break-inside: avoid; }
+  }
+  @media (max-width: 720px) {
+    .row { flex-direction: column; }
+    .arrow { transform: rotate(90deg); padding: 4px 0; }
+    .branch { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<h1>WMS 仓库管理系统 · 操作流程图</h1>
+<div class="subtitle">物料建档 → 扫码入库 → 扫码出库（审批）→ 库存查询 / 盘点</div>
+
+<div class="legend">
+  <span><span class="dot" style="background:#2f6fed"></span>物料 / 入库</span>
+  <span><span class="dot" style="background:#d97706"></span>出库</span>
+  <span><span class="dot" style="background:#16a34a"></span>查询</span>
+  <span><span class="dot" style="background:#7c3aed"></span>盘点</span>
+</div>
+
+<div class="board">
+
+  <!-- 物料建档 + 入库 -->
+  <div class="lane in">
+    <div class="lane-title"><span class="dot"></span>第一步：新增物料 → 扫码入库</div>
+    <div class="row">
+      <div class="step">
+        <span class="t">① 物料管理 → 新增物料</span>
+        <span class="d">填写名称/型号，选择"按数量统计"或"资产编号追踪(序列号)"，选择所属仓库（用于自动生成条形码）</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step">
+        <span class="t">② 扫码入库 → 新建入库单</span>
+        <span class="d">选择仓库、填写供应商/备注</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step">
+        <span class="t">③ 添加入库明细</span>
+        <span class="d">扫码枪/摄像头扫条码或资产编号；也可"手动添加"选物料+填数量+入库时间</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step">
+        <span class="t">④ 确认入库</span>
+        <span class="d">直接生效，<b>无需审批</b>；库存随即增加</span>
+      </div>
+    </div>
+    <div class="note">按数量统计的物料（如耗材）多次入库累加数量；按资产编号追踪的设备（如生产设备）每台对应一个唯一编号，首次扫到会提示登记型号。</div>
+  </div>
+
+  <!-- 出库 -->
+  <div class="lane out">
+    <div class="lane-title"><span class="dot"></span>第二步：扫码出库（需审批）</div>
+    <div class="row">
+      <div class="step">
+        <span class="t">① 新建出库单</span>
+        <span class="d">必须填写"领用事由"；客户、备注可选</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step">
+        <span class="t">② 添加出库明细</span>
+        <span class="d">扫码出库，或"手动添加"（只能选该仓库当前有库存的物料，超库存不允许）</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step">
+        <span class="t">③ 指定审批人（可选）</span>
+        <span class="d">不选则走管理员配置的默认审批链；选了则按选择顺序逐级审批</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="branch">
+        <div class="step">
+          <span class="t">④a 逐级审批通过</span>
+          <span class="d">每级审批人在"待我审批"里通过/驳回</span>
+        </div>
+        <div class="step">
+          <span class="t">④b 管理员应急放行</span>
+          <span class="d">跳过审批链，直接生效（需登记理由）</span>
+        </div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step">
+        <span class="t">⑤ 库存扣减</span>
+        <span class="d">全部审批通过 / 应急放行后，库存才真正减少</span>
+      </div>
+    </div>
+    <div class="note">草稿状态的出库单可以随时在"出库历史"里点"继续编辑"接着填；被驳回的单据可"退回草稿"重新提交。</div>
+  </div>
+
+  <!-- 查询与盘点 -->
+  <div class="lane query">
+    <div class="lane-title"><span class="dot"></span>第三步：查看与核对</div>
+    <div class="row">
+      <div class="step">
+        <span class="t">库存查询</span>
+        <span class="d">按仓库/物料筛选实时库存；点物料名称可查看该物料的历史出入库单</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step">
+        <span class="t">物料管理</span>
+        <span class="d">点物料名称同样能看到"相关出入库单"，核对某个物料具体是谁、何时、领了多少</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="step" style="background:var(--stock-bg); border-color:#ddd0fb;">
+        <span class="t" style="color:#5b21b6;">库存盘点（如账实不符）</span>
+        <span class="d">建盘点单 → 现场核对数量/扫序列号 → 提交 → 管理员确认差异，写入库存调整</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

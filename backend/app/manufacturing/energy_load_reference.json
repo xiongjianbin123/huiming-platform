@@ -1,0 +1,1837 @@
+{
+  "document": {
+    "id": "ENERGY-LOAD-001",
+    "filename": "SMT设备功耗电气负荷5.22(2).xlsx",
+    "relative_path": "方案/SMT设备功耗电气负荷5.22(2).xlsx",
+    "sha256": "1caec256f3c13fafa790acfb39c580f1236c334e429256570f6aa0290855f8e3",
+    "bytes": 23300
+  },
+  "sheet": "Sheet1",
+  "basis": "安装设计负荷参考。未取得批准适用性及现场计量依据，不将功率、表中合计或缓存结果当作实际电量。候选设备仅按名称相同关联，未确认型号和安装实例。",
+  "rows": [
+    {
+      "row": 11,
+      "name": "上板机",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B11*G11",
+      "cached_total": 600,
+      "air": "4-6bar   10Lmin",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-001"
+      ],
+      "anchor": "Sheet1!A11:K11"
+    },
+    {
+      "row": 12,
+      "name": "全自动锡膏印刷机",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "2.5kw",
+      "numeric_power": 2500,
+      "total_formula": "=B12*G12",
+      "cached_total": 5000,
+      "air": "10L/min-4.5~6Kgf/cm²",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-002"
+      ],
+      "anchor": "Sheet1!A12:K12"
+    },
+    {
+      "row": 13,
+      "name": "在线SPI",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "2.5kw",
+      "numeric_power": 2500,
+      "total_formula": "=B13*G13",
+      "cached_total": 5000,
+      "air": "10L/min-4.5~6Kgf/cm²",
+      "area": "SMT",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A13:K13"
+    },
+    {
+      "row": 14,
+      "name": "缓存机 筛选机",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B14*G14",
+      "cached_total": 600,
+      "air": "4-6bar   10Lmin",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-020"
+      ],
+      "anchor": "Sheet1!A14:K14"
+    },
+    {
+      "row": 15,
+      "name": "高速贴片机",
+      "quantity": 2,
+      "voltage": "三相380V",
+      "declared_power": "4.9KVA",
+      "numeric_power": 5000,
+      "total_formula": "=B15*G15",
+      "cached_total": 10000,
+      "air": "100L/min-4.5~6Kgf/cm²",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-004"
+      ],
+      "anchor": "Sheet1!A15:K15"
+    },
+    {
+      "row": 16,
+      "name": "泛用贴片机",
+      "quantity": 2,
+      "voltage": "三相380V",
+      "declared_power": "4.9KVA",
+      "numeric_power": 5000,
+      "total_formula": "=B16*G16",
+      "cached_total": 10000,
+      "air": "100L/min-4.5~6Kgf/cm²",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-005"
+      ],
+      "anchor": "Sheet1!A16:K16"
+    },
+    {
+      "row": 17,
+      "name": "接驳台",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "100伏安",
+      "numeric_power": 100,
+      "total_formula": "=B17*G17",
+      "cached_total": 200,
+      "air": "/",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-003",
+        "SZ-PROD-006",
+        "SZ-PROD-008",
+        "SZ-PROD-010"
+      ],
+      "anchor": "Sheet1!A17:K17"
+    },
+    {
+      "row": 18,
+      "name": "回流焊",
+      "quantity": 2,
+      "voltage": "三相380V",
+      "declared_power": "启动功率36KW恒温功率12",
+      "numeric_power": 36000,
+      "total_formula": "=B18*G18",
+      "cached_total": 72000,
+      "air": "4.5~6Kgf/cm²",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-007"
+      ],
+      "anchor": "Sheet1!A18:K18"
+    },
+    {
+      "row": 19,
+      "name": "接驳台",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "100伏安",
+      "numeric_power": 100,
+      "total_formula": "=B19*G19",
+      "cached_total": 200,
+      "air": "/",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-003",
+        "SZ-PROD-006",
+        "SZ-PROD-008",
+        "SZ-PROD-010"
+      ],
+      "anchor": "Sheet1!A19:K19"
+    },
+    {
+      "row": 20,
+      "name": "收板机",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B20*G20",
+      "cached_total": 600,
+      "air": "4-6bar   10Lmin",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-021"
+      ],
+      "anchor": "Sheet1!A20:K20"
+    },
+    {
+      "row": 21,
+      "name": "离线2DAOI",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "600W",
+      "numeric_power": 600,
+      "total_formula": "=B21*G21",
+      "cached_total": 1200,
+      "air": "/",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-009"
+      ],
+      "anchor": "Sheet1!A21:K21"
+    },
+    {
+      "row": 22,
+      "name": "空气净化器",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B22*G22",
+      "cached_total": 300,
+      "air": "/",
+      "area": "SMT",
+      "candidate_equipment_ids": [
+        "SZ-PROD-033"
+      ],
+      "anchor": "Sheet1!A22:K22"
+    },
+    {
+      "row": 23,
+      "name": "插座",
+      "quantity": 4,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 4000,
+      "cached_total": 4000,
+      "air": null,
+      "area": null,
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A23:K23"
+    },
+    {
+      "row": 24,
+      "name": "插件线",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "600W",
+      "numeric_power": 600,
+      "total_formula": "=B24*G24",
+      "cached_total": 1200,
+      "air": "/",
+      "area": "DIP",
+      "candidate_equipment_ids": [
+        "SZ-PROD-011"
+      ],
+      "anchor": "Sheet1!A24:K24"
+    },
+    {
+      "row": 25,
+      "name": "波峰焊",
+      "quantity": 1,
+      "voltage": "380V",
+      "declared_power": "10.8KW",
+      "numeric_power": 11000,
+      "total_formula": "=B25*G25",
+      "cached_total": 11000,
+      "air": "7m³/H-4~6Kg/cm²",
+      "area": "DIP",
+      "candidate_equipment_ids": [
+        "SZ-PROD-012"
+      ],
+      "anchor": "Sheet1!A25:K25"
+    },
+    {
+      "row": 26,
+      "name": "下波峰",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "500W",
+      "numeric_power": 500,
+      "total_formula": "=B26*G26",
+      "cached_total": 500,
+      "air": "/",
+      "area": "DIP",
+      "candidate_equipment_ids": [
+        "SZ-PROD-013",
+        "SZ-PROD-014"
+      ],
+      "anchor": "Sheet1!A26:K26"
+    },
+    {
+      "row": 27,
+      "name": "接驳台",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "100伏安",
+      "numeric_power": 100,
+      "total_formula": "=B27*G27",
+      "cached_total": 100,
+      "air": "/",
+      "area": "DIP",
+      "candidate_equipment_ids": [
+        "SZ-PROD-003",
+        "SZ-PROD-006",
+        "SZ-PROD-008",
+        "SZ-PROD-010"
+      ],
+      "anchor": "Sheet1!A27:K27"
+    },
+    {
+      "row": 28,
+      "name": "DIP段 AOI",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "2.5kw",
+      "numeric_power": 2500,
+      "total_formula": "=B28*G28",
+      "cached_total": 2500,
+      "air": "10L/min-4.5~6Kgf/cm²",
+      "area": "DIP",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A28:K28"
+    },
+    {
+      "row": 29,
+      "name": "接驳台",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "100伏安",
+      "numeric_power": 100,
+      "total_formula": "=B29*G29",
+      "cached_total": 100,
+      "air": "/",
+      "area": "DIP",
+      "candidate_equipment_ids": [
+        "SZ-PROD-003",
+        "SZ-PROD-006",
+        "SZ-PROD-008",
+        "SZ-PROD-010"
+      ],
+      "anchor": "Sheet1!A29:K29"
+    },
+    {
+      "row": 30,
+      "name": "流水线",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "600W",
+      "numeric_power": 600,
+      "total_formula": "=B30*G30",
+      "cached_total": 1200,
+      "air": "/",
+      "area": "DIP",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A30:K30"
+    },
+    {
+      "row": 31,
+      "name": "电烙铁",
+      "quantity": 6,
+      "voltage": "220V",
+      "declared_power": "60W",
+      "numeric_power": 60,
+      "total_formula": "=B31*G31",
+      "cached_total": 360,
+      "air": "/",
+      "area": "DIP",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A31:K31"
+    },
+    {
+      "row": 32,
+      "name": "PCBA 清洁机",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "2.5kw",
+      "numeric_power": 2500,
+      "total_formula": "=B32*G32",
+      "cached_total": 2500,
+      "air": "10L/min-4.5~6Kgf/cm²",
+      "area": "DIP",
+      "candidate_equipment_ids": [
+        "SZ-PROD-024"
+      ],
+      "anchor": "Sheet1!A32:K32"
+    },
+    {
+      "row": 33,
+      "name": "ICT（在线测试仪）",
+      "quantity": 1,
+      "voltage": "三相380V",
+      "declared_power": "0.37KW‌\n",
+      "numeric_power": 370,
+      "total_formula": "=B33*G33",
+      "cached_total": 370,
+      "air": "10L/min-4.5~6Kgf/cm²",
+      "area": "DIP",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A33:K33"
+    },
+    {
+      "row": 34,
+      "name": "FCT（功能测试）",
+      "quantity": 1,
+      "voltage": "三相380V",
+      "declared_power": "0.37KW‌\n",
+      "numeric_power": 370,
+      "total_formula": "=B34*G34",
+      "cached_total": 370,
+      "air": "10L/min-4.5~6Kgf/cm²",
+      "area": "DIP",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A34:K34"
+    },
+    {
+      "row": 35,
+      "name": "插座",
+      "quantity": 8,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 8000,
+      "cached_total": 8000,
+      "air": null,
+      "area": "DIP",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A35:K35"
+    },
+    {
+      "row": 36,
+      "name": "上板机",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B36*G36",
+      "cached_total": 300,
+      "air": "4-6bar   10Lmin",
+      "area": "涂覆线",
+      "candidate_equipment_ids": [
+        "SZ-PROD-001"
+      ],
+      "anchor": "Sheet1!A36:K36"
+    },
+    {
+      "row": 37,
+      "name": "涂覆机",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "2.5kw",
+      "numeric_power": 2500,
+      "total_formula": "=B37*G37",
+      "cached_total": 2500,
+      "air": "10L/min-4.5~6Kgf/cm²",
+      "area": "涂覆线",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A37:K37"
+    },
+    {
+      "row": 38,
+      "name": "接驳台",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B38*G38",
+      "cached_total": 300,
+      "air": "/",
+      "area": "涂覆线",
+      "candidate_equipment_ids": [
+        "SZ-PROD-003",
+        "SZ-PROD-006",
+        "SZ-PROD-008",
+        "SZ-PROD-010"
+      ],
+      "anchor": "Sheet1!A38:K38"
+    },
+    {
+      "row": 39,
+      "name": "固化炉",
+      "quantity": 1,
+      "voltage": "三相380V",
+      "declared_power": "功率15KW",
+      "numeric_power": 15000,
+      "total_formula": "=B39*G39",
+      "cached_total": 15000,
+      "air": "/",
+      "area": "涂覆线",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A39:K39"
+    },
+    {
+      "row": 40,
+      "name": "接驳台",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B40*G40",
+      "cached_total": 300,
+      "air": "/",
+      "area": "涂覆线",
+      "candidate_equipment_ids": [
+        "SZ-PROD-003",
+        "SZ-PROD-006",
+        "SZ-PROD-008",
+        "SZ-PROD-010"
+      ],
+      "anchor": "Sheet1!A40:K40"
+    },
+    {
+      "row": 41,
+      "name": "插座",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 2000,
+      "cached_total": 2000,
+      "air": null,
+      "area": "涂覆线",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A41:K41"
+    },
+    {
+      "row": 42,
+      "name": "钢网清洗机",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "2.5kw",
+      "numeric_power": 2500,
+      "total_formula": "=B42*G42",
+      "cached_total": 2500,
+      "air": "10L/min-4.5~6Kgf/cm²",
+      "area": "治具房",
+      "candidate_equipment_ids": [
+        "SZ-PROD-025"
+      ],
+      "anchor": "Sheet1!A42:K42"
+    },
+    {
+      "row": 43,
+      "name": "锡膏搅拌机",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B43*G43",
+      "cached_total": 300,
+      "air": "/",
+      "area": "治具房",
+      "candidate_equipment_ids": [
+        "SZ-PROD-026"
+      ],
+      "anchor": "Sheet1!A43:K43"
+    },
+    {
+      "row": 44,
+      "name": "PCB分板机",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "2.5kw",
+      "numeric_power": 2500,
+      "total_formula": "=B44*G44",
+      "cached_total": 2500,
+      "air": "10L/min-4.5~6Kgf/cm²",
+      "area": "治具房",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A44:K44"
+    },
+    {
+      "row": 45,
+      "name": "锡膏回温机",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B45*G45",
+      "cached_total": 300,
+      "air": "/",
+      "area": "治具房",
+      "candidate_equipment_ids": [
+        "SZ-PROD-029"
+      ],
+      "anchor": "Sheet1!A45:K45"
+    },
+    {
+      "row": 46,
+      "name": "X-RAY",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "1.2KW",
+      "numeric_power": 1200,
+      "total_formula": "=B46*G46",
+      "cached_total": 1200,
+      "air": "/",
+      "area": "治具房",
+      "candidate_equipment_ids": [
+        "SZ-PROD-031"
+      ],
+      "anchor": "Sheet1!A46:K46"
+    },
+    {
+      "row": 47,
+      "name": "冰箱",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "1KW",
+      "numeric_power": 1000,
+      "total_formula": "=B47*G47",
+      "cached_total": 1000,
+      "air": null,
+      "area": "治具房",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A47:K47"
+    },
+    {
+      "row": 48,
+      "name": "超声波清洗机",
+      "quantity": 1,
+      "voltage": "三相380V",
+      "declared_power": "4KW",
+      "numeric_power": 4000,
+      "total_formula": "=B48*G48",
+      "cached_total": 4000,
+      "air": null,
+      "area": "治具房",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A48:K48"
+    },
+    {
+      "row": 49,
+      "name": "插座",
+      "quantity": 4,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 4000,
+      "cached_total": 4000,
+      "air": null,
+      "area": "治具房",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A49:K49"
+    },
+    {
+      "row": 50,
+      "name": "恒温恒湿度干燥柜",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B50*G50",
+      "cached_total": 300,
+      "air": "/",
+      "area": "物料房",
+      "candidate_equipment_ids": [
+        "SZ-PROD-030"
+      ],
+      "anchor": "Sheet1!A50:K50"
+    },
+    {
+      "row": 51,
+      "name": "除湿机",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "300伏安",
+      "numeric_power": 300,
+      "total_formula": "=B51*G51",
+      "cached_total": 300,
+      "air": "/",
+      "area": "物料房",
+      "candidate_equipment_ids": [
+        "SZ-PROD-032"
+      ],
+      "anchor": "Sheet1!A51:K51"
+    },
+    {
+      "row": 52,
+      "name": "LCR电桥",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "30W",
+      "numeric_power": 30,
+      "total_formula": "=B52*G52",
+      "cached_total": 30,
+      "air": null,
+      "area": "物料房",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A52:K52"
+    },
+    {
+      "row": 53,
+      "name": "显微镜",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "150W",
+      "numeric_power": 400,
+      "total_formula": "=B53*G53",
+      "cached_total": 400,
+      "air": null,
+      "area": "物料房",
+      "candidate_equipment_ids": [
+        "SZ-INSP-071"
+      ],
+      "anchor": "Sheet1!A53:K53"
+    },
+    {
+      "row": 54,
+      "name": "台式电脑",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "120W",
+      "numeric_power": 400,
+      "total_formula": "=B54*G54",
+      "cached_total": 800,
+      "air": null,
+      "area": "物料房",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A54:K54"
+    },
+    {
+      "row": 55,
+      "name": "插座",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 2000,
+      "cached_total": 2000,
+      "air": null,
+      "area": "物料房",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A55:K55"
+    },
+    {
+      "row": 56,
+      "name": "装配流水线",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "600W",
+      "numeric_power": 600,
+      "total_formula": "=B56*G56",
+      "cached_total": 1200,
+      "air": "/",
+      "area": "装配流水线",
+      "candidate_equipment_ids": [
+        "SZ-PROD-016",
+        "SZ-PROD-038"
+      ],
+      "anchor": "Sheet1!A56:K56"
+    },
+    {
+      "row": 57,
+      "name": "电动螺丝刀",
+      "quantity": 12,
+      "voltage": "220V",
+      "declared_power": "100W",
+      "numeric_power": 100,
+      "total_formula": "=B57*G57",
+      "cached_total": 1200,
+      "air": "/",
+      "area": "装配流水线",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A57:K57"
+    },
+    {
+      "row": 58,
+      "name": "电烙铁",
+      "quantity": 6,
+      "voltage": "220V",
+      "declared_power": "60W",
+      "numeric_power": 60,
+      "total_formula": "=B58*G58",
+      "cached_total": 360,
+      "air": null,
+      "area": "装配流水线",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A58:K58"
+    },
+    {
+      "row": 59,
+      "name": "插座",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 2000,
+      "cached_total": 2000,
+      "air": null,
+      "area": "装配流水线",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A59:K59"
+    },
+    {
+      "row": 60,
+      "name": "烧录工位",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "600W",
+      "numeric_power": 600,
+      "total_formula": "=B60*G60",
+      "cached_total": 1200,
+      "air": "/",
+      "area": "烧录工位",
+      "candidate_equipment_ids": [
+        "SZ-PROD-017",
+        "SZ-PROD-039"
+      ],
+      "anchor": "Sheet1!A60:K60"
+    },
+    {
+      "row": 61,
+      "name": "台式电脑",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "120W",
+      "numeric_power": 400,
+      "total_formula": "=B61*G61",
+      "cached_total": 800,
+      "air": "/",
+      "area": "烧录工位",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A61:K61"
+    },
+    {
+      "row": 62,
+      "name": "热风枪",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "2000W",
+      "numeric_power": 2000,
+      "total_formula": "=B62*G62",
+      "cached_total": 2000,
+      "air": "/",
+      "area": "烧录工位",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A62:K62"
+    },
+    {
+      "row": 63,
+      "name": "设备",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "2000W",
+      "numeric_power": 2000,
+      "total_formula": "=B63*G63",
+      "cached_total": 2000,
+      "air": "/",
+      "area": "烧录工位",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A63:K63"
+    },
+    {
+      "row": 64,
+      "name": "插座",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 2000,
+      "cached_total": 2000,
+      "air": null,
+      "area": "烧录工位",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A64:K64"
+    },
+    {
+      "row": 65,
+      "name": "包装流水线",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": "1600W",
+      "numeric_power": 1600,
+      "total_formula": "=B65*G65",
+      "cached_total": 3200,
+      "air": "/",
+      "area": "包装流水线",
+      "candidate_equipment_ids": [
+        "SZ-PROD-018",
+        "SZ-PROD-040"
+      ],
+      "anchor": "Sheet1!A65:K65"
+    },
+    {
+      "row": 66,
+      "name": "自动打包机",
+      "quantity": 1,
+      "voltage": "三相380V",
+      "declared_power": "750W",
+      "numeric_power": 750,
+      "total_formula": "=B66*G66",
+      "cached_total": 750,
+      "air": null,
+      "area": "包装流水线",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A66:K66"
+    },
+    {
+      "row": 67,
+      "name": "插座",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 2000,
+      "cached_total": 2000,
+      "air": null,
+      "area": "包装流水线",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A67:K67"
+    },
+    {
+      "row": 68,
+      "name": "电动鞋套机",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "120W",
+      "numeric_power": 120,
+      "total_formula": "=B68*G68",
+      "cached_total": 120,
+      "air": null,
+      "area": "更衣室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A68:K68"
+    },
+    {
+      "row": 69,
+      "name": "防水试验箱",
+      "quantity": 1,
+      "voltage": "三相380V",
+      "declared_power": "3KW",
+      "numeric_power": 3000,
+      "total_formula": "=B69*G69",
+      "cached_total": 3000,
+      "air": null,
+      "area": "防水实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-076"
+      ],
+      "anchor": "Sheet1!A69:K69"
+    },
+    {
+      "row": 70,
+      "name": "插座",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 1000,
+      "cached_total": 1000,
+      "air": null,
+      "area": "防水实验室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A70:K70"
+    },
+    {
+      "row": 71,
+      "name": "老化房",
+      "quantity": 1,
+      "voltage": "三相380V",
+      "declared_power": "20KW",
+      "numeric_power": 20000,
+      "total_formula": "=B71*G71",
+      "cached_total": 20000,
+      "air": null,
+      "area": "老化室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A71:K71"
+    },
+    {
+      "row": 72,
+      "name": "老化房插座",
+      "quantity": 2,
+      "voltage": "220V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 2000,
+      "cached_total": 2000,
+      "air": null,
+      "area": "老化室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A72:K72"
+    },
+    {
+      "row": 73,
+      "name": "老化房插座",
+      "quantity": 1,
+      "voltage": "380V",
+      "declared_power": null,
+      "numeric_power": 1000,
+      "total_formula": 1000,
+      "cached_total": 1000,
+      "air": null,
+      "area": "老化室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A73:K73"
+    },
+    {
+      "row": 74,
+      "name": "鼓风干燥箱",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "2600W",
+      "numeric_power": 2600,
+      "total_formula": "=B74*G74",
+      "cached_total": 2600,
+      "air": null,
+      "area": "老化室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A74:K74"
+    },
+    {
+      "row": 75,
+      "name": "恒温恒湿箱",
+      "quantity": 1,
+      "voltage": "三相380V",
+      "declared_power": "9.5kw",
+      "numeric_power": 9500,
+      "total_formula": "=B75*G75",
+      "cached_total": 9500,
+      "air": null,
+      "area": "老化室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A75:K75"
+    },
+    {
+      "row": 76,
+      "name": "20台服务器",
+      "quantity": 20,
+      "voltage": "220V",
+      "declared_power": "1000W",
+      "numeric_power": 1000,
+      "total_formula": "=B76*G76",
+      "cached_total": 20000,
+      "air": null,
+      "area": "老化室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A76:K76"
+    },
+    {
+      "row": 77,
+      "name": "双模模块全检测试装置",
+      "quantity": 1,
+      "voltage": "三相380V",
+      "declared_power": "7KW",
+      "numeric_power": 7000,
+      "total_formula": "=B77*G77",
+      "cached_total": 7000,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A77:K77"
+    },
+    {
+      "row": 78,
+      "name": "网络功能测试仪",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "200W",
+      "numeric_power": 200,
+      "total_formula": "=B78*G78",
+      "cached_total": 200,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-067"
+      ],
+      "anchor": "Sheet1!A78:K78"
+    },
+    {
+      "row": 79,
+      "name": "示波器",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "75W",
+      "numeric_power": 75,
+      "total_formula": "=B79*G79",
+      "cached_total": 75,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-054"
+      ],
+      "anchor": "Sheet1!A79:K79"
+    },
+    {
+      "row": 80,
+      "name": "静电放电发生器",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "200W",
+      "numeric_power": 200,
+      "total_formula": "=B80*G80",
+      "cached_total": 200,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-064"
+      ],
+      "anchor": "Sheet1!A80:K80"
+    },
+    {
+      "row": 81,
+      "name": "耐压测试仪",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "100W",
+      "numeric_power": 100,
+      "total_formula": "=B81*G81",
+      "cached_total": 100,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-046"
+      ],
+      "anchor": "Sheet1!A81:K81"
+    },
+    {
+      "row": 82,
+      "name": "绝缘测试多用仪",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "28W",
+      "numeric_power": 28,
+      "total_formula": "=B82*G82",
+      "cached_total": 28,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-047"
+      ],
+      "anchor": "Sheet1!A82:K82"
+    },
+    {
+      "row": 83,
+      "name": "多功能抗扰度测试仪（浪涌抗扰度试验设备、电快速瞬变脉冲群测试装置）",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "500W",
+      "numeric_power": 500,
+      "total_formula": "=B83*G83",
+      "cached_total": 500,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-063"
+      ],
+      "anchor": "Sheet1!A83:K83"
+    },
+    {
+      "row": 84,
+      "name": "雷击浪涌发生器",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "500W",
+      "numeric_power": 500,
+      "total_formula": "=B84*G84",
+      "cached_total": 500,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-048"
+      ],
+      "anchor": "Sheet1!A84:K84"
+    },
+    {
+      "row": 85,
+      "name": "雷击浪涌数据线耦合/去耦网络",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "100W",
+      "numeric_power": 100,
+      "total_formula": "=B85*G85",
+      "cached_total": 100,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-049"
+      ],
+      "anchor": "Sheet1!A85:K85"
+    },
+    {
+      "row": 86,
+      "name": "电压跌落发生器（电压暂降与跌落测试仪）",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "1000W",
+      "numeric_power": 1000,
+      "total_formula": "=B86*G86",
+      "cached_total": 1000,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A86:K86"
+    },
+    {
+      "row": 87,
+      "name": "阻尼振荡波发生器（阻尼振荡波抗扰度测试仪、衰减震荡波试验仪）",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "500W",
+      "numeric_power": 500,
+      "total_formula": "=B87*G87",
+      "cached_total": 500,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-050"
+      ],
+      "anchor": "Sheet1!A87:K87"
+    },
+    {
+      "row": 88,
+      "name": "以太网流量测试仪",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "75W",
+      "numeric_power": 75,
+      "total_formula": "=B88*G88",
+      "cached_total": 75,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-052"
+      ],
+      "anchor": "Sheet1!A88:K88"
+    },
+    {
+      "row": 89,
+      "name": "频谱分析仪",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "50W",
+      "numeric_power": 50,
+      "total_formula": "=B89*G89",
+      "cached_total": 50,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-053"
+      ],
+      "anchor": "Sheet1!A89:K89"
+    },
+    {
+      "row": 90,
+      "name": "波形发生器",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "10W",
+      "numeric_power": 10,
+      "total_formula": "=B90*G90",
+      "cached_total": 10,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-043"
+      ],
+      "anchor": "Sheet1!A90:K90"
+    },
+    {
+      "row": 91,
+      "name": "冲击电压发生器（冲击试验台）",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "500W",
+      "numeric_power": 500,
+      "total_formula": "=B91*G91",
+      "cached_total": 500,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-055"
+      ],
+      "anchor": "Sheet1!A91:K91"
+    },
+    {
+      "row": 92,
+      "name": "射频场感应抗扰度测试系统（射频传导干扰模拟测试仪）",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "500W",
+      "numeric_power": 500,
+      "total_formula": "=B92*G92",
+      "cached_total": 500,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-056"
+      ],
+      "anchor": "Sheet1!A92:K92"
+    },
+    {
+      "row": 93,
+      "name": "工频磁场发生器",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "3000W",
+      "numeric_power": 3000,
+      "total_formula": "=B93*G93",
+      "cached_total": 3000,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-057"
+      ],
+      "anchor": "Sheet1!A93:K93"
+    },
+    {
+      "row": 94,
+      "name": "功耗测试仪",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "1000W",
+      "numeric_power": 1000,
+      "total_formula": "=B94*G94",
+      "cached_total": 1000,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-058"
+      ],
+      "anchor": "Sheet1!A94:K94"
+    },
+    {
+      "row": 95,
+      "name": "直流稳压电源",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "549W",
+      "numeric_power": 549,
+      "total_formula": "=B95*G95",
+      "cached_total": 549,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-059"
+      ],
+      "anchor": "Sheet1!A95:K95"
+    },
+    {
+      "row": 96,
+      "name": "交流稳压电源",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "2000W",
+      "numeric_power": 2000,
+      "total_formula": "=B96*G96",
+      "cached_total": 2000,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-060"
+      ],
+      "anchor": "Sheet1!A96:K96"
+    },
+    {
+      "row": 97,
+      "name": "通信制造测试装置（公用通信通道（2G/3G/4G）试验装置）",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "308W",
+      "numeric_power": 308,
+      "total_formula": "=B97*G97",
+      "cached_total": 308,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-061"
+      ],
+      "anchor": "Sheet1!A97:K97"
+    },
+    {
+      "row": 98,
+      "name": "数据记录仪",
+      "quantity": 1,
+      "voltage": "220V",
+      "declared_power": "25W",
+      "numeric_power": 25,
+      "total_formula": "=B98*G98",
+      "cached_total": 25,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [
+        "SZ-INSP-062"
+      ],
+      "anchor": "Sheet1!A98:K98"
+    },
+    {
+      "row": 99,
+      "name": "仪表",
+      "quantity": 1,
+      "voltage": 220,
+      "declared_power": "5KW",
+      "numeric_power": 5000,
+      "total_formula": "=B99*G99",
+      "cached_total": 5000,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A99:K99"
+    },
+    {
+      "row": 100,
+      "name": "实验室插座",
+      "quantity": 6,
+      "voltage": "220V",
+      "declared_power": 1000,
+      "numeric_power": null,
+      "total_formula": 6000,
+      "cached_total": 6000,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A100:K100"
+    },
+    {
+      "row": 101,
+      "name": "实验室插座",
+      "quantity": 2,
+      "voltage": "380V",
+      "declared_power": 1000,
+      "numeric_power": null,
+      "total_formula": 2000,
+      "cached_total": 2000,
+      "air": null,
+      "area": "实验室",
+      "candidate_equipment_ids": [],
+      "anchor": "Sheet1!A101:K101"
+    }
+  ],
+  "checks": [
+    {
+      "row": 11,
+      "quantity_times_numeric": "600",
+      "cached_matches": true
+    },
+    {
+      "row": 12,
+      "quantity_times_numeric": "5000",
+      "cached_matches": true
+    },
+    {
+      "row": 13,
+      "quantity_times_numeric": "5000",
+      "cached_matches": true
+    },
+    {
+      "row": 14,
+      "quantity_times_numeric": "600",
+      "cached_matches": true
+    },
+    {
+      "row": 15,
+      "quantity_times_numeric": "10000",
+      "cached_matches": true
+    },
+    {
+      "row": 16,
+      "quantity_times_numeric": "10000",
+      "cached_matches": true
+    },
+    {
+      "row": 17,
+      "quantity_times_numeric": "200",
+      "cached_matches": true
+    },
+    {
+      "row": 18,
+      "quantity_times_numeric": "72000",
+      "cached_matches": true
+    },
+    {
+      "row": 19,
+      "quantity_times_numeric": "200",
+      "cached_matches": true
+    },
+    {
+      "row": 20,
+      "quantity_times_numeric": "600",
+      "cached_matches": true
+    },
+    {
+      "row": 21,
+      "quantity_times_numeric": "1200",
+      "cached_matches": true
+    },
+    {
+      "row": 22,
+      "quantity_times_numeric": "300",
+      "cached_matches": true
+    },
+    {
+      "row": 24,
+      "quantity_times_numeric": "1200",
+      "cached_matches": true
+    },
+    {
+      "row": 25,
+      "quantity_times_numeric": "11000",
+      "cached_matches": true
+    },
+    {
+      "row": 26,
+      "quantity_times_numeric": "500",
+      "cached_matches": true
+    },
+    {
+      "row": 27,
+      "quantity_times_numeric": "100",
+      "cached_matches": true
+    },
+    {
+      "row": 28,
+      "quantity_times_numeric": "2500",
+      "cached_matches": true
+    },
+    {
+      "row": 29,
+      "quantity_times_numeric": "100",
+      "cached_matches": true
+    },
+    {
+      "row": 30,
+      "quantity_times_numeric": "1200",
+      "cached_matches": true
+    },
+    {
+      "row": 31,
+      "quantity_times_numeric": "360",
+      "cached_matches": true
+    },
+    {
+      "row": 32,
+      "quantity_times_numeric": "2500",
+      "cached_matches": true
+    },
+    {
+      "row": 33,
+      "quantity_times_numeric": "370",
+      "cached_matches": true
+    },
+    {
+      "row": 34,
+      "quantity_times_numeric": "370",
+      "cached_matches": true
+    },
+    {
+      "row": 36,
+      "quantity_times_numeric": "300",
+      "cached_matches": true
+    },
+    {
+      "row": 37,
+      "quantity_times_numeric": "2500",
+      "cached_matches": true
+    },
+    {
+      "row": 38,
+      "quantity_times_numeric": "300",
+      "cached_matches": true
+    },
+    {
+      "row": 39,
+      "quantity_times_numeric": "15000",
+      "cached_matches": true
+    },
+    {
+      "row": 40,
+      "quantity_times_numeric": "300",
+      "cached_matches": true
+    },
+    {
+      "row": 42,
+      "quantity_times_numeric": "2500",
+      "cached_matches": true
+    },
+    {
+      "row": 43,
+      "quantity_times_numeric": "300",
+      "cached_matches": true
+    },
+    {
+      "row": 44,
+      "quantity_times_numeric": "2500",
+      "cached_matches": true
+    },
+    {
+      "row": 45,
+      "quantity_times_numeric": "300",
+      "cached_matches": true
+    },
+    {
+      "row": 46,
+      "quantity_times_numeric": "1200",
+      "cached_matches": true
+    },
+    {
+      "row": 47,
+      "quantity_times_numeric": "1000",
+      "cached_matches": true
+    },
+    {
+      "row": 48,
+      "quantity_times_numeric": "4000",
+      "cached_matches": true
+    },
+    {
+      "row": 50,
+      "quantity_times_numeric": "300",
+      "cached_matches": true
+    },
+    {
+      "row": 51,
+      "quantity_times_numeric": "300",
+      "cached_matches": true
+    },
+    {
+      "row": 52,
+      "quantity_times_numeric": "30",
+      "cached_matches": true
+    },
+    {
+      "row": 53,
+      "quantity_times_numeric": "400",
+      "cached_matches": true
+    },
+    {
+      "row": 54,
+      "quantity_times_numeric": "800",
+      "cached_matches": true
+    },
+    {
+      "row": 56,
+      "quantity_times_numeric": "1200",
+      "cached_matches": true
+    },
+    {
+      "row": 57,
+      "quantity_times_numeric": "1200",
+      "cached_matches": true
+    },
+    {
+      "row": 58,
+      "quantity_times_numeric": "360",
+      "cached_matches": true
+    },
+    {
+      "row": 60,
+      "quantity_times_numeric": "1200",
+      "cached_matches": true
+    },
+    {
+      "row": 61,
+      "quantity_times_numeric": "800",
+      "cached_matches": true
+    },
+    {
+      "row": 62,
+      "quantity_times_numeric": "2000",
+      "cached_matches": true
+    },
+    {
+      "row": 63,
+      "quantity_times_numeric": "2000",
+      "cached_matches": true
+    },
+    {
+      "row": 65,
+      "quantity_times_numeric": "3200",
+      "cached_matches": true
+    },
+    {
+      "row": 66,
+      "quantity_times_numeric": "750",
+      "cached_matches": true
+    },
+    {
+      "row": 68,
+      "quantity_times_numeric": "120",
+      "cached_matches": true
+    },
+    {
+      "row": 69,
+      "quantity_times_numeric": "3000",
+      "cached_matches": true
+    },
+    {
+      "row": 71,
+      "quantity_times_numeric": "20000",
+      "cached_matches": true
+    },
+    {
+      "row": 74,
+      "quantity_times_numeric": "2600",
+      "cached_matches": true
+    },
+    {
+      "row": 75,
+      "quantity_times_numeric": "9500",
+      "cached_matches": true
+    },
+    {
+      "row": 76,
+      "quantity_times_numeric": "20000",
+      "cached_matches": true
+    },
+    {
+      "row": 77,
+      "quantity_times_numeric": "7000",
+      "cached_matches": true
+    },
+    {
+      "row": 78,
+      "quantity_times_numeric": "200",
+      "cached_matches": true
+    },
+    {
+      "row": 79,
+      "quantity_times_numeric": "75",
+      "cached_matches": true
+    },
+    {
+      "row": 80,
+      "quantity_times_numeric": "200",
+      "cached_matches": true
+    },
+    {
+      "row": 81,
+      "quantity_times_numeric": "100",
+      "cached_matches": true
+    },
+    {
+      "row": 82,
+      "quantity_times_numeric": "28",
+      "cached_matches": true
+    },
+    {
+      "row": 83,
+      "quantity_times_numeric": "500",
+      "cached_matches": true
+    },
+    {
+      "row": 84,
+      "quantity_times_numeric": "500",
+      "cached_matches": true
+    },
+    {
+      "row": 85,
+      "quantity_times_numeric": "100",
+      "cached_matches": true
+    },
+    {
+      "row": 86,
+      "quantity_times_numeric": "1000",
+      "cached_matches": true
+    },
+    {
+      "row": 87,
+      "quantity_times_numeric": "500",
+      "cached_matches": true
+    },
+    {
+      "row": 88,
+      "quantity_times_numeric": "75",
+      "cached_matches": true
+    },
+    {
+      "row": 89,
+      "quantity_times_numeric": "50",
+      "cached_matches": true
+    },
+    {
+      "row": 90,
+      "quantity_times_numeric": "10",
+      "cached_matches": true
+    },
+    {
+      "row": 91,
+      "quantity_times_numeric": "500",
+      "cached_matches": true
+    },
+    {
+      "row": 92,
+      "quantity_times_numeric": "500",
+      "cached_matches": true
+    },
+    {
+      "row": 93,
+      "quantity_times_numeric": "3000",
+      "cached_matches": true
+    },
+    {
+      "row": 94,
+      "quantity_times_numeric": "1000",
+      "cached_matches": true
+    },
+    {
+      "row": 95,
+      "quantity_times_numeric": "549",
+      "cached_matches": true
+    },
+    {
+      "row": 96,
+      "quantity_times_numeric": "2000",
+      "cached_matches": true
+    },
+    {
+      "row": 97,
+      "quantity_times_numeric": "308",
+      "cached_matches": true
+    },
+    {
+      "row": 98,
+      "quantity_times_numeric": "25",
+      "cached_matches": true
+    },
+    {
+      "row": 99,
+      "quantity_times_numeric": "5000",
+      "cached_matches": true
+    }
+  ],
+  "findings": [
+    {
+      "anchor": "Sheet1!E11:E101",
+      "text": "W、kW、伏安及kVA混用，数值列未逐项声明单位，不能直接当作统一有功功率求和。"
+    },
+    {
+      "anchor": "Sheet1!H102",
+      "text": "原公式SUM(H12:H101)不含第11行上板机；保留原公式和缓存，不修订原表。"
+    },
+    {
+      "anchor": "Sheet1!E15:G16",
+      "text": "两种贴片机文字4.9kVA，数值列5000；单位与取值口径需核查。"
+    },
+    {
+      "anchor": "Sheet1!E25:G25",
+      "text": "波峰焊文字10.8kW，数值列11000；需确认取整与负荷口径。"
+    },
+    {
+      "anchor": "Sheet1!E53:G54",
+      "text": "显微镜文字150W/数值400，电脑文字120W/数值400，口径不一致。"
+    },
+    {
+      "anchor": "Sheet1!E61:G61",
+      "text": "烧录电脑文字120W，数值列400，需核查。"
+    },
+    {
+      "anchor": "Sheet1!G124",
+      "text": "除湿数量合计SUM(G113:G123)包含之前空调项目。"
+    },
+    {
+      "anchor": "Sheet1!G128:L128",
+      "text": "暂定设备数量合计SUM(G116:G126)跨前组，功率合计只含L126，未含L127柜式风机。"
+    }
+  ]
+}

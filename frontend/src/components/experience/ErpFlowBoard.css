@@ -1,0 +1,218 @@
+.hm-erp-flow {
+  border: 1px solid #dce6e0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #ffffff;
+  margin: 4px 0 18px;
+  color: #16362c;
+  box-shadow:
+    0 1px 2px rgba(21, 57, 47, 0.025),
+    0 8px 24px -10px rgba(21, 57, 47, 0.07);
+}
+
+.hm-erp-flow > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 26px 20px;
+}
+
+.hm-erp-flow h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 650;
+  letter-spacing: -0.3px;
+  color: #14362c;
+}
+
+.hm-erp-flow header p {
+  font-size: 12.5px;
+  color: #607468;
+  margin: 6px 0 0;
+}
+
+.hm-erp-flow a {
+  color: #0b7d67;
+  font-size: 12.5px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.hm-erp-flow > nav {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  padding: 0 26px 22px;
+  gap: 10px;
+}
+
+.hm-erp-flow nav > button {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  border: 1px solid #d7e3db;
+  padding: 15px 13px;
+  border-radius: 10px;
+  background: #f8fbf9;
+  color: #16362c;
+  cursor: pointer;
+  min-width: 0;
+  font: inherit;
+  transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.hm-erp-flow nav > button:hover {
+  transform: translateY(-1px);
+  border-color: #82baa5;
+  background: #ffffff;
+  box-shadow: 0 6px 14px -6px rgba(21, 57, 47, 0.1);
+}
+
+.hm-erp-flow nav > button > span {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.hm-erp-flow nav > button > span:last-child {
+  font-size: 10.5px;
+  color: #64786c;
+  font-weight: 400;
+}
+
+.hm-erp-flow nav strong {
+  font-size: 24px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.hm-erp-flow strong small {
+  font-weight: 400;
+  font-size: 11px;
+  margin-left: 4px;
+}
+
+.hm-erp-flow nav > button[aria-pressed='true'] {
+  background: linear-gradient(135deg, #163f33 0%, #1d5846 100%);
+  color: #ffffff;
+  border-color: #163f33;
+  box-shadow: 0 10px 22px -8px rgba(21, 57, 47, 0.36);
+}
+
+.hm-erp-flow nav > button[aria-pressed='true'] > span:last-child {
+  color: #cbe3d7;
+}
+
+.hm-erp-flow-detail {
+  display: grid;
+  grid-template-columns: 185px minmax(0, 1fr);
+  gap: 28px;
+  padding: 22px 26px;
+  background: #f4f8f5;
+  border-top: 1px solid #dfe8e2;
+}
+
+.hm-erp-flow-detail > div > span {
+  font-size: 11px;
+  color: #627669;
+}
+
+.hm-erp-flow h3 {
+  font-size: 18px;
+  font-weight: 650;
+  margin: 6px 0 14px;
+  color: #14362c;
+}
+
+.hm-erp-flow-status {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.hm-erp-flow-status > div {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  font-size: 12.5px;
+}
+
+.hm-erp-flow-status > div > span {
+  width: 95px;
+  overflow-wrap: anywhere;
+  flex-shrink: 0;
+  color: #365045;
+  font-weight: 500;
+}
+
+.hm-erp-flow-status i {
+  height: 8px;
+  flex: 1;
+  background: #dce6df;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.hm-erp-flow-status b {
+  height: 100%;
+  display: block;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #1b5946 0%, #0e9482 100%);
+}
+
+.hm-erp-flow-status strong {
+  min-width: 65px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #14362c;
+}
+
+.hm-erp-flow footer {
+  padding: 13px 26px;
+  font-size: 11px;
+  line-height: 1.7;
+  color: #677b6f;
+  border-top: 1px solid #dfe8e2;
+  background: #fafcfa;
+}
+
+.hm-erp-flow button:focus-visible,
+.hm-erp-flow a:focus-visible {
+  outline: 2px solid #0b8573;
+  outline-offset: 3px;
+}
+
+@media (max-width: 1100px) {
+  .hm-erp-flow > nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .hm-erp-flow > header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px 18px;
+    gap: 12px;
+  }
+  .hm-erp-flow > nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0 18px 18px;
+  }
+  .hm-erp-flow-detail {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 18px;
+  }
+  .hm-erp-flow-status > div {
+    gap: 8px;
+  }
+  .hm-erp-flow-status > div > span {
+    width: 82px;
+  }
+  .hm-erp-flow footer {
+    padding: 13px 18px;
+  }
+}

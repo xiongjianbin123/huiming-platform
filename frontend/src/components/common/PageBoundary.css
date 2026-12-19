@@ -1,0 +1,127 @@
+.hm-page-state {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 100svh;
+  padding: 40px 24px;
+  text-align: center;
+  background:
+    radial-gradient(640px 320px at 50% 24%, rgba(20, 158, 132, 0.07), transparent 65%),
+    #f2f5f2;
+  color: #16362c;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
+
+.hm-page-state-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #183f34;
+  color: #fff;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.hm-page-state h2 {
+  margin: 6px 0 2px;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  line-height: 1.45;
+  color: #15392f;
+}
+
+.hm-page-state p {
+  margin: 0;
+  max-width: 32em;
+  color: #63776c;
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.hm-page-state-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.hm-page-state button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 20px;
+  background: #183f34;
+  color: #fff;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(21, 57, 47, 0.16);
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.hm-page-state button:hover {
+  background: #0b7d67;
+  transform: translateY(-1px);
+}
+
+.hm-page-state a {
+  align-self: center;
+  color: #0b7d67;
+  font-size: 13.5px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background-color 180ms ease;
+}
+
+.hm-page-state a:hover {
+  background: rgba(11, 125, 103, 0.08);
+}
+
+.hm-page-state :is(button, a):focus-visible {
+  outline: 2px solid #149e84;
+  outline-offset: 4px;
+}
+
+.hm-page-state-placeholder {
+  width: min(240px, 100%);
+  display: grid;
+  gap: 9px;
+  margin-top: 10px;
+}
+
+.hm-page-state-placeholder i {
+  display: block;
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #dce6df 0%, #eaf2ec 50%, #dce6df 100%);
+  background-size: 200% 100%;
+  animation: hm-shimmer 1.6s ease-in-out infinite;
+}
+
+.hm-page-state-placeholder i:last-child {
+  width: 62%;
+  justify-self: center;
+}
+
+@keyframes hm-shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
+@media (max-width: 600px) {
+  .hm-page-state h2 { font-size: 19px; }
+  .hm-page-state-actions { flex-direction: column; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hm-page-state-placeholder i { animation: none; }
+  .hm-page-state button { transition: none; }
+}

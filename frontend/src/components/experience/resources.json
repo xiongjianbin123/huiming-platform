@@ -1,0 +1,374 @@
+[
+  {
+    "id": "erpnext",
+    "title": "ERPNext",
+    "category": "经营与计划",
+    "kind": "开源项目",
+    "url": "https://github.com/frappe/erpnext",
+    "license": "GPL-3.0",
+    "summary": "采购、订单、制造与资产管理的开源参考。",
+    "application": "梳理需求、物料消耗、订单与交付的关联字段。",
+    "boundary": "仅收录项目索引与原创摘要，尚未集成其代码。",
+    "systems": [
+      "ERP",
+      "WMS",
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "odoo",
+    "title": "Odoo Community",
+    "category": "经营与计划",
+    "kind": "开源项目",
+    "url": "https://github.com/odoo/odoo",
+    "license": "以仓库 LICENSE 和具体模块为准",
+    "summary": "模块化企业应用的开放代码库。",
+    "application": "对照销售、采购、库存与制造之间的单据关系。",
+    "boundary": "社区版本与商业扩展的范围不同，使用前逐模块核对。",
+    "systems": [
+      "ERP",
+      "WMS"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "oca-purchase",
+    "title": "OCA 采购流程",
+    "category": "经营与计划",
+    "kind": "开源项目",
+    "url": "https://github.com/OCA/purchase-workflow",
+    "license": "AGPL-3.0；各模块可能不同",
+    "summary": "采购流程与组织管理扩展集合。",
+    "application": "研究采购需求合并、审批和供应过程记录的设计。",
+    "boundary": "这里的工作流是参考，不能直接代替公司审批规则。",
+    "systems": [
+      "ERP"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "oca-mrp",
+    "title": "OCA 制造扩展",
+    "category": "经营与计划",
+    "kind": "开源项目",
+    "url": "https://github.com/OCA/manufacture",
+    "license": "AGPL-3.0；各模块可能不同",
+    "summary": "围绕制造业务的社区扩展集合。",
+    "application": "核对 BOM、制造订单与作业数据的模型设计。",
+    "boundary": "生产路线和产品定额仍需本公司批准资料。",
+    "systems": [
+      "ERP",
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "oca-stock",
+    "title": "OCA 仓储作业",
+    "category": "仓储与追溯",
+    "kind": "开源项目",
+    "url": "https://github.com/OCA/stock-logistics-workflow",
+    "license": "AGPL-3.0；各模块可能不同",
+    "summary": "库存作业、流转与组织管理扩展。",
+    "application": "对照入库、拣货、调拨、发运的单据与状态。",
+    "boundary": "独立摘要和链接，不代表已安装这些模块。",
+    "systems": [
+      "WMS",
+      "ERP"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "oca-barcode",
+    "title": "OCA 条码与包装",
+    "category": "仓储与追溯",
+    "kind": "开源项目",
+    "url": "https://github.com/OCA/stock-logistics-barcode",
+    "license": "AGPL-3.0；各模块可能不同",
+    "summary": "产品与产品包装条码的开源扩展。",
+    "application": "设计物料、包装、批次与扫码记录的对应关系。",
+    "boundary": "条码规则、标签内容需结合现有实物编码。",
+    "systems": [
+      "WMS"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "opc",
+    "title": "open62541",
+    "category": "设备与互联",
+    "kind": "开源项目",
+    "url": "https://github.com/open62541/open62541",
+    "license": "MPL-2.0",
+    "summary": "OPC UA 的开放实现。",
+    "application": "建立设备点位、时间戳与数据质量的接入实验。",
+    "boundary": "项目可用不等于本厂设备已联网；需核实协议与点表。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "node-red",
+    "title": "Node-RED",
+    "category": "设备与互联",
+    "kind": "开源项目",
+    "url": "https://github.com/node-red/node-red",
+    "license": "Apache-2.0",
+    "summary": "面向事件应用的低代码编程工具。",
+    "application": "在隔离环境演练设备消息到业务事件的转换。",
+    "boundary": "第三方节点许可证单独核查；当前未部署采集流。",
+    "systems": [
+      "制造",
+      "ERP",
+      "WMS"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "mosquitto",
+    "title": "Eclipse Mosquitto",
+    "category": "设备与互联",
+    "kind": "开源项目",
+    "url": "https://github.com/eclipse-mosquitto/mosquitto",
+    "license": "以仓库 LICENSE 为准",
+    "summary": "开放的 MQTT 消息代理项目。",
+    "application": "规划消息接收、连接与主题组织的验证环境。",
+    "boundary": "需独立设计认证、网络范围和数据保留策略。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "sparkplug",
+    "title": "Eclipse Sparkplug",
+    "category": "设备与互联",
+    "kind": "公开规范",
+    "url": "https://sparkplug.eclipse.org/specification/",
+    "license": "依官方规范许可",
+    "summary": "定义 MQTT 工业消息的主题、载荷与状态约定。",
+    "application": "理解设备出生、死亡及数据新鲜度的状态处理。",
+    "boundary": "阅读规范不代表平台已通过 Sparkplug 兼容测试。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "basyx",
+    "title": "Eclipse BaSyx",
+    "category": "设备与互联",
+    "kind": "开源项目",
+    "url": "https://github.com/eclipse-basyx/basyx-java-server-sdk",
+    "license": "MIT",
+    "summary": "资产管理壳相关的开放服务组件。",
+    "application": "研究设备身份、子模型与数字资产资料的组织。",
+    "boundary": "本平台设备编号继续采用原三维台账。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "mtconnect",
+    "title": "MTConnect Agent",
+    "category": "设备与互联",
+    "kind": "开源项目",
+    "url": "https://github.com/mtconnect/cppagent",
+    "license": "Apache-2.0",
+    "summary": "MTConnect 的 C++ Agent 参考工具。",
+    "application": "研究机床与设备信息的规范化采集。",
+    "boundary": "设备是否支持协议需现场核实。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "prometheus",
+    "title": "Prometheus",
+    "category": "运维与能源",
+    "kind": "开源项目",
+    "url": "https://github.com/prometheus/prometheus",
+    "license": "Apache-2.0",
+    "summary": "监控系统与时序数据库。",
+    "application": "建立接口可用性、采集延迟与系统运行指标。",
+    "boundary": "系统监控指标不能自动当作产量或 OEE。",
+    "systems": [
+      "ERP",
+      "WMS",
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "grafana",
+    "title": "Grafana",
+    "category": "运维与能源",
+    "kind": "开源项目",
+    "url": "https://github.com/grafana/grafana",
+    "license": "以仓库 LICENSE 为准",
+    "summary": "面向多数据源的可观测与可视化平台。",
+    "application": "借鉴时间范围、钻取和异常联查交互。",
+    "boundary": "资料索引未安装插件或发布仪表盘。",
+    "systems": [
+      "ERP",
+      "WMS",
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "opencv",
+    "title": "OpenCV",
+    "category": "质量与算法",
+    "kind": "开源项目",
+    "url": "https://github.com/opencv/opencv",
+    "license": "Apache-2.0",
+    "summary": "开放计算机视觉工具库。",
+    "application": "对齐、测量、标注等视觉检验研发的基础工具。",
+    "boundary": "合格判定需批准标准与本厂标注样本。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "supervision",
+    "title": "Supervision",
+    "category": "质量与算法",
+    "kind": "开源项目",
+    "url": "https://github.com/roboflow/supervision",
+    "license": "MIT",
+    "summary": "可复用的视觉处理、标注与检测辅助工具。",
+    "application": "组织检测框、跟踪结果和视觉样本展示。",
+    "boundary": "工具不能替代训练模型或正式检验结论。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "pyod",
+    "title": "PyOD",
+    "category": "质量与算法",
+    "kind": "开源项目",
+    "url": "https://github.com/yzhao062/pyod",
+    "license": "以仓库 LICENSE 为准",
+    "summary": "面向异常检测的开放 Python 工具库。",
+    "application": "比较测量数据的异常评分方法。",
+    "boundary": "异常分数需验证；未在本平台训练或投入生产。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "outliers",
+    "title": "异常检测方法指南",
+    "category": "质量与算法",
+    "kind": "官方文档",
+    "url": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+    "license": "公开阅读；以文档许可为准",
+    "summary": "说明新颖性检测与离群值检测的区别。",
+    "application": "规划训练集、验证集与异常样本评估。",
+    "boundary": "方法选择需按样本分布与错误成本验证。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "shelf-life",
+    "title": "TI 器件储存寿命",
+    "category": "物料与工艺",
+    "kind": "官方文档",
+    "url": "https://www.ti.com/quality-reliability/quality/product-shelf-life.html",
+    "license": "公开阅读；原文版权归 TI",
+    "summary": "介绍器件包装、储存与寿命的相关因素。",
+    "application": "完善包装身份、标签、储存记录与物料依据。",
+    "boundary": "具体器件的 MSL、包装和批准条件优先，不能生成通用放行阈值。",
+    "systems": [
+      "WMS",
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "opc-guide",
+    "title": "OPC UA 技术概览",
+    "category": "设备与互联",
+    "kind": "官方文档",
+    "url": "https://opcfoundation.org/about/opc-technologies/opc-ua/",
+    "license": "公开阅读；以官方许可为准",
+    "summary": "OPC Foundation 提供的统一架构介绍。",
+    "application": "理解设备信息模型与互操作的基础概念。",
+    "boundary": "实际接入仍需厂商接口和现场验证。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "node-guide",
+    "title": "Node-RED 使用指南",
+    "category": "设备与互联",
+    "kind": "官方文档",
+    "url": "https://nodered.org/docs/user-guide/",
+    "license": "公开阅读；以文档许可为准",
+    "summary": "流、节点、编辑器及运行方式的官方指引。",
+    "application": "为后续消息接入实验提供学习入口。",
+    "boundary": "不包含本厂连接凭证或设备配置。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "ai4i",
+    "title": "AI4I 预测维护数据",
+    "category": "公开数据",
+    "kind": "公开数据集",
+    "url": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+    "license": "CC BY 4.0",
+    "summary": "含设备测量与故障标签的公开合成数据。",
+    "application": "练习故障分布、变量关系与预测维护评估。",
+    "boundary": "不是本厂设备运行数据；本地数据实验可浏览原始行。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "secom",
+    "title": "SECOM 半导体过程数据",
+    "category": "公开数据",
+    "kind": "公开数据集",
+    "url": "https://archive.ics.uci.edu/dataset/179/secom",
+    "license": "CC BY 4.0",
+    "summary": "含匿名过程变量、缺失值和检验标签的数据。",
+    "application": "练习缺失数据分析和不平衡分类评估。",
+    "boundary": "变量无法直接映射到本厂生产设备。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  },
+  {
+    "id": "steel",
+    "title": "Steel Plates 缺陷数据",
+    "category": "公开数据",
+    "kind": "公开数据集",
+    "url": "https://archive.ics.uci.edu/dataset/198/steel+plates+faults",
+    "license": "CC BY 4.0",
+    "summary": "钢板表面缺陷的特征与类别数据。",
+    "application": "练习缺陷分类及样本分布分析。",
+    "boundary": "非 PCB 缺陷数据，不能作为本厂模型验收样本。",
+    "systems": [
+      "制造"
+    ],
+    "checked": "2026-10-11"
+  }
+]

@@ -1,0 +1,10 @@
+import type { CalibrationReference } from '../../api/manufacturing'
+export type LabScope = 'individual' | 'sampling' | 'type' | 'research'
+export interface LabSample { id: string; description: string; unit_id: string | null }
+export interface LabTest { id: string; name: string; equipment_id: string; basis: string; calibration_required: boolean; lower: number | null; upper: number | null; unit: string }
+export interface LabTask { id: number; title: string; owner: string; scope: LabScope; product_id: string | null; status: string; revision: number; reservation_start: string; reservation_end: string; created_at: string; created_by: string; equipment_ids: string[]; plan_sha256: string }
+export interface LabResult { id: number; sample_id: string; test_id: string; actor: string; created_at: string; unit_event_id: number | null; payload: { measured: number | null; result: 'pass' | 'fail'; occurred_at: string; evidence: string; test_snapshot: LabTest; calibration_reference: CalibrationReference | null; plan_sha256: string } }
+export interface LabReport { plan_sha256: string; results: LabResult[]; latest_result_ids: number[]; failure_history: number; report_reference: string; completed_at: string }
+export interface LabAction { id: number; action: string; actor: string; created_at: string; payload: { evidence: string; occurred_at: string | null; report_reference: string; report_sha256?: string; report?: LabReport; submission_id?: number } }
+export interface LabDetail extends LabTask { plan: { evidence: string; samples: LabSample[]; tests: LabTest[]; sample_snapshots: Record<string, LabSample & { unit_snapshot?: { id: string; product_id: string; lot: string; revision: number; route_version_id: number | null; route_sha256: string | null } }> }; results: LabResult[]; latest_results: LabResult[]; expected_results: number; failure_history: number; actions: LabAction[]; unit_states: Record<string, { id: string; revision: number; status: string }> }
+export interface LabList { items: LabTask[]; limit: number; as_of: string }

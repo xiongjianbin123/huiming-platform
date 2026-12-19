@@ -1,0 +1,159 @@
+{
+  "voiceId": "Chinese_crisp_podcaster_nv1",
+  "model": "speech-02-hd",
+  "chapterCount": 18,
+  "totalSeconds": 512.89,
+  "chapters": [
+    {
+      "id": "GT-01",
+      "order": 1,
+      "durationSeconds": 26.46,
+      "bytes": 425076
+    },
+    {
+      "id": "GT-02",
+      "order": 2,
+      "durationSeconds": 26.46,
+      "bytes": 425076
+    },
+    {
+      "id": "GT-03",
+      "order": 3,
+      "durationSeconds": 23.65,
+      "bytes": 380148
+    },
+    {
+      "id": "GT-04",
+      "order": 4,
+      "durationSeconds": 25.06,
+      "bytes": 402612
+    },
+    {
+      "id": "GT-05",
+      "order": 5,
+      "durationSeconds": 25.96,
+      "bytes": 417012
+    },
+    {
+      "id": "GT-06",
+      "order": 6,
+      "durationSeconds": 33.41,
+      "bytes": 536244
+    },
+    {
+      "id": "GT-07",
+      "order": 7,
+      "durationSeconds": 26.53,
+      "bytes": 426228
+    },
+    {
+      "id": "GT-08",
+      "order": 8,
+      "durationSeconds": 29.66,
+      "bytes": 476340
+    },
+    {
+      "id": "GT-09",
+      "order": 9,
+      "durationSeconds": 25.6,
+      "bytes": 411252
+    },
+    {
+      "id": "GT-10",
+      "order": 10,
+      "durationSeconds": 29.84,
+      "bytes": 479220
+    },
+    {
+      "id": "GT-11",
+      "order": 11,
+      "durationSeconds": 30.02,
+      "bytes": 482100
+    },
+    {
+      "id": "GT-12",
+      "order": 12,
+      "durationSeconds": 30.17,
+      "bytes": 484404
+    },
+    {
+      "id": "GT-13",
+      "order": 13,
+      "durationSeconds": 27.61,
+      "bytes": 443508
+    },
+    {
+      "id": "GT-14",
+      "order": 14,
+      "durationSeconds": 28.33,
+      "bytes": 455028
+    },
+    {
+      "id": "GT-15",
+      "order": 15,
+      "durationSeconds": 31.46,
+      "bytes": 505140
+    },
+    {
+      "id": "GT-16",
+      "order": 16,
+      "durationSeconds": 33.62,
+      "bytes": 539700
+    },
+    {
+      "id": "GT-17",
+      "order": 17,
+      "durationSeconds": 28.8,
+      "bytes": 462516
+    },
+    {
+      "id": "GT-18",
+      "order": 18,
+      "durationSeconds": 30.24,
+      "bytes": 485556
+    }
+  ],
+  "clips": {
+    "hs-01-loop": "clips/hs-01-loop.mp3",
+    "hs-01-trust": "clips/hs-01-trust.mp3",
+    "hs-02-fai": "clips/hs-02-fai.mp3",
+    "hs-03-bom": "clips/hs-03-bom.mp3",
+    "hs-04-scan": "clips/hs-04-scan.mp3",
+    "hs-05-mes": "clips/hs-05-mes.mp3",
+    "hs-06-layout": "clips/hs-06-layout.mp3",
+    "hs-06-agv": "clips/hs-06-agv.mp3",
+    "hs-07-esd": "clips/hs-07-esd.mp3",
+    "hs-08-dual": "clips/hs-08-dual.mp3",
+    "hs-09-spi": "clips/hs-09-spi.mp3",
+    "hs-10-ys12": "clips/hs-10-ys12.mp3",
+    "hs-11-profile": "clips/hs-11-profile.mp3",
+    "hs-12-conformal": "clips/hs-12-conformal.mp3",
+    "hs-13-aging": "clips/hs-13-aging.mp3",
+    "hs-14-audit": "clips/hs-14-audit.mp3",
+    "hs-15-all": "clips/hs-15-all.mp3",
+    "hs-16-s2112": "clips/hs-16-s2112.mp3",
+    "hs-16-s3128": "clips/hs-16-s3128.mp3",
+    "hs-17-ofdm": "clips/hs-17-ofdm.mp3",
+    "hs-18-qa": "clips/hs-18-qa.mp3",
+    "prod-HTXM-S2112": "clips/prod-HTXM-S2112.mp3",
+    "prod-HTXM-S3128": "clips/prod-HTXM-S3128.mp3",
+    "prod-D-SM-DW-HTGX": "clips/prod-D-SM-DW-HTGX.mp3",
+    "prod-T-SM-DW-HTGX": "clips/prod-T-SM-DW-HTGX.mp3",
+    "prod-JBD-SM-DW-HTGX": "clips/prod-JBD-SM-DW-HTGX.mp3",
+    "prod-ZC-SM-DW-HTGX": "clips/prod-ZC-SM-DW-HTGX.mp3",
+    "prod-XQ-FHZD-01": "clips/prod-XQ-FHZD-01.mp3",
+    "prod-XL-SEN-WS01": "clips/prod-XL-SEN-WS01.mp3",
+    "mfg-overview": "clips/mfg-overview.mp3",
+    "mfg-equipment": "clips/mfg-equipment.mp3",
+    "mfg-trace": "clips/mfg-trace.mp3",
+    "erp-dashboard": "clips/erp-dashboard.mp3",
+    "erp-orders": "clips/erp-orders.mp3",
+    "erp-bom": "clips/erp-bom.mp3",
+    "wms-dashboard": "clips/wms-dashboard.mp3",
+    "wms-inbound": "clips/wms-inbound.mp3",
+    "wms-inventory": "clips/wms-inventory.mp3",
+    "mes-feeder": "clips/mes-feeder.mp3",
+    "mes-trace": "clips/mes-trace.mp3",
+    "mes-andon": "clips/mes-andon.mp3"
+  }
+}

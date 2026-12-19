@@ -1,0 +1,98 @@
+import type { ThemeConfig } from 'antd'
+
+export const kingdeeTheme: ThemeConfig = {
+  token: {
+    colorPrimary: '#0B8573',
+    colorInfo: '#0B8573',
+    colorSuccess: '#1D8A5A',
+    colorWarning: '#C67D1E',
+    colorError: '#C8473D',
+    colorTextBase: '#16362C',
+    colorTextSecondary: '#586E63',
+    colorTextTertiary: '#7B8D83',
+    colorBorder: '#DCE5DF',
+    colorBorderSecondary: '#E7EEE9',
+    colorBgContainer: '#FFFFFF',
+    colorBgLayout: '#F2F5F2',
+    borderRadius: 8,
+    borderRadiusLG: 12,
+    borderRadiusSM: 6,
+    fontFamily: "-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif",
+    fontSize: 13,
+    boxShadowSecondary: '0 8px 24px -8px rgba(17, 46, 37, 0.12), 0 2px 6px rgba(17, 46, 37, 0.04)',
+  },
+  components: {
+    Layout: {
+      siderBg: '#15392F',
+      triggerBg: '#235647',
+      headerBg: '#FFFFFF',
+      bodyBg: '#F2F5F2',
+    },
+    Menu: {
+      darkItemBg: '#15392F',
+      darkSubMenuItemBg: '#102F26',
+      darkItemSelectedBg: '#235A4A',
+      darkItemHoverBg: 'rgba(255, 255, 255, 0.08)',
+      darkItemColor: 'rgba(230, 242, 236, 0.76)',
+      darkItemSelectedColor: '#FFFFFF',
+      itemMarginInline: 10,
+      itemBorderRadius: 8,
+      motionDurationSlow: '0.22s',
+      motionDurationMid: '0.18s',
+    },
+    Card: {
+      borderRadiusLG: 13,
+      headerFontSize: 14,
+      headerFontSizeSM: 13.5,
+      headerHeight: 48,
+      headerHeightSM: 42,
+    },
+    Button: {
+      borderRadius: 8,
+      controlHeight: 34,
+      controlHeightSM: 28,
+      primaryShadow: '0 4px 12px -2px rgba(11, 133, 115, 0.28)',
+    },
+    Input: {
+      borderRadius: 8,
+      activeBorderColor: '#0B8573',
+      hoverBorderColor: '#78B6A0',
+    },
+    Select: {
+      borderRadius: 8,
+      optionSelectedBg: '#E9F4F0',
+    },
+    Segmented: {
+      trackBg: '#EAF1EC',
+      itemSelectedBg: '#FFFFFF',
+      itemSelectedColor: '#15392F',
+      itemColor: '#5B7065',
+      borderRadius: 8,
+    },
+    Table: {
+      headerBg: '#ECF3EF',
+      headerColor: '#2E4C40',
+      headerSplitColor: '#DAE5DE',
+      rowHoverBg: '#F2F8F5',
+      borderColor: '#E5ECE7',
+      cellPaddingBlockSM: 9,
+      cellPaddingInlineSM: 12,
+    },
+    Tag: {
+      borderRadiusSM: 6,
+    },
+  },
+}
+
+export const STATUS_COLORS: Record<string, string> = {
+  '草稿': 'default',
+  '已审核': 'blue',
+  '已确认': 'green',
+  '已关闭': 'cyan',
+  '已完成': 'success',
+  '待生产': 'orange',
+  '生产中': 'processing',
+  '待执行': 'default',
+  '执行中': 'processing',
+  '已领料': 'purple',
+}

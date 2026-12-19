@@ -1,0 +1,2 @@
+.mf-unit-list>p[role]{padding:14px 20px;line-height:1.7;font-size:12px;overflow-wrap:anywhere}
+@media(max-width:600px){.mf-trace-layout.has-selection>.mf-trace-detail,.mf-genealogy-layout.has-selection>.mf-genealogy-detail{order:-1}.mf-trace-layout>.mf-unit-list{max-height:360px;overflow:auto}}

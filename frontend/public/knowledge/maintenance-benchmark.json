@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "id": "ai4i-tree-v1",
+  "title": "公开数据预测维护基线",
+  "source": {
+    "id": "ai4i",
+    "sha256": "f601f14294bcf190f9d720676b7f0aea46a26cde9ab8ebc7b4f8174d9d26b252",
+    "rows": 10000,
+    "failures": 339,
+    "url": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+    "license": "CC BY 4.0",
+    "attribution": "AI4I 2020 Predictive Maintenance Dataset (2020), UCI, DOI 10.24432/C5HS5C"
+  },
+  "implementation": {
+    "python": "3.11.4",
+    "numpy": "2.4.3",
+    "sklearn": "1.8.0",
+    "script_sha256": "a8cde6be1d2d923f754709fdc007acb258e65f4311a41faec35ceeb3de68ffdd"
+  },
+  "model": {
+    "name": "浅层决策树",
+    "config": {
+      "max_depth": 4,
+      "min_samples_leaf": 25,
+      "class_weight": "balanced",
+      "random_state": 20261011
+    },
+    "features": [
+      "Type",
+      "Air temperature [K]",
+      "Process temperature [K]",
+      "Rotational speed [rpm]",
+      "Torque [Nm]",
+      "Tool wear [min]"
+    ],
+    "feature_names": [
+      "类型 H",
+      "类型 L",
+      "类型 M",
+      "空气温度 K",
+      "过程温度 K",
+      "转速 rpm",
+      "扭矩 Nm",
+      "刀具磨损 min"
+    ],
+    "excluded": [
+      "UDI",
+      "Product ID",
+      "Machine failure",
+      "TWF",
+      "HDF",
+      "PWF",
+      "OSF",
+      "RNF"
+    ],
+    "score_meaning": "类别加权后的树叶评分，未经校准，不是现场故障概率"
+  },
+  "partitions": {
+    "train": {
+      "start_udi": 1,
+      "end_udi": 6000,
+      "rows": 6000,
+      "positives": 255,
+      "ids_sha256": "3fad72f80dd68ba77861a81410ed2d5bf0c0cc45cb10c9a8fad00b61483116d7"
+    },
+    "validation": {
+      "start_udi": 6001,
+      "end_udi": 8000,
+      "rows": 2000,
+      "positives": 45,
+      "ids_sha256": "5eb8cfd2299b482e73c3dfa8013c5a1572a51a7edc5bb17c4f8c8e4a1cbd6985"
+    },
+    "test": {
+      "start_udi": 8001,
+      "end_udi": 10000,
+      "rows": 2000,
+      "positives": 39,
+      "ids_sha256": "b267ba4a213f9a084b34ab6d4438c4bd565789f0a193d5fa6077f3eeadcf948f"
+    }
+  },
+  "split_basis": "按原文件顺序保留60%训练、20%验证、20%留出测试；原文件顺序不是已核实的现场时间序列，未按真实设备分组。",
+  "threshold_selection": "仅在验证集0.05至0.95步长0.05中最大化F2；同分优先较少误报、再优先较高阈值。F2更重视召回率，但不代表现场成本最优。",
+  "threshold": 0.6,
+  "validation_curve": [
+    {
+      "threshold": 0.05,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.1,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.15,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.2,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.25,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.3,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.35,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.4,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.45,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.5,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.55,
+      "tp": 40,
+      "fn": 5,
+      "fp": 171,
+      "tn": 1784,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.1895734597156398,
+      "recall": 0.8888888888888888,
+      "accuracy": 0.912,
+      "f2": 0.5115089514066496,
+      "false_alarm_rate": 0.08746803069053709,
+      "alerted": 211
+    },
+    {
+      "threshold": 0.6,
+      "tp": 33,
+      "fn": 12,
+      "fp": 90,
+      "tn": 1865,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.2682926829268293,
+      "recall": 0.7333333333333333,
+      "accuracy": 0.949,
+      "f2": 0.5445544554455446,
+      "false_alarm_rate": 0.04603580562659847,
+      "alerted": 123
+    },
+    {
+      "threshold": 0.65,
+      "tp": 32,
+      "fn": 13,
+      "fp": 87,
+      "tn": 1868,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.2689075630252101,
+      "recall": 0.7111111111111111,
+      "accuracy": 0.95,
+      "f2": 0.5351170568561873,
+      "false_alarm_rate": 0.044501278772378514,
+      "alerted": 119
+    },
+    {
+      "threshold": 0.7,
+      "tp": 32,
+      "fn": 13,
+      "fp": 87,
+      "tn": 1868,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.2689075630252101,
+      "recall": 0.7111111111111111,
+      "accuracy": 0.95,
+      "f2": 0.5351170568561873,
+      "false_alarm_rate": 0.044501278772378514,
+      "alerted": 119
+    },
+    {
+      "threshold": 0.75,
+      "tp": 32,
+      "fn": 13,
+      "fp": 87,
+      "tn": 1868,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.2689075630252101,
+      "recall": 0.7111111111111111,
+      "accuracy": 0.95,
+      "f2": 0.5351170568561873,
+      "false_alarm_rate": 0.044501278772378514,
+      "alerted": 119
+    },
+    {
+      "threshold": 0.8,
+      "tp": 32,
+      "fn": 13,
+      "fp": 87,
+      "tn": 1868,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.2689075630252101,
+      "recall": 0.7111111111111111,
+      "accuracy": 0.95,
+      "f2": 0.5351170568561873,
+      "false_alarm_rate": 0.044501278772378514,
+      "alerted": 119
+    },
+    {
+      "threshold": 0.85,
+      "tp": 32,
+      "fn": 13,
+      "fp": 87,
+      "tn": 1868,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.2689075630252101,
+      "recall": 0.7111111111111111,
+      "accuracy": 0.95,
+      "f2": 0.5351170568561873,
+      "false_alarm_rate": 0.044501278772378514,
+      "alerted": 119
+    },
+    {
+      "threshold": 0.9,
+      "tp": 27,
+      "fn": 18,
+      "fp": 47,
+      "tn": 1908,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.36486486486486486,
+      "recall": 0.6,
+      "accuracy": 0.9675,
+      "f2": 0.531496062992126,
+      "false_alarm_rate": 0.02404092071611253,
+      "alerted": 74
+    },
+    {
+      "threshold": 0.95,
+      "tp": 19,
+      "fn": 26,
+      "fp": 25,
+      "tn": 1930,
+      "total": 2000,
+      "positives": 45,
+      "precision": 0.4318181818181818,
+      "recall": 0.4222222222222222,
+      "accuracy": 0.9745,
+      "f2": 0.42410714285714285,
+      "false_alarm_rate": 0.01278772378516624,
+      "alerted": 44
+    }
+  ],
+  "test": {
+    "tp": 31,
+    "fn": 8,
+    "fp": 56,
+    "tn": 1905,
+    "total": 2000,
+    "positives": 39,
+    "precision": 0.3563218390804598,
+    "recall": 0.7948717948717948,
+    "accuracy": 0.968,
+    "f2": 0.6378600823045267,
+    "false_alarm_rate": 0.02855685874553799,
+    "alerted": 87
+  },
+  "baseline": {
+    "tp": 0,
+    "fn": 39,
+    "fp": 0,
+    "tn": 1961,
+    "total": 2000,
+    "positives": 39,
+    "precision": null,
+    "recall": 0.0,
+    "accuracy": 0.9805,
+    "f2": 0.0,
+    "false_alarm_rate": 0.0,
+    "alerted": 0
+  },
+  "error_examples": [
+    {
+      "udi": 8004,
+      "result": "fp",
+      "actual": 0,
+      "score": 0.9830315129046059,
+      "values": [
+        "M",
+        "300.8",
+        "312",
+        "1274",
+        "67.3",
+        "159"
+      ]
+    },
+    {
+      "udi": 8011,
+      "result": "fp",
+      "actual": 0,
+      "score": 0.8863461043970164,
+      "values": [
+        "L",
+        "300.8",
+        "311.8",
+        "1323",
+        "61.1",
+        "178"
+      ]
+    },
+    {
+      "udi": 8026,
+      "result": "fp",
+      "actual": 0,
+      "score": 0.8535135938196396,
+      "values": [
+        "M",
+        "300.8",
+        "312",
+        "1422",
+        "50.7",
+        "219"
+      ]
+    },
+    {
+      "udi": 8112,
+      "result": "fn",
+      "actual": 1,
+      "score": 0.5691405927515917,
+      "values": [
+        "M",
+        "300.4",
+        "311.8",
+        "1553",
+        "33.1",
+        "209"
+      ]
+    },
+    {
+      "udi": 8115,
+      "result": "fp",
+      "actual": 0,
+      "score": 0.9640555779299231,
+      "values": [
+        "H",
+        "300.4",
+        "311.8",
+        "2496",
+        "13.5",
+        "5"
+      ]
+    },
+    {
+      "udi": 8195,
+      "result": "fp",
+      "actual": 0,
+      "score": 0.8535135938196396,
+      "values": [
+        "L",
+        "299.4",
+        "310.7",
+        "1426",
+        "45.7",
+        "213"
+      ]
+    },
+    {
+      "udi": 8198,
+      "result": "fp",
+      "actual": 0,
+      "score": 0.8535135938196396,
+      "values": [
+        "M",
+        "299.4",
+        "310.7",
+        "1492",
+        "45.7",
+        "219"
+      ]
+    },
+    {
+      "udi": 8199,
+      "result": "fp",
+      "actual": 0,
+      "score": 0.9184652278177446,
+      "values": [
+        "M",
+        "299.3",
+        "310.7",
+        "1374",
+        "48.9",
+        "222"
+      ]
+    },
+    {
+      "udi": 8200,
+      "result": "fn",
+      "actual": 1,
+      "score": 0.5691405927515917,
+      "values": [
+        "L",
+        "299.2",
+        "310.7",
+        "1737",
+        "27.0",
+        "225"
+      ]
+    },
+    {
+      "udi": 8217,
+      "result": "fp",
+      "actual": 0,
+      "score": 0.8863461043970164,
+      "values": [
+        "L",
+        "299.2",
+        "310.6",
+        "1370",
+        "61.9",
+        "42"
+      ]
+    },
+    {
+      "udi": 8507,
+      "result": "fn",
+      "actual": 1,
+      "score": 0.028409301635575663,
+      "values": [
+        "L",
+        "298.4",
+        "309.6",
+        "1710",
+        "27.3",
+        "163"
+      ]
+    },
+    {
+      "udi": 8610,
+      "result": "fn",
+      "actual": 1,
+      "score": 0.5691405927515917,
+      "values": [
+        "L",
+        "297.4",
+        "308.3",
+        "1475",
+        "40.5",
+        "222"
+      ]
+    },
+    {
+      "udi": 9019,
+      "result": "fn",
+      "actual": 1,
+      "score": 0.5691405927515917,
+      "values": [
+        "L",
+        "297.3",
+        "308.1",
+        "1615",
+        "35.4",
+        "217"
+      ]
+    },
+    {
+      "udi": 9175,
+      "result": "fn",
+      "actual": 1,
+      "score": 0.028409301635575663,
+      "values": [
+        "L",
+        "297.8",
+        "308.9",
+        "1871",
+        "25.6",
+        "200"
+      ]
+    },
+    {
+      "udi": 9577,
+      "result": "fn",
+      "actual": 1,
+      "score": 0.5691405927515917,
+      "values": [
+        "L",
+        "299.6",
+        "310.7",
+        "1922",
+        "23.3",
+        "205"
+      ]
+    },
+    {
+      "udi": 9759,
+      "result": "fn",
+      "actual": 1,
+      "score": 0.5691405927515917,
+      "values": [
+        "L",
+        "298.6",
+        "309.8",
+        "2271",
+        "16.2",
+        "218"
+      ]
+    }
+  ],
+  "feature_importance": [
+    {
+      "name": "类型 H",
+      "value": 0.0
+    },
+    {
+      "name": "类型 L",
+      "value": 0.0
+    },
+    {
+      "name": "类型 M",
+      "value": 0.0
+    },
+    {
+      "name": "空气温度 K",
+      "value": 0.03259423797232712
+    },
+    {
+      "name": "过程温度 K",
+      "value": 0.007717247547353276
+    },
+    {
+      "name": "转速 rpm",
+      "value": 0.44168751948960727
+    },
+    {
+      "name": "扭矩 Nm",
+      "value": 0.30078371178077723
+    },
+    {
+      "name": "刀具磨损 min",
+      "value": 0.2172172832099351
+    }
+  ],
+  "boundaries": [
+    "公开合成数据实验，不是本厂设备表现。",
+    "当前行特征判断当前行标签，未验证提前预警时长或剩余寿命。",
+    "留出测试只评价冻结模型与阈值，不参与调参。",
+    "未进行跨设备、跨工况外部验证，不能直接用于本厂故障判定。"
+  ],
+  "links": {
+    "predictions": "/knowledge/maintenance-predictions.csv",
+    "report": "/knowledge/maintenance-benchmark.json",
+    "script": "/knowledge/evaluate_public_maintenance.py"
+  }
+}

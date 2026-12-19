@@ -1,0 +1,264 @@
+.hm-brief {
+  background: #ffffff;
+  border: 1px solid #dbe6de;
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 18px 0 22px;
+  color: #16362c;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  box-shadow:
+    0 1px 2px rgba(21, 57, 47, 0.025),
+    0 8px 24px -10px rgba(21, 57, 47, 0.07);
+}
+
+.hm-brief * {
+  box-sizing: border-box;
+}
+
+.hm-brief > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 24px;
+  background: linear-gradient(180deg, #fafcfa 0%, #ffffff 100%);
+  border-bottom: 1px solid #e6eee8;
+}
+
+.hm-brief-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.hm-brief-symbol {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #cae0d4;
+  border-radius: 11px;
+  color: #0b7d67;
+  background: linear-gradient(135deg, #ebf5f0 0%, #dcece5 100%);
+  font-size: 24px;
+}
+
+.hm-brief h2 {
+  font-size: 16.5px;
+  font-weight: 650;
+  margin: 0;
+  line-height: 1.4;
+  color: #14362c;
+}
+
+.hm-brief-heading p {
+  margin: 3px 0 0;
+  font-size: 11.5px;
+  color: #6a7e72;
+}
+
+.hm-brief-tools {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 11px;
+  color: #74877b;
+}
+
+.hm-brief-tools button {
+  background: #f4f8f5;
+  border: 1px solid #d3e1d8;
+  border-radius: 7px;
+  padding: 6px 13px;
+  font: inherit;
+  font-weight: 500;
+  color: #1d5744;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.hm-brief-tools button:hover {
+  background: #e8f3ee;
+  border-color: #82baa5;
+  color: #0b7d67;
+}
+
+.hm-brief-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--brief-columns), minmax(0, 1fr));
+}
+
+.hm-brief-item {
+  padding: 22px 24px 18px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-right: 1px solid #e7eee8;
+  transition: background-color 180ms ease;
+}
+
+.hm-brief-item:hover {
+  background: #fbfdfb;
+}
+
+.hm-brief-item:last-child {
+  border-right: 0;
+}
+
+.hm-brief-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+}
+
+.hm-brief-title h3 {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #365045;
+  margin: 0;
+}
+
+.hm-brief-title > span {
+  font-size: 10px;
+  font-weight: 500;
+  color: #697f71;
+  background: #f2f6f3;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.hm-brief-item.attention .hm-brief-title > span {
+  color: #9b6016;
+  background: #fbf0db;
+  border: 1px solid #f0dbb3;
+}
+
+.hm-brief-number {
+  font-size: 32px;
+  letter-spacing: -0.8px;
+  line-height: 1.45;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  color: #14362c;
+  margin: 10px 0 4px;
+}
+
+.hm-brief-number small {
+  font-size: 11.5px;
+  font-weight: 400;
+  margin-left: 7px;
+  color: #778a7f;
+  letter-spacing: 0;
+}
+
+.hm-brief-item > p {
+  font-size: 11.5px;
+  color: #627669;
+  line-height: 1.85;
+  margin: 0 0 14px;
+  max-width: 42em;
+}
+
+.hm-brief-item details {
+  font-size: 11px;
+  color: #697f71;
+  margin: auto 0 16px;
+}
+
+.hm-brief-item summary {
+  cursor: pointer;
+  color: #2f6953;
+  font-weight: 500;
+}
+
+.hm-brief-item details p {
+  line-height: 1.8;
+  padding: 10px 12px;
+  background: #f4f8f5;
+  border: 1px solid #e3ece6;
+  border-radius: 7px;
+  margin: 9px 0 0;
+  color: #5b7063;
+}
+
+.hm-brief-item > a {
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #0b7d67;
+  text-decoration: none;
+  border-top: 1px solid #e7eee8;
+  padding-top: 12px;
+  transition: color 160ms ease;
+}
+
+.hm-brief-item > a:hover {
+  color: #075c4b;
+}
+
+.hm-brief > footer {
+  padding: 10px 24px;
+  background: #f7faf7;
+  border-top: 1px solid #e6eee8;
+  color: #7b8c81;
+  font-size: 10.5px;
+}
+
+.hm-brief :is(button, a, summary):focus-visible {
+  outline: 2px solid #0b8573;
+  outline-offset: 3px;
+}
+
+@media (max-width: 1200px) {
+  .hm-brief-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hm-brief-item {
+    border-bottom: 1px solid #e7eee8;
+  }
+  .hm-brief-item:nth-child(2n) {
+    border-right: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .hm-brief > header {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 18px;
+    gap: 14px;
+  }
+  .hm-brief-tools {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 10px;
+  }
+  .hm-brief-tools > span {
+    max-width: none;
+    text-align: left;
+  }
+  .hm-brief-grid {
+    grid-template-columns: 1fr;
+  }
+  .hm-brief-item {
+    padding: 18px;
+    border-right: 0;
+  }
+  .hm-brief-item > p {
+    font-size: 12px;
+  }
+  .hm-brief-number {
+    font-size: 28px;
+    line-height: 1.45;
+    margin: 8px 0;
+  }
+  .hm-brief > footer {
+    padding: 12px 18px;
+  }
+}

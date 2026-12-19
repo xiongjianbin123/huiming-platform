@@ -1,0 +1,561 @@
+{
+  "version": 1,
+  "source_root": "/Users/xiongjianbin/MAC-400G/项目资料/自研硬件项目/小洲云",
+  "documents": [
+    {
+      "id": "DOC-558b03c59ba53b65",
+      "title": "小洲云检验设备+生产设备-固定资产-0716",
+      "filename": "小洲云检验设备+生产设备-固定资产-0716.xlsx",
+      "relative_path": "小洲云工厂/固定资产台账/小洲云检验设备+生产设备-固定资产-0716.xlsx",
+      "sha256": "0802e9e2855634eef33eaeb5e713b4fc73daa7fa6482504d244537f4189b0fe9",
+      "bytes": 20017,
+      "kind": "asset",
+      "state": "candidate",
+      "process_ids": [],
+      "equipment_ids": [],
+      "declared_id": "",
+      "version": "",
+      "issued_on": "",
+      "anchors": [
+        "检测设备",
+        "生产设备"
+      ],
+      "notes": [
+        "保留原始表格，适用产品、版本与批准状态待核验。"
+      ]
+    },
+    {
+      "id": "DOC-40405054061c3ef7",
+      "title": "6.1关键原材料检验标准统计表",
+      "filename": "6.1关键原材料检验标准统计表.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/来料检验报告-250613【汇通国信】/6.1关键原材料检验标准统计表.xlsx",
+      "sha256": "3ff44baac16f1e34ad7ec94fdac03a991e1cc3f3e7697c8efd2e61a7b3205bbc",
+      "bytes": 63984,
+      "kind": "incoming",
+      "state": "candidate",
+      "process_ids": [],
+      "equipment_ids": [],
+      "declared_id": "",
+      "version": "",
+      "issued_on": "",
+      "anchors": [
+        "电容",
+        "电阻",
+        "交换机芯片",
+        "CPU",
+        "CPU (2)",
+        "电源",
+        "内存",
+        "显示屏",
+        "电池"
+      ],
+      "notes": [
+        "保留原始表格，适用产品、版本与批准状态待核验。"
+      ]
+    },
+    {
+      "id": "DOC-b6e572da92bf87d9",
+      "title": "来料检验报告--PCBA",
+      "filename": "来料检验报告--PCBA.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/来料检验报告-250613【汇通国信】/来料检验报告--PCBA.xlsx",
+      "sha256": "c11df9a34ff985712c41711491b33dc642e7e4586d4a5b0f2e5185e6a98f0af6",
+      "bytes": 42720,
+      "kind": "incoming",
+      "state": "candidate",
+      "process_ids": [],
+      "equipment_ids": [],
+      "declared_id": "",
+      "version": "",
+      "issued_on": "",
+      "anchors": [
+        "正面-新",
+        "背面"
+      ],
+      "notes": [
+        "保留原始表格，适用产品、版本与批准状态待核验。"
+      ]
+    },
+    {
+      "id": "DOC-40b29a7c1dca51b6",
+      "title": "来料检验报告--PCB空板",
+      "filename": "来料检验报告--PCB空板.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/来料检验报告-250613【汇通国信】/来料检验报告--PCB空板.xlsx",
+      "sha256": "78e4329badee86c3e5cc40f175aff5b606e878eb7097873991119b8078f38302",
+      "bytes": 40654,
+      "kind": "incoming",
+      "state": "candidate",
+      "process_ids": [],
+      "equipment_ids": [],
+      "declared_id": "",
+      "version": "",
+      "issued_on": "",
+      "anchors": [
+        "2025.12.20"
+      ],
+      "notes": [
+        "保留原始表格，适用产品、版本与批准状态待核验。"
+      ]
+    },
+    {
+      "id": "DOC-7df67871b9f149d1",
+      "title": "上板机操作指导书",
+      "filename": "H-SOP-01 上板机操作指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-01 上板机操作指导书.xlsx",
+      "sha256": "0b23805c97b097b038391d20bcaefbbc8edffb1ade369f58364faaa69c5f8e4d",
+      "bytes": 2995781,
+      "kind": "sop",
+      "state": "candidate",
+      "process_ids": [
+        "H-SOP-01"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-01",
+      "version": "A/0",
+      "issued_on": "2024.9.1",
+      "anchors": [
+        "上板机!A3/G3/M3/N3"
+      ],
+      "notes": []
+    },
+    {
+      "id": "DOC-e6e12393077d3315",
+      "title": "印刷机操作指导书",
+      "filename": "H-SOP-02 印刷机操作指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-02 印刷机操作指导书.xlsx",
+      "sha256": "a8fe1aca201093ce0873ab0198ce2c6bceb34d119050d02b58db65d084ddf435",
+      "bytes": 28483,
+      "kind": "sop",
+      "state": "candidate",
+      "process_ids": [
+        "H-SOP-02"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-02",
+      "version": "A/0",
+      "issued_on": "2024.9.1",
+      "anchors": [
+        "印刷机 !A3/G3/M3/N3"
+      ],
+      "notes": []
+    },
+    {
+      "id": "DOC-980c474ae4316697",
+      "title": "贴片机操作指导书",
+      "filename": "H-SOP-03 贴片机操作指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-03 贴片机操作指导书.xlsx",
+      "sha256": "134dedbb0b669884e8b6961c2538694c75a2e89efd65c4a688c4ea88604125a1",
+      "bytes": 5825382,
+      "kind": "sop",
+      "state": "candidate",
+      "process_ids": [
+        "H-SOP-03"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-03",
+      "version": "A/0",
+      "issued_on": "2024.9.1",
+      "anchors": [
+        "贴片机!A3/G3/M3/N3"
+      ],
+      "notes": []
+    },
+    {
+      "id": "DOC-d6480e6acedeb5e5",
+      "title": "回流焊炉操作指导书",
+      "filename": "H-SOP-04 回流焊炉操作指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-04 回流焊炉操作指导书.xlsx",
+      "sha256": "b12569dd3c7747656779c0a2dbd5d5ea548a8fbcd0a51c1b684da4e49a948330",
+      "bytes": 585836,
+      "kind": "sop",
+      "state": "conflict",
+      "process_ids": [
+        "H-SOP-04"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-02",
+      "version": "A/0",
+      "issued_on": "2024.9.1",
+      "anchors": [
+        "回焊炉!A3/G3/M3/N3"
+      ],
+      "notes": [
+        "文件名对应 H-SOP-04，正文编号为 H-SOP-02、正文名称为 回流焊炉操作指导书；核实前不能作为该工序作业依据。",
+        "参数需匹配实际产品、锡膏及批准回流曲线，不能作为通用检验限值。"
+      ]
+    },
+    {
+      "id": "DOC-05b9147799e23f40",
+      "title": "AOI检查仪操作指导书",
+      "filename": "H-SOP-05 AOI检查仪操作指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-05 AOI检查仪操作指导书.xlsx",
+      "sha256": "a5d40537835606496a9f0c002e277aac0ed36c02ac9be87d797dec6089814ebc",
+      "bytes": 615176,
+      "kind": "sop",
+      "state": "conflict",
+      "process_ids": [
+        "H-SOP-05"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-09",
+      "version": "A/0",
+      "issued_on": "2025.4.1",
+      "anchors": [
+        "AOI测试仪!A3/G3/M3/N3"
+      ],
+      "notes": [
+        "文件名对应 H-SOP-05，正文编号为 H-SOP-09、正文名称为 FCT功能测试仪操作指导书；核实前不能作为该工序作业依据。"
+      ]
+    },
+    {
+      "id": "DOC-52f067feab0d46dd",
+      "title": "手工插件作业指导书",
+      "filename": "H-SOP-06 手工插件作业指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-06 手工插件作业指导书.xlsx",
+      "sha256": "ed371013b6db93f9ea5d87e2aaa559147120dcf2f49ceebfc262bf5c8d06400b",
+      "bytes": 942034,
+      "kind": "sop",
+      "state": "candidate",
+      "process_ids": [
+        "H-SOP-06"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-06",
+      "version": "A/0",
+      "issued_on": "2024.9.1",
+      "anchors": [
+        "手工插件!A3/G3/M3/N3"
+      ],
+      "notes": []
+    },
+    {
+      "id": "DOC-656fca7de3fe7ae0",
+      "title": "波峰焊操作指导书",
+      "filename": "H-SOP-07 波峰焊操作指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-07 波峰焊操作指导书.xlsx",
+      "sha256": "ed1ac889764b84d0106087e5d35f6f65f2a3091b5735046e4b6e267c8b5591fd",
+      "bytes": 891570,
+      "kind": "sop",
+      "state": "candidate",
+      "process_ids": [
+        "H-SOP-07"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-07",
+      "version": "A/0",
+      "issued_on": "2024.9.1",
+      "anchors": [
+        "波峰焊!A3/G3/M3/N3"
+      ],
+      "notes": []
+    },
+    {
+      "id": "DOC-84657225d9b0ff43",
+      "title": "手工焊接作业指导书",
+      "filename": "H-SOP-08手工焊接作业指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-08手工焊接作业指导书.xlsx",
+      "sha256": "7802685f5ebf6c84103385b67169fedc66696a6960e07426a2d771ef309b4915",
+      "bytes": 589894,
+      "kind": "sop",
+      "state": "candidate",
+      "process_ids": [
+        "H-SOP-08"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-08",
+      "version": "A/0",
+      "issued_on": "2024.9.1",
+      "anchors": [
+        "手工焊接!A3/G3/M3/N3"
+      ],
+      "notes": []
+    },
+    {
+      "id": "DOC-70f160878b0af39d",
+      "title": "FCT功能测试仪操作指导书",
+      "filename": "H-SOP-09  FCT功能测试仪操作指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-09  FCT功能测试仪操作指导书.xlsx",
+      "sha256": "f2a79e91ec3f4a9a4727e007d7d728133aaf02d450e9d59c9167f4fd26c90fe7",
+      "bytes": 615181,
+      "kind": "sop",
+      "state": "candidate",
+      "process_ids": [
+        "H-SOP-09"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-09",
+      "version": "A/0",
+      "issued_on": "2025.4.1",
+      "anchors": [
+        "AOI测试仪!A3/G3/M3/N3"
+      ],
+      "notes": [
+        "工作表名沿用AOI，正文编号和适用范围需结合原件核验。"
+      ]
+    },
+    {
+      "id": "DOC-0e565ebffa09ead1",
+      "title": "ICT在线测试仪操作指导书",
+      "filename": "H-SOP-10  ICT在线测试仪操作指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-10  ICT在线测试仪操作指导书.xlsx",
+      "sha256": "24e3326ba22be2f450d42cc52d8c85e8f1be57674ea4923fecd466e2e7f8fc04",
+      "bytes": 583768,
+      "kind": "sop",
+      "state": "candidate",
+      "process_ids": [
+        "H-SOP-10"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-10",
+      "version": "A/0",
+      "issued_on": "2025.4.1",
+      "anchors": [
+        "AOI测试仪!A3/G3/M3/N3"
+      ],
+      "notes": [
+        "工作表名沿用AOI，正文编号和适用范围需结合原件核验。"
+      ]
+    },
+    {
+      "id": "DOC-638edbe239179849",
+      "title": "SPI锡膏检测仪操作指导书",
+      "filename": "H-SOP-11 SPI锡膏检测仪操作指导书.xlsx",
+      "relative_path": "小洲云工厂/生产工艺&作业指导/设备作业指导书-编辑版【汇通国信】/H-SOP-11 SPI锡膏检测仪操作指导书.xlsx",
+      "sha256": "aa3258535b26a3d3e0fb4eda19273fc169505a6cf7c736cacfcc3f17b87243d1",
+      "bytes": 949175,
+      "kind": "sop",
+      "state": "candidate",
+      "process_ids": [
+        "H-SOP-11"
+      ],
+      "equipment_ids": [],
+      "declared_id": "H-SOP-11",
+      "version": "A/0",
+      "issued_on": "2025.4.1",
+      "anchors": [
+        "AOI测试仪!A3/G3/M3/N3"
+      ],
+      "notes": [
+        "工作表名沿用AOI，正文编号和适用范围需结合原件核验。"
+      ]
+    },
+    {
+      "id": "DOC-e813d9e1339ef7a1",
+      "title": "UPO1204X 校准证书",
+      "filename": "示波器-UPO1204X-J202504173836A-0001-20250428.pdf",
+      "relative_path": "小洲云工厂/检验设备/校准证/示波器-UPO1204X-J202504173836A-0001-20250428.pdf",
+      "sha256": "a60d7d6c94d373bf3f146fbb266bdce4bf921191e881fb993d0b84fb195b8e94",
+      "bytes": 1346466,
+      "kind": "calibration",
+      "state": "candidate",
+      "process_ids": [],
+      "equipment_ids": [
+        "SZ-INSP-054"
+      ],
+      "declared_id": "",
+      "version": "",
+      "issued_on": "2025-04-28",
+      "anchors": [
+        "PDF第1–2页"
+      ],
+      "notes": [
+        "原件为2025年证书，建议复校间隔1年且可按使用情况决定；现行证书、具体资产与企业复校计划待核验，未登记为平台已核验证书。"
+      ]
+    },
+    {
+      "id": "DOC-8e373f71a7a12436",
+      "title": "T3000A 万兆以太网测试仪手册",
+      "filename": "17.T3000A万兆以太网测试仪使用手册.pdf",
+      "relative_path": "小洲云工厂/检验设备/检验设备手册/17.T3000A万兆以太网测试仪使用手册.pdf",
+      "sha256": "6eb6788a3f34db07dfdde3f07676f9f6bef9c170560399a4da7ef0bacd2d7c48",
+      "bytes": 4780141,
+      "kind": "manual",
+      "state": "candidate",
+      "process_ids": [],
+      "equipment_ids": [
+        "SZ-INSP-052"
+      ],
+      "declared_id": "",
+      "version": "",
+      "issued_on": "",
+      "anchors": [
+        "PDF第8页 / 正文第1页"
+      ],
+      "notes": [
+        "说明报告导出及FTP/USB传输能力；实际报告样本和第三方接口尚待取得。"
+      ]
+    },
+    {
+      "id": "DOC-c0ee83f4106b0fb3",
+      "title": "UT5583 规格与接口资料",
+      "filename": "8.UT5583绝缘电阻测试仪.pdf",
+      "relative_path": "小洲云工厂/检验设备/检验设备手册/8.UT5583绝缘电阻测试仪.pdf",
+      "sha256": "70efb12431191b2a4840ecdc4cab40b236d8c21043cd0963f9437599bc970e0b",
+      "bytes": 1364774,
+      "kind": "manual",
+      "state": "candidate",
+      "process_ids": [],
+      "equipment_ids": [
+        "SZ-INSP-047"
+      ],
+      "declared_id": "",
+      "version": "",
+      "issued_on": "",
+      "anchors": [
+        "PDF第2页 / 印刷135页"
+      ],
+      "notes": [
+        "型号资料列出SCPI、Modbus RTU、RS-232及LAN；RS-485为选配，USB Host用于记录和文件。现场接口与配置待核验。"
+      ]
+    }
+  ],
+  "tour_nodes": [
+    {
+      "id": "TOUR-01",
+      "order": 1,
+      "name": "上板",
+      "equipment_id": "SZ-PROD-001",
+      "process_ids": [
+        "H-SOP-01"
+      ],
+      "catalog_sop_id": "H-SOP-01",
+      "legacy_process_id": "H-SOP-01",
+      "state": "matched",
+      "note": "导览名称、设备目录和工序顺序对应一致。"
+    },
+    {
+      "id": "TOUR-02",
+      "order": 2,
+      "name": "锡膏印刷",
+      "equipment_id": "SZ-PROD-002",
+      "process_ids": [
+        "H-SOP-02"
+      ],
+      "catalog_sop_id": "H-SOP-02",
+      "legacy_process_id": "H-SOP-02",
+      "state": "matched",
+      "note": "导览名称、设备目录和工序顺序对应一致。"
+    },
+    {
+      "id": "TOUR-03",
+      "order": 3,
+      "name": "贴片",
+      "equipment_id": "SZ-PROD-004",
+      "process_ids": [
+        "H-SOP-03"
+      ],
+      "catalog_sop_id": "H-SOP-03",
+      "legacy_process_id": "H-SOP-03",
+      "state": "matched",
+      "note": "导览名称、设备目录和工序顺序对应一致。"
+    },
+    {
+      "id": "TOUR-04",
+      "order": 4,
+      "name": "回流焊",
+      "equipment_id": "SZ-PROD-007",
+      "process_ids": [
+        "H-SOP-04"
+      ],
+      "catalog_sop_id": "H-SOP-04",
+      "legacy_process_id": "H-SOP-04",
+      "state": "matched",
+      "note": "导览名称、设备目录和工序顺序对应一致。"
+    },
+    {
+      "id": "TOUR-05",
+      "order": 5,
+      "name": "AOI",
+      "equipment_id": "SZ-PROD-009",
+      "process_ids": [
+        "H-SOP-05"
+      ],
+      "catalog_sop_id": "H-SOP-05",
+      "legacy_process_id": "H-SOP-05",
+      "state": "matched",
+      "note": "导览名称、设备目录和工序顺序对应一致。"
+    },
+    {
+      "id": "TOUR-06",
+      "order": 6,
+      "name": "插件",
+      "equipment_id": "SZ-PROD-011",
+      "process_ids": [
+        "H-SOP-06"
+      ],
+      "catalog_sop_id": "H-SOP-06",
+      "legacy_process_id": "H-SOP-06",
+      "state": "matched",
+      "note": "导览名称、设备目录和工序顺序对应一致。"
+    },
+    {
+      "id": "TOUR-07",
+      "order": 7,
+      "name": "波峰焊",
+      "equipment_id": "SZ-PROD-012",
+      "process_ids": [
+        "H-SOP-07"
+      ],
+      "catalog_sop_id": "H-SOP-07",
+      "legacy_process_id": "H-SOP-07",
+      "state": "matched",
+      "note": "导览名称、设备目录和工序顺序对应一致。"
+    },
+    {
+      "id": "TOUR-08",
+      "order": 8,
+      "name": "装配",
+      "equipment_id": "SZ-PROD-016",
+      "process_ids": [],
+      "catalog_sop_id": "H-SOP-09",
+      "legacy_process_id": "H-SOP-08",
+      "state": "review",
+      "note": "该导览节点没有独立SOP对应；设备当前关联 H-SOP-09，原导览工序关联为 H-SOP-08。需核验适用关系，不作为批准生产路线。"
+    },
+    {
+      "id": "TOUR-09",
+      "order": 9,
+      "name": "FCT",
+      "equipment_id": "SZ-PROD-037",
+      "process_ids": [
+        "H-SOP-09"
+      ],
+      "catalog_sop_id": "H-SOP-09",
+      "legacy_process_id": "H-SOP-09",
+      "state": "matched",
+      "note": "导览名称、设备目录和工序顺序对应一致。"
+    },
+    {
+      "id": "TOUR-10",
+      "order": 10,
+      "name": "ICT",
+      "equipment_id": "SZ-PROD-036",
+      "process_ids": [
+        "H-SOP-10"
+      ],
+      "catalog_sop_id": "H-SOP-10",
+      "legacy_process_id": "H-SOP-10",
+      "state": "matched",
+      "note": "导览名称、设备目录和工序顺序对应一致。"
+    },
+    {
+      "id": "TOUR-11",
+      "order": 11,
+      "name": "包装",
+      "equipment_id": "SZ-PROD-018",
+      "process_ids": [],
+      "catalog_sop_id": "H-SOP-09",
+      "legacy_process_id": "H-SOP-08",
+      "state": "review",
+      "note": "该导览节点没有独立SOP对应；设备当前关联 H-SOP-09，原导览工序关联为 H-SOP-08。需核验适用关系，不作为批准生产路线。"
+    }
+  ],
+  "processes_without_tour": [
+    "H-SOP-11",
+    "H-SOP-08"
+  ],
+  "factory_source": {
+    "file": "src/showroom/content.ts",
+    "sha256": "cf2e2bede8c558f04694bee1ecc09dd3c8ffd6d6535ae440cf3a640b539d2b7c"
+  },
+  "basis": "既有三维目录与本地工程原件的候选关联，不代表文件批准、产品适用性或现场状态。"
+}

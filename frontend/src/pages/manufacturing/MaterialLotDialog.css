@@ -1,0 +1,16 @@
+.mf-material-lot-dialog{width:min(720px,calc(100vw - 32px))}
+.mf-material-lot-dialog .mf-material-source-selector{padding:12px 14px}
+.mf-source-query{display:grid;grid-template-columns:160px minmax(0,1fr) auto;gap:12px;align-items:end}
+.mf-source-query>label{margin-bottom:0!important}.mf-source-query>button{padding:10px 0;white-space:nowrap}
+.mf-source-page{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0;font-size:12px;color:#61786a}
+.mf-source-page>div{display:flex;gap:8px}.mf-source-page button{background:#f3f6f0;border:1px solid #dce4d9;border-radius:5px;padding:7px 10px;color:#285840}
+.mf-source-page button:disabled{opacity:.45}.mf-source-options{display:grid;gap:0;max-height:270px;overflow:auto;border-top:1px solid #dce4d9}
+.mf-source-options>button{text-align:left;background:#fff;border:0;border-bottom:1px solid #e5ebe1;border-left:3px solid transparent;padding:12px;color:#173c32;min-width:0;overflow-wrap:anywhere}
+.mf-source-options>button[aria-pressed=true]{background:#eaf2e7;border-left-color:#215e49}.mf-source-options strong{display:block;font-size:13px;line-height:1.6}
+.mf-source-options strong>span{font-weight:400}.mf-source-options small{display:block;line-height:1.65;font-size:11px;color:#61786a;margin-top:3px}
+.mf-source-confirmation{border-left:3px solid #729880;background:#f1f6ed;padding:12px 15px;margin:18px 0;font-size:12px;overflow-wrap:anywhere}
+.mf-source-confirmation>header{margin:0 0 8px;gap:12px;align-items:start}.mf-source-confirmation h3{font-size:13px;margin:0}.mf-source-confirmation p{margin:6px 0;line-height:1.8}.mf-source-confirmation small{font-size:11px;color:#61786a}
+.mf-material-lot-dialog .mf-source-confirmation>header>button{font-size:12px;padding:0;color:#285840}
+.mf-material-lot-dialog .mf-material-label-fields{padding:12px 14px 0}.mf-material-lot-dialog button:focus-visible{outline:2px solid #215e49;outline-offset:2px}
+@media(max-width:850px){.mf-material-layout.is-selected>.mf-detail-panel{grid-row:1;min-width:0}.mf-material-layout.is-selected>.mf-detail-panel *{overflow-wrap:anywhere}}
+@media(max-width:600px){.mf-source-query{grid-template-columns:1fr}.mf-source-query>button{justify-self:start;padding:0}.mf-source-page{align-items:start;flex-direction:column}.mf-source-confirmation>header{flex-direction:column}.mf-material-lot-dialog{padding:18px}.mf-source-options{max-height:220px}}
